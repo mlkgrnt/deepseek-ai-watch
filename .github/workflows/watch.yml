@@ -19,6 +19,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: 同步到最新 main（重跑旧运行时不至于推不上去）
+        run: |
+          git fetch --depth=1 origin main
+          git reset --hard FETCH_HEAD
+
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -43,5 +48,5 @@ jobs:
             echo "本轮无更新"
           else
             git commit -m "feed: $(date -u +%FT%TZ)"
-            git push
+            git push || (git pull --rebase --no-edit origin main && git push)
           fi
