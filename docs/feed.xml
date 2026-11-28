@@ -313,17 +313,6 @@ Co-authored-by: Yi Zheng &amp;lt;positive1@deepseek.com&amp;gt;&lt;/pre&gt;</con
 Signed-off-by: bc15575202581 &amp;lt;bc15575202581@gmail.com&amp;gt;&lt;/pre&gt;</content>
   </entry>
   <entry>
-    <id>urn:deepseek-ai-watch:system:new-repo:bootstrap:2026-11-28T02:40:19Z</id>
-    <title>监控已启动，覆盖 44 个仓库</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
-    <updated>2026-11-28T02:40:19Z</updated>
-    <published>2026-11-28T02:40:19Z</published>
-    <author><name>deepseek-ai-watch</name></author>
-    <category term="system"/>
-    <category term="new-repo"/>
-    <content type="html">&lt;p&gt;已登记 44 个仓库的当前状态，后续更新将出现在此 feed。&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/da0bb41b49a21c89e5b6d6299202364a1adc0c7f</id>
     <title>[deepseek-harness] feat(client): load three Client packages as immediately dynamic plugi…</title>
     <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/da0bb41b49a21c89e5b6d6299202364a1adc0c7f"/>
