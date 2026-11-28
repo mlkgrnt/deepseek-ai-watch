@@ -70,8 +70,13 @@ python scripts/build_feed.py
 
 **3. 说明**
 
-`on.schedule` 保留着，作为 GitHub 恢复后的兜底；两条路径同时触发也不会冲突，
-`concurrency: watch` 会让它们串行，脚本本身幂等，无新内容时不产生提交。
+工作流**只有 `workflow_dispatch` 一个触发方式**，`on.schedule` 已移除——GitHub 的定时
+在该仓库实测不可用（见上文），留着只会制造偶发的重复运行。
+
+外部触发频率：cron-job.org 每 5 分钟一次。脚本幂等，无新内容时不产生提交，
+`concurrency: watch` 保证两轮不会并行。
+
+PAT 过期或被删后，dispatch 会静默返回 401，建议同时开启 cron-job.org 的失败邮件通知。
 
 ## 本地重置
 
