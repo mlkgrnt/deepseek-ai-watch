@@ -5,9 +5,20 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-11-28T09:42:17Z</updated>
+  <updated>2026-11-28T11:13:18Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/bfba1fdfafc28fd9eb9b8e91319033976339940c</id>
+    <title>[FlashMLA] Use float arithmetic when calculating `sm_scale_div_log2`</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/FlashMLA/commit/bfba1fdfafc28fd9eb9b8e91319033976339940c"/>
+    <updated>2026-11-28T11:13:18Z</updated>
+    <published>2026-11-28T11:13:18Z</published>
+    <author><name>interestingLSY</name></author>
+    <category term="FlashMLA"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Use float arithmetic when calculating `sm_scale_div_log2`&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/e5f35c4fbdb4ce93cb6a1fa04e64efd1f31a7d26</id>
     <title>[FlashMLA] Use a simplier method &amp; UB layout for softmax_vf</title>
