@@ -259,13 +259,16 @@ def entry_xml(entry):
 def write_feed(
     entries,
     repo_count,
-    path=FEED_FILE,
+    path=None,
     feed_id=FEED_ID,
     title=FEED_TITLE,
     subtitle=None,
-    self_url=PAGES_URL,
+    self_url=None,
     limit=MAX_ENTRIES,
 ):
+    # 默认值在调用时解析，别用模块常量做默认参数（会被 import 时钉死，测试也改不动）
+    path = path or FEED_FILE
+    self_url = PAGES_URL if self_url is None else self_url
     now = now_iso()
     entries = sorted(
         entries,
