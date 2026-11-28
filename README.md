@@ -41,6 +41,38 @@
 python scripts/build_feed.py
 ```
 
+## 外部定时触发（cron-job.org）
+
+本仓库新建后 `schedule` 长期不触发（REST `state: active`、配置全对、手动运行正常），
+实测 8 小时 0 次，同账号老仓库的日更任务也漂移 0.5–4 小时。因此改用外部定时器调用 dispatch。
+
+**1. 建 fine-grained token**
+
+- https://github.com/settings/personal-access-tokens/new
+- Resource owner：`mlkgrnt`；Repository access：Only select repositories → 本仓库
+- Permissions 只给 **Actions: Read and write**，其余全部 No access
+- Expiration 建议 90 天（过期后 dispatch 会返回 401，静默失效）
+
+**2. cron-job.org 建任务**
+
+| 项 | 值 |
+|---|---|
+| URL | `https://api.github.com/repos/mlkgrnt/deepseek-ai-watch/actions/workflows/watch.yml/dispatches` |
+| Method | `POST` |
+| Schedule | Every 15 minutes（或自定义 `8,23,38,53 * * * *`） |
+| Header | `Accept: application/vnd.github+json` |
+| Header | `Authorization: Bearer <TOKEN>` |
+| Header | `X-GitHub-Api-Version: 2022-11-28` |
+| Header | `Content-Type: application/json` |
+| Body | `{"ref":"main"}` |
+
+成功返回 **204 No Content**（无响应体）。建议在任务设置里开启记录响应，401 就是 token 过期。
+
+**3. 说明**
+
+`on.schedule` 保留着，作为 GitHub 恢复后的兜底；两条路径同时触发也不会冲突，
+`concurrency: watch` 会让它们串行，脚本本身幂等，无新内容时不产生提交。
+
 ## 本地重置
 
 删掉 `state.json` 和 `docs/feed.xml` 再跑一次，会重新登记当前状态（不输出历史）。
