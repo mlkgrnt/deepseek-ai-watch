@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:deepseek-ai-watch:deepseek-ai</id>
+  <title>deepseek-ai 全仓库更新</title>
+  <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
+  <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
+  <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
+  <updated>2026-11-28T00:12:30Z</updated>
+  <author><name>deepseek-ai watch</name></author>
+  <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:system:new-repo:bootstrap:2026-11-28T00:12:30Z</id>
+    <title>监控已启动，覆盖 44 个仓库</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
+    <updated>2026-11-28T00:12:30Z</updated>
+    <published>2026-11-28T00:12:30Z</published>
+    <author><name>deepseek-ai-watch</name></author>
+    <category term="system"/>
+    <category term="new-repo"/>
+    <content type="html">&lt;p&gt;已登记 44 个仓库的当前状态，后续更新将出现在此 feed。&lt;/p&gt;</content>
+  </entry>
+</feed>

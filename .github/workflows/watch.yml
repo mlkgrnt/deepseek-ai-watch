@@ -1,0 +1,47 @@
+name: watch deepseek-ai
+
+on:
+  schedule:
+    - cron: "0,15,30,45 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 抓取并生成 feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FEED_PUBLIC_URL: https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml
+        run: python scripts/build_feed.py
+
+      - name: 每月心跳（防止 60 天无活动被禁用）
+        run: |
+          if [ "$(date -u +%d)" = "01" ]; then date -u +%FT%TZ > .keepalive; fi
+
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/feed.xml state.json
+          if [ -f .keepalive ]; then git add .keepalive; fi
+          if git diff --cached --quiet; then
+            echo "本轮无更新"
+          else
+            git commit -m "feed: $(date -u +%FT%TZ)"
+            git push
+          fi

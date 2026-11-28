@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>deepseek-ai 全仓库更新 · Atom feed</title>
+<link rel="alternate" type="application/atom+xml" title="deepseek-ai 全仓库更新" href="feed.xml">
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --bg:#ffffff; --soft:#f6f8fa; --accent:#0b5cad; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e6edf3; --muted:#9198a1; --line:#30363d; --bg:#0d1117; --soft:#161b22; --accent:#4493f8; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px 80px; background:var(--bg); color:var(--fg);
+    font:15px/1.65 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size:22px; font-weight:600; margin:0 0 6px; letter-spacing:-0.01em; }
+  .sub { color:var(--muted); font-size:14px; margin:0 0 28px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:var(--soft); margin-bottom:22px; }
+  .url { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:13px;
+    word-break:break-all; color:var(--accent); }
+  .row { display:flex; gap:10px; align-items:center; margin-top:12px; flex-wrap:wrap; }
+  a.btn, button { font:inherit; font-size:13px; padding:7px 14px; border-radius:7px; cursor:pointer;
+    border:1px solid var(--line); background:var(--bg); color:var(--fg); text-decoration:none; }
+  a.btn:hover, button:hover { border-color:var(--accent); color:var(--accent); }
+  h2 { font-size:14px; font-weight:600; margin:32px 0 12px; color:var(--muted); text-transform:none; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:12px 0; border-bottom:1px solid var(--line); }
+  li:last-child { border-bottom:none; }
+  .t { font-size:14px; }
+  .t a { color:var(--fg); text-decoration:none; }
+  .t a:hover { color:var(--accent); text-decoration:underline; }
+  .m { color:var(--muted); font-size:12px; margin-top:3px; }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px;
+    background:var(--soft); border:1px solid var(--line); color:var(--muted); margin-right:6px; }
+  .foot { color:var(--muted); font-size:12px; margin-top:36px; }
+  .foot a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>deepseek-ai 全仓库更新</h1>
+  <p class="sub">聚合 github.com/deepseek-ai 下全部仓库的提交、发布与 tag，每 15 分钟检查一次。</p>
+
+  <div class="card">
+    <div class="url" id="feedurl">https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml</div>
+    <div class="row">
+      <a class="btn" id="sub" href="feed.xml">订阅此 feed</a>
+      <button id="copy">复制地址</button>
+    </div>
+  </div>
+
+  <h2>最新更新</h2>
+  <ul id="list"><li class="m">加载中…</li></ul>
+
+  <p class="foot">
+    feed 由 GitHub Actions 定时生成 · <a href="https://github.com/deepseek-ai">github.com/deepseek-ai</a> ·
+    <a href="https://github.com/mlkgrnt/deepseek-ai-watch">源码</a>
+  </p>
+</main>
+<script>
+(function () {
+  const feedUrl = new URL('feed.xml', location.href).href;
+  document.getElementById('sub').href = feedUrl;
+  document.getElementById('feedurl').textContent = feedUrl;
+
+  document.getElementById('copy').onclick = async function () {
+    try { await navigator.clipboard.writeText(feedUrl); this.textContent = '已复制'; }
+    catch (e) { this.textContent = '请手动复制'; }
+    setTimeout(() => { this.textContent = '复制地址'; }, 1500);
+  };
+
+  const list = document.getElementById('list');
+  const kindName = { commit: '提交', release: '发布', tag: 'Tag', 'new-repo': '仓库' };
+
+  fetch(feedUrl, { cache: 'no-store' })
+    .then(r => r.text())
+    .then(text => {
+      const doc = new DOMParser().parseFromString(text, 'application/atom+xml');
+      const entries = Array.from(doc.getElementsByTagName('entry')).slice(0, 20);
+      if (!entries.length) { list.innerHTML = '<li class="m">暂无更新</li>'; return; }
+      list.innerHTML = '';
+      entries.forEach(e => {
+        const get = t => { const n = e.getElementsByTagName(t)[0]; return n ? n.textContent : ''; };
+        const cats = Array.from(e.getElementsByTagName('category')).map(c => c.getAttribute('term'));
+        const kind = cats.find(c => kindName[c]) || 'commit';
+        const link = e.getElementsByTagName('link')[0];
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = link ? link.getAttribute('href') : '#';
+        a.textContent = get('title');
+        const t = document.createElement('div'); t.className = 't'; t.appendChild(a);
+        const m = document.createElement('div'); m.className = 'm';
+        const when = new Date(get('updated'));
+        m.textContent = (kindName[kind] || '') + ' · ' + (isNaN(when) ? '' : when.toLocaleString('zh-CN'));
+        li.appendChild(t); li.appendChild(m);
+        list.appendChild(li);
+      });
+    })
+    .catch(() => { list.innerHTML = '<li class="m">feed 暂时读取失败，直接订阅上面的地址即可。</li>'; });
+})();
+</script>
+</body>
+</html>
