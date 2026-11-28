@@ -2,7 +2,7 @@ name: watch deepseek-ai
 
 on:
   schedule:
-    - cron: "0,15,30,45 * * * *"
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
 
 permissions:
