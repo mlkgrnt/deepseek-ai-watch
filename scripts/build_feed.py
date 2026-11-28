@@ -267,7 +267,11 @@ def write_feed(
     limit=MAX_ENTRIES,
 ):
     now = now_iso()
-    entries = sorted(entries, key=lambda e: iso_to_dt(e["updated"]), reverse=True)[:limit]
+    entries = sorted(
+        entries,
+        key=lambda e: (iso_to_dt(e["updated"]), e.get("raw_id") or e["key"]),
+        reverse=True,
+    )[:limit]
     # feed 级 updated 取最新条目时间，避免无更新时每轮都改写文件产生空提交
     feed_updated = entries[0]["updated"] if entries else now
     subtitle = subtitle or f"github.com/{ORG} 全部 {repo_count} 个仓库的提交、发布与 tag"

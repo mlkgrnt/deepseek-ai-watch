@@ -489,6 +489,38 @@ with Zustand and Immer; code examples name the three packages through
 `/client`.&lt;/pre&gt;</content>
   </entry>
   <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e84374f19b56a4e3e08dea3f8cd9cd18d8ac6e74</id>
+    <title>[deepseek-harness] test(scripts): check external TypeScript consumers of three Client pa…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e84374f19b56a4e3e08dea3f8cd9cd18d8ac6e74"/>
+    <updated>2026-11-27T18:28:52Z</updated>
+    <published>2026-11-27T18:28:52Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(scripts): check external TypeScript consumers of three Client packages
+
+verify-client-package-consumer-types, part of `pnpm run hygiene` after
+the build, pins the type compatibility commitment to code outside the
+repository. It installs the built workspace packages into a temporary
+consumer project through node_modules and the package exports, and
+compiles the fixtures in scripts/fixtures/client-package-consumer/ as
+separate programs under NodeNext and Bundler resolution: package-root
+imports and augmentations only, /client only, both spellings in one
+file, and both spellings across two files in either order. Each program
+asserts the exact merged SlotMap and GlobalStandardProps keys, the owner
+types, that renderSlot accepts the augmented keys and rejects another
+one, and that both import specifiers read the same interface.
+
+A negative control compiles the mixed programs against a copy of
+ui-slots whose root types forward to ./client from a separate file; they
+must fail there. The fixtures resolve the packages only inside that
+temporary install, so the Host program, type-aware lint, and the
+repository spelling check skip them.
+
+The hygiene aggregate in scripts/run-gates.spec.ts lists the new
+client-package-consumer-types id after node-next-types.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9d746af29f1cbc67872b1e4b8e0a9a5fb759d9cb</id>
     <title>[deepseek-harness] docs(client): record the decision on three immediately Client packages</title>
     <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9d746af29f1cbc67872b1e4b8e0a9a5fb759d9cb"/>
@@ -523,66 +555,6 @@ historical exception that will be reduced over time, and keep
 client-store as the static Client library the shell seeds and bundles
 with Zustand and Immer; code examples name the three packages through
 `/client`.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e84374f19b56a4e3e08dea3f8cd9cd18d8ac6e74</id>
-    <title>[deepseek-harness] test(scripts): check external TypeScript consumers of three Client pa…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e84374f19b56a4e3e08dea3f8cd9cd18d8ac6e74"/>
-    <updated>2026-11-27T18:28:52Z</updated>
-    <published>2026-11-27T18:28:52Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(scripts): check external TypeScript consumers of three Client packages
-
-verify-client-package-consumer-types, part of `pnpm run hygiene` after
-the build, pins the type compatibility commitment to code outside the
-repository. It installs the built workspace packages into a temporary
-consumer project through node_modules and the package exports, and
-compiles the fixtures in scripts/fixtures/client-package-consumer/ as
-separate programs under NodeNext and Bundler resolution: package-root
-imports and augmentations only, /client only, both spellings in one
-file, and both spellings across two files in either order. Each program
-asserts the exact merged SlotMap and GlobalStandardProps keys, the owner
-types, that renderSlot accepts the augmented keys and rejects another
-one, and that both import specifiers read the same interface.
-
-A negative control compiles the mixed programs against a copy of
-ui-slots whose root types forward to ./client from a separate file; they
-must fail there. The fixtures resolve the packages only inside that
-temporary install, so the Host program, type-aware lint, and the
-repository spelling check skip them.
-
-The hygiene aggregate in scripts/run-gates.spec.ts lists the new
-client-package-consumer-types id after node-next-types.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/30dac4237f8b80c0770d7911b36f996dd26900a2</id>
-    <title>[deepseek-harness] feat(scripts): require /client where the package root reuses ./client…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/30dac4237f8b80c0770d7911b36f996dd26900a2"/>
-    <updated>2026-11-27T18:28:52Z</updated>
-    <published>2026-11-27T18:28:52Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(scripts): require /client where the package root reuses ./client types
-
-verify-client-packages reads every module specifier in repository
-TypeScript outside vendor/ (import and export declarations, import()
-expressions and types, require and vi.mock-family calls, and declare
-module names) and rejects one that names the root of a workspace package
-whose root `types` equal its own `./client` types, a set it reads from
-the manifests: ui-slots, ui-primitives and ui-dockkit. client-store
-keeps its own root declarations and stays out of the rule. In
-the repository such a root resolves to the Host entry under src/, which
-has neither the /client exports nor their declarations, so repository
-code names these packages through &amp;lt;package&amp;gt;/client for values, types,
-and augmentations; the diagnostic states why. The gate fails when no
-manifest qualifies or the scan finds no augmentation, which guards
-against an empty corpus.
-
-A ui-slots spec augments SlotMap through /client and reads the merged
-entry through the /client import.&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6480899de0dba62e10f39f7d6b166cf661a24259</id>
@@ -628,6 +600,34 @@ lib/client.js registers with a browser module loader; every other
 @deepseek-ai specifier, client-store and token-meter/client included,
 stays on its built entry. Generated catalogs and the lockfile are
 refreshed.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/30dac4237f8b80c0770d7911b36f996dd26900a2</id>
+    <title>[deepseek-harness] feat(scripts): require /client where the package root reuses ./client…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/30dac4237f8b80c0770d7911b36f996dd26900a2"/>
+    <updated>2026-11-27T18:28:52Z</updated>
+    <published>2026-11-27T18:28:52Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(scripts): require /client where the package root reuses ./client types
+
+verify-client-packages reads every module specifier in repository
+TypeScript outside vendor/ (import and export declarations, import()
+expressions and types, require and vi.mock-family calls, and declare
+module names) and rejects one that names the root of a workspace package
+whose root `types` equal its own `./client` types, a set it reads from
+the manifests: ui-slots, ui-primitives and ui-dockkit. client-store
+keeps its own root declarations and stays out of the rule. In
+the repository such a root resolves to the Host entry under src/, which
+has neither the /client exports nor their declarations, so repository
+code names these packages through &amp;lt;package&amp;gt;/client for values, types,
+and augmentations; the diagnostic states why. The gate fails when no
+manifest qualifies or the scan finds no augmentation, which guards
+against an empty corpus.
+
+A ui-slots spec augments SlotMap through /client and reads the merged
+entry through the /client import.&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/23ad15c40aa1edc2cc9ecbb7fb5166a2252641d9</id>
