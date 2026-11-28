@@ -3,8 +3,8 @@
 把 `github.com/deepseek-ai` 组织下**全部仓库**的提交、发布和 tag 聚合成一个 Atom feed，供 RSS 阅读器订阅。
 
 - 订阅地址：https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml
-- 无需服务器、无需 token（只读公开端点）、不消耗 GitHub API 配额
-- GitHub Actions 每 15 分钟跑一次，有更新才提交
+- 抓取只读公开端点，不需要 token、不消耗 GitHub API 配额
+- 由 GitHub Actions 执行，cron-job.org 每 5 分钟触发一次，有更新才提交
 
 ## 工作原理
 
@@ -20,63 +20,74 @@
 `docs/` 由 GitHub Pages 托管（main 分支 /docs），所以 feed 的 `Content-Type` 是 `application/xml`，
 不会像 `raw.githubusercontent.com` 那样返回 `text/plain` 被部分阅读器拒收。
 
-## 已知限制
+## 为什么不用 `on.schedule`
 
-| 限制 | 说明 |
+本仓库早期用 `on.schedule`，实测：建仓后 8 小时里 11 个 cron 槽位 **0 次触发**，
+期间 `workflow_dispatch` 手动运行每次都成功；同账号老仓库的日更任务漂移 0.5–4 小时。
+换过 cron 分钟、禁用再启用、改名重建仓库，均无效。
+
+结论是 GitHub 侧的调度队列不保证送达，且失败完全静默（没有失败运行、没有通知）。
+因此工作流只保留 `workflow_dispatch`，定时交给外部服务触发。
+
+## 部署到自己的账号
+
+**1. 建仓库并开启 Pages**
+
+把本仓库内容推到你自己的 `<owner>/<repo>`，然后在 Settings → Pages 选
+`main` 分支 / `docs` 目录。订阅地址变成 `https://<owner>.github.io/<repo>/feed.xml`。
+
+**2. 建 fine-grained token**
+
+打开 https://github.com/settings/personal-access-tokens/new
+
+| 字段 | 值 |
 |---|---|
-| 延迟非实时 | GitHub 定时任务最小 5 分钟，实际常见 5–20 分钟，高峰期可能跳过 |
-| 只覆盖默认分支 | `commits.atom` 只给默认分支最近 20 条 |
-| 60 天空转会停用 | 每月 1 号写一次 `.keepalive` 心跳 commit 规避 |
+| Resource owner | `<owner>` |
+| Repository access | Only select repositories → `<repo>` |
+| Permissions | 只给 **Actions: Read and write**，其余全部 No access |
+| Expiration | 按需；过期后 dispatch 会返回 401 且静默失效 |
 
-## 改配置
-
-- 换监控目标：改 `scripts/build_feed.py` 里的 `ORG`
-- 改排除规则：`EXCLUDE_PREFIXES`
-- 改轮询频率：`.github/workflows/watch.yml` 里的 cron
-- 改 feed 容量：`MAX_ENTRIES`
-
-改完本地验证：
-
-```bash
-python scripts/build_feed.py
-```
-
-## 外部定时触发（cron-job.org）
-
-本仓库新建后 `schedule` 长期不触发（REST `state: active`、配置全对、手动运行正常），
-实测 8 小时 0 次，同账号老仓库的日更任务也漂移 0.5–4 小时。因此改用外部定时器调用 dispatch。
-
-**1. 建 fine-grained token**
-
-- https://github.com/settings/personal-access-tokens/new
-- Resource owner：`mlkgrnt`；Repository access：Only select repositories → 本仓库
-- Permissions 只给 **Actions: Read and write**，其余全部 No access
-- Expiration 建议 90 天（过期后 dispatch 会返回 401，静默失效）
-
-**2. cron-job.org 建任务**
+**3. cron-job.org 建任务**
 
 | 项 | 值 |
 |---|---|
-| URL | `https://api.github.com/repos/mlkgrnt/deepseek-ai-watch/actions/workflows/watch.yml/dispatches` |
+| URL | `https://api.github.com/repos/<owner>/<repo>/actions/workflows/watch.yml/dispatches` |
 | Method | `POST` |
-| Schedule | Every 15 minutes（或自定义 `8,23,38,53 * * * *`） |
+| Schedule | 每 5 分钟（或自定义 `8,23,38,53 * * * *`） |
 | Header | `Accept: application/vnd.github+json` |
 | Header | `Authorization: Bearer <TOKEN>` |
 | Header | `X-GitHub-Api-Version: 2022-11-28` |
 | Header | `Content-Type: application/json` |
 | Body | `{"ref":"main"}` |
 
-成功返回 **204 No Content**（无响应体）。建议在任务设置里开启记录响应，401 就是 token 过期。
+成功返回 **204 No Content**（无响应体）。建议在任务里开启记录响应和失败邮件通知：
+401 表示 token 失效，`{"ref":"main"}` 写错会是 422，仓库名或文件名写错是 404。
 
-**3. 说明**
+> 换到自己账号时，仓库里还有三处硬编码的地址需要一起改：
+> `.github/workflows/watch.yml` 的 `FEED_PUBLIC_URL`、
+> `docs/index.html` 里显示的订阅地址和「源码」链接。
 
-工作流**只有 `workflow_dispatch` 一个触发方式**，`on.schedule` 已移除——GitHub 的定时
-在该仓库实测不可用（见上文），留着只会制造偶发的重复运行。
+## 已知限制
 
-外部触发频率：cron-job.org 每 5 分钟一次。脚本幂等，无新内容时不产生提交，
-`concurrency: watch` 保证两轮不会并行。
+| 限制 | 说明 |
+|---|---|
+| 依赖外部定时器 | 只有一个触发源，cron-job.org 故障或 token 失效会导致停更且不报错 |
+| 延迟 | 5 分钟轮询 + 单轮执行 30–60 秒，最坏约 6 分钟才进 feed |
+| 只覆盖默认分支 | `commits.atom` 只给默认分支最近 20 条 |
+| 抓取量 | 每轮 132 个请求（44 仓库 × 3），5 分钟频率下约 3.8 万次/天 |
 
-PAT 过期或被删后，dispatch 会静默返回 401，建议同时开启 cron-job.org 的失败邮件通知。
+## 改配置
+
+- 换监控目标：改 `scripts/build_feed.py` 里的 `ORG`
+- 改排除规则：`EXCLUDE_PREFIXES`
+- 改 feed 容量：`MAX_ENTRIES`
+- 改触发频率：改 cron-job.org 任务的时间表，不用动仓库
+
+改完本地验证：
+
+```bash
+python scripts/build_feed.py
+```
 
 ## 本地重置
 
