@@ -23,6 +23,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ORG = "deepseek-ai"
+DSH_REPO = "deepseek-harness"
 EXCLUDE_PREFIXES = ("awesome-",)
 MAX_ENTRIES = 300
 SEEN_CAP = 40
@@ -151,11 +152,12 @@ def save_state(state):
     )
 
 
-def load_existing_entries():
-    if not FEED_FILE.exists():
+def load_existing_entries(path=None):
+    path = path or FEED_FILE
+    if not path.exists():
         return []
     try:
-        root = ET.parse(FEED_FILE).getroot()
+        root = ET.parse(path).getroot()
     except ET.ParseError:
         return []
     keep = []
@@ -185,6 +187,15 @@ def load_existing_entries():
             }
         )
     return keep
+
+
+def load_all_entries():
+    """三份 feed 各自维护窗口，取并集，避免高频仓库把其他仓库挤出保留区间。"""
+    merged = {}
+    for path in (FEED_FILE, DOCS / "feed-dsh.xml", DOCS / "feed-rest.xml"):
+        for entry in load_existing_entries(path):
+            merged.setdefault(mkkey(entry), entry)
+    return list(merged.values())
 
 
 def now_iso():
@@ -245,33 +256,71 @@ def entry_xml(entry):
     )
 
 
-def write_feed(entries, repo_count):
+def write_feed(
+    entries,
+    repo_count,
+    path=FEED_FILE,
+    feed_id=FEED_ID,
+    title=FEED_TITLE,
+    subtitle=None,
+    self_url=PAGES_URL,
+    limit=MAX_ENTRIES,
+):
     now = now_iso()
-    entries = sorted(entries, key=lambda e: iso_to_dt(e["updated"]), reverse=True)[
-        :MAX_ENTRIES
-    ]
+    entries = sorted(entries, key=lambda e: iso_to_dt(e["updated"]), reverse=True)[:limit]
     # feed 级 updated 取最新条目时间，避免无更新时每轮都改写文件产生空提交
     feed_updated = entries[0]["updated"] if entries else now
+    subtitle = subtitle or f"github.com/{ORG} 全部 {repo_count} 个仓库的提交、发布与 tag"
     head = (
         '<?xml version="1.0" encoding="utf-8"?>\n'
         '<feed xmlns="http://www.w3.org/2005/Atom">\n'
-        f"  <id>{FEED_ID}</id>\n"
-        f"  <title>{escape(FEED_TITLE)}</title>\n"
-        f"  <subtitle>github.com/{ORG} 全部 {repo_count} 个仓库的提交、发布与 tag</subtitle>\n"
+        f"  <id>{feed_id}</id>\n"
+        f"  <title>{escape(title)}</title>\n"
+        f"  <subtitle>{escape(subtitle)}</subtitle>\n"
         f'  <link rel="alternate" type="text/html" href="{FEED_LINK}"/>\n'
     )
-    if PAGES_URL:
-        head += (
-            f'  <link rel="self" type="application/atom+xml" href="{PAGES_URL}"/>\n'
-        )
+    if self_url:
+        head += f'  <link rel="self" type="application/atom+xml" href="{self_url}"/>\n'
     head += (
         f"  <updated>{feed_updated}</updated>\n"
         f"  <author><name>{ORG} watch</name></author>\n"
         f"  <generator uri=\"https://github.com/mlkgrnt/deepseek-ai-watch\">deepseek-ai-watch</generator>\n"
     )
-    DOCS.mkdir(parents=True, exist_ok=True)
-    FEED_FILE.write_text(head + "".join(entry_xml(e) for e in entries) + "</feed>\n", "utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(head + "".join(entry_xml(e) for e in entries) + "</feed>\n", "utf-8")
     return entries
+
+
+def sibling_url(filename):
+    """由主 feed 的公开地址推导子集 feed 的地址。"""
+    if not PAGES_URL:
+        return ""
+    return PAGES_URL.rsplit("/", 1)[0] + "/" + filename
+
+
+def write_subset_feeds(entries, repo_count):
+    """同一份数据派生出两个子集：只看 dsh、以及除 dsh 之外。"""
+    dsh = [e for e in entries if e["repo"] == DSH_REPO]
+    rest = [e for e in entries if e["repo"] not in (DSH_REPO, "system")]
+    write_feed(
+        dsh,
+        repo_count,
+        path=DOCS / "feed-dsh.xml",
+        feed_id=f"{FEED_ID}:dsh",
+        title=f"{DSH_REPO} 更新",
+        subtitle=f"仅 github.com/{ORG}/{DSH_REPO} 的提交、发布与 tag",
+        self_url=sibling_url("feed-dsh.xml"),
+    )
+    write_feed(
+        rest,
+        repo_count,
+        path=DOCS / "feed-rest.xml",
+        feed_id=f"{FEED_ID}:rest",
+        title=f"{ORG} 更新（不含 {DSH_REPO}）",
+        subtitle=f"github.com/{ORG} 除 {DSH_REPO} 外全部仓库的提交、发布与 tag",
+        self_url=sibling_url("feed-rest.xml"),
+    )
+    print(f"子集 feed：dsh {len(dsh)} 条，其余 {len(rest)} 条")
 
 
 def fetch_one(task):
@@ -350,14 +399,17 @@ def main():
         ]
         save_state(state)
         entries = write_feed(new_entries, len(repos))
+        write_subset_feeds(new_entries, len(repos))
         print(f"feed 写入 {len(entries)} 条")
         return
 
     save_state(state)
-    merged = {mkkey(e): e for e in load_existing_entries()}
+    merged = {mkkey(e): e for e in load_all_entries()}
     for entry in new_entries:
         merged.setdefault(mkkey(entry), entry)
-    entries = write_feed(list(merged.values()), len(repos))
+    all_entries = list(merged.values())
+    entries = write_feed(all_entries, len(repos))
+    write_subset_feeds(all_entries, len(repos))
     print(f"新增 {len(new_entries)} 条，feed 共 {len(entries)} 条")
 
 

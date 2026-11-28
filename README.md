@@ -2,7 +2,9 @@
 
 把 `github.com/deepseek-ai` 组织下**全部仓库**的提交、发布和 tag 聚合成一个 Atom feed，供 RSS 阅读器订阅。
 
-- 订阅地址：https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml
+- 订阅地址（全部仓库）：https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml
+- 仅 `deepseek-harness`：https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml
+- 不含 `deepseek-harness`（模型与基建）：https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml
 - 抓取只读公开端点，不需要 token、不消耗 GitHub API 配额
 - 由 GitHub Actions 执行，cron-job.org 每 5 分钟触发一次，有更新才提交
 
@@ -16,6 +18,18 @@
    - `.../releases.atom`、`.../tags.atom`
 3. 用 `state.json` 里记录的已见 entry id 去重，首次运行只登记不输出
 4. 与已有 `docs/feed.xml` 合并、按时间倒序保留最近 300 条，写回 `docs/feed.xml`
+
+三份 feed 用同一份数据派生：
+
+| 文件 | 内容 |
+|---|---|
+| `feed.xml` | 全部仓库 |
+| `feed-dsh.xml` | 只有 `deepseek-harness` |
+| `feed-rest.xml` | 除 `deepseek-harness` 外的所有仓库 |
+
+`deepseek-harness` 的提交频率远高于其他仓库（几小时能有二十来条），如果子集直接从
+主 feed 截断后的 300 条里筛，其余仓库会被挤出保留窗口。所以每份 feed 各自维护自己的
+300 条，渲染前取三者并集。
 
 `docs/` 由 GitHub Pages 托管（main 分支 /docs），所以 feed 的 `Content-Type` 是 `application/xml`，
 不会像 `raw.githubusercontent.com` 那样返回 `text/plain` 被部分阅读器拒收。
@@ -91,4 +105,4 @@ python scripts/build_feed.py
 
 ## 本地重置
 
-删掉 `state.json` 和 `docs/feed.xml` 再跑一次，会重新登记当前状态（不输出历史）。
+删掉 `state.json` 和 `docs/` 下的三个 feed 再跑一次，会重新登记当前状态（不输出历史）。
