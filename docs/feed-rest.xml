@@ -5,9 +5,24 @@
   <subtitle>github.com/deepseek-ai 除 deepseek-harness 与 dsh-* 外全部仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml"/>
-  <updated>2026-11-28T11:13:18Z</updated>
+  <updated>2026-12-01T11:09:44Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/700814822b63fd04b73146b7deb346380cd90351</id>
+    <title>[DeepInfer] update: inference runtime, dependencies and docs</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351"/>
+    <updated>2026-12-01T11:09:44Z</updated>
+    <published>2026-12-01T11:09:44Z</published>
+    <author><name>hkeee21</name></author>
+    <category term="DeepInfer"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;update: inference runtime, dependencies and docs
+
+Update NVIDIA and Ascend inference paths and public dependencies.
+Refresh benchmarks, decode PPL baselines and deployment documentation,
+including off-peak revenue figures.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/bfba1fdfafc28fd9eb9b8e91319033976339940c</id>
     <title>[FlashMLA] Use float arithmetic when calculating `sm_scale_div_log2`</title>
