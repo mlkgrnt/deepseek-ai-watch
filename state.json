@@ -799,7 +799,33 @@
     "tag:github.com,2008:Grit::Commit/c08965488e09a2973f22a21013a7166b3906c0f5",
     "tag:github.com,2008:Grit::Commit/5b8103ecbf6afa92bcb639b9a31f54293d4a4cc2",
     "tag:github.com,2008:Grit::Commit/7cab612acfc0fa00fd24a1e28a0fb1f23abe03b8",
-    "tag:github.com,2008:Grit::Commit/5ab3578f4a84e13eeb2a22da93ec6266cacd50d4"
+    "tag:github.com,2008:Grit::Commit/5ab3578f4a84e13eeb2a22da93ec6266cacd50d4",
+    "tag:github.com,2008:Grit::Commit/103dba4b8ac104f1fed096b6adc534057419f56a",
+    "tag:github.com,2008:Grit::Commit/4ad615d8354282d27d359ef36caa53985ecd2d90",
+    "tag:github.com,2008:Grit::Commit/65ff28a832beb4be9294c4df3091eb01f5ff10d6",
+    "tag:github.com,2008:Grit::Commit/e0840980715b68f90a0b0e3c64be8fc715ceb20f",
+    "tag:github.com,2008:Grit::Commit/c60d95372cb0ca0912b10726cfde41a899b69f1d",
+    "tag:github.com,2008:Grit::Commit/42c3c9f669d0f1e925edea6314551d0eed111323",
+    "tag:github.com,2008:Grit::Commit/fdf525165857e8af17d558b6ad858dbcd4e4b491",
+    "tag:github.com,2008:Grit::Commit/1665a8fa31b1e64614d98c73b611ba8aefbf6d26",
+    "tag:github.com,2008:Grit::Commit/8ba60cef9c1e80daf8422ddc97cdd4245a10d62e",
+    "tag:github.com,2008:Grit::Commit/77a1c5470bc323be8783877b25190342bc095a1f",
+    "tag:github.com,2008:Grit::Commit/5531f6bd1d339e4f0a663c7a5439138ff9f7f9b2",
+    "tag:github.com,2008:Grit::Commit/71d9a8c0ba092497064273b105e43d2b40349f94",
+    "tag:github.com,2008:Grit::Commit/626b3ffc95c3bfeb44c5d8df701d8138a0bc0094",
+    "tag:github.com,2008:Grit::Commit/15479451beacbb19d1af19eaaa31a2b655e756ce",
+    "tag:github.com,2008:Grit::Commit/927310fc5ebe6c1ee3e7278025426529cda73a5e",
+    "tag:github.com,2008:Grit::Commit/06768d1952237c2f68427b81538913586eb5a3f3",
+    "tag:github.com,2008:Grit::Commit/7061f003702ae032891154acfecb7c1799d5f747",
+    "tag:github.com,2008:Grit::Commit/c70ab48bdbe095b038142fb6b686b77c7561f4d9",
+    "tag:github.com,2008:Grit::Commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b",
+    "tag:github.com,2008:Grit::Commit/b0b35a3648ab3d8e2d717e943a1d3d49d9c81e01"
+   ],
+   "release": [
+    "tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5"
+   ],
+   "tag": [
+    "tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5"
    ]
   },
   "dsh-node-addon-require-builtin": {
