@@ -3,8 +3,8 @@
 把 `github.com/deepseek-ai` 组织下**全部仓库**的提交、发布和 tag 聚合成一个 Atom feed，供 RSS 阅读器订阅。
 
 - 订阅地址（全部仓库）：https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml
-- 仅 `deepseek-harness`：https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml
-- 不含 `deepseek-harness`（模型与基建）：https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml
+- 仅 dsh 相关仓库（`deepseek-harness` 与 `dsh-*`）：https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml
+- 不含 dsh 相关仓库（模型与基建）：https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml
 - 抓取只读公开端点，不需要 token、不消耗 GitHub API 配额
 - 由 GitHub Actions 执行，cron-job.org 每 5 分钟触发一次，有更新才提交
 
@@ -24,8 +24,11 @@
 | 文件 | 内容 |
 |---|---|
 | `feed.xml` | 全部仓库 |
-| `feed-dsh.xml` | 只有 `deepseek-harness` |
-| `feed-rest.xml` | 除 `deepseek-harness` 外的所有仓库 |
+| `feed-dsh.xml` | `deepseek-harness` + 所有 `dsh-*` 仓库 |
+| `feed-rest.xml` | 以上之外的所有仓库 |
+
+dsh 相关仓库既可能发在主仓 `deepseek-harness`，也可能以 `dsh-` 前缀单独开仓
+（如 `dsh-libreoffice-kit`、`dsh-superagent-prototype`），所以按前缀判定，不只匹配仓库全名。
 
 `deepseek-harness` 的提交频率远高于其他仓库（几小时能有二十来条），如果子集直接从
 主 feed 截断后的 300 条里筛，其余仓库会被挤出保留窗口。所以每份 feed 各自维护自己的

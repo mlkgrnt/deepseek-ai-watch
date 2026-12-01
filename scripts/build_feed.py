@@ -24,6 +24,7 @@ from xml.sax.saxutils import escape
 
 ORG = "deepseek-ai"
 DSH_REPO = "deepseek-harness"
+DSH_PREFIX = "dsh-"
 EXCLUDE_PREFIXES = ("awesome-",)
 MAX_ENTRIES = 300
 SEEN_CAP = 40
@@ -305,17 +306,22 @@ def sibling_url(filename):
     return PAGES_URL.rsplit("/", 1)[0] + "/" + filename
 
 
+def is_dsh(repo):
+    """dsh 相关仓库既可能是主仓，也可能是以 dsh- 开头单独发的子项目。"""
+    return repo == DSH_REPO or repo.startswith(DSH_PREFIX)
+
+
 def write_subset_feeds(entries, repo_count):
     """同一份数据派生出两个子集：只看 dsh、以及除 dsh 之外。"""
-    dsh = [e for e in entries if e["repo"] == DSH_REPO]
-    rest = [e for e in entries if e["repo"] not in (DSH_REPO, "system")]
+    dsh = [e for e in entries if is_dsh(e["repo"])]
+    rest = [e for e in entries if e["repo"] != "system" and not is_dsh(e["repo"])]
     write_feed(
         dsh,
         repo_count,
         path=DOCS / "feed-dsh.xml",
         feed_id=f"{FEED_ID}:dsh",
-        title=f"{DSH_REPO} 更新",
-        subtitle=f"仅 github.com/{ORG}/{DSH_REPO} 的提交、发布与 tag",
+        title=f"{DSH_REPO} / {DSH_PREFIX}* 更新",
+        subtitle=f"github.com/{ORG} 下 {DSH_REPO} 与 {DSH_PREFIX}* 仓库的提交、发布与 tag",
         self_url=sibling_url("feed-dsh.xml"),
     )
     write_feed(
@@ -323,8 +329,8 @@ def write_subset_feeds(entries, repo_count):
         repo_count,
         path=DOCS / "feed-rest.xml",
         feed_id=f"{FEED_ID}:rest",
-        title=f"{ORG} 更新（不含 {DSH_REPO}）",
-        subtitle=f"github.com/{ORG} 除 {DSH_REPO} 外全部仓库的提交、发布与 tag",
+        title=f"{ORG} 更新（不含 dsh 相关仓库）",
+        subtitle=f"github.com/{ORG} 除 {DSH_REPO} 与 {DSH_PREFIX}* 外全部仓库的提交、发布与 tag",
         self_url=sibling_url("feed-rest.xml"),
     )
     print(f"子集 feed：dsh {len(dsh)} 条，其余 {len(rest)} 条")

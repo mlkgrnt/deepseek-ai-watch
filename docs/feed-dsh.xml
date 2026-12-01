@@ -1,13 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:deepseek-ai-watch:deepseek-ai:dsh</id>
-  <title>deepseek-harness 更新</title>
-  <subtitle>仅 github.com/deepseek-ai/deepseek-harness 的提交、发布与 tag</subtitle>
+  <title>deepseek-harness / dsh-* 更新</title>
+  <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-11-28T13:16:16Z</updated>
+  <updated>2026-12-01T06:44:50Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:release:tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5</id>
+    <title>[dsh-libreoffice-kit] LibreOffice Kit 0.2.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.5"/>
+    <updated>2026-12-01T06:44:50Z</updated>
+    <published>2026-12-01T06:44:50Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;LibreOffice Kit 0.2.5 Node API. The engines remain the published 0.2.4 packages.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:tag:tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5</id>
+    <title>[dsh-libreoffice-kit] LibreOffice Kit 0.2.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.5"/>
+    <updated>2026-12-01T06:44:50Z</updated>
+    <published>2026-12-01T06:44:50Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request #102 from deepseek-harness/release/0.2.5&lt;/p&gt;
+
+&lt;p&gt;release: 准备 LibreOffice Kit 0.2.5（沿用已发布的 0.2.4 引擎，不重编）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/103dba4b8ac104f1fed096b6adc534057419f56a</id>
+    <title>[dsh-libreoffice-kit] Merge pull request #102 from deepseek-harness/release/0.2.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/103dba4b8ac104f1fed096b6adc534057419f56a"/>
+    <updated>2026-12-01T05:06:16Z</updated>
+    <published>2026-12-01T05:06:16Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #102 from deepseek-harness/release/0.2.5
+
+release: 准备 LibreOffice Kit 0.2.5（沿用已发布的 0.2.4 引擎，不重编）&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/4ad615d8354282d27d359ef36caa53985ecd2d90</id>
+    <title>[dsh-libreoffice-kit] release: prepare LibreOffice Kit 0.2.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/4ad615d8354282d27d359ef36caa53985ecd2d90"/>
+    <updated>2026-12-01T02:38:31Z</updated>
+    <published>2026-12-01T02:38:31Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: prepare LibreOffice Kit 0.2.5
+
+The Node API becomes 0.2.5 and keeps the published 0.2.4 engines: no engine
+source changed since the 0.2.4 tag, so rebuilding them would only restamp the
+manifests. ENGINE_VERSION reports the API version while ENGINE_VERSIONS pins
+the retained platforms, and retained-engines.json records each published
+archive by registry URL, integrity, size and installation identity.
+
+`release:pack` therefore attaches the Node API alone and records the engines as
+existing npm dependencies, so publication stages one new package and existing
+installations keep the engine bytes they already downloaded.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/65ff28a832beb4be9294c4df3091eb01f5ff10d6</id>
+    <title>[dsh-libreoffice-kit] Merge pull request #101 from deepseek-harness/fix/windows-render-dead…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/65ff28a832beb4be9294c4df3091eb01f5ff10d6"/>
+    <updated>2026-12-01T02:25:22Z</updated>
+    <published>2026-12-01T02:25:22Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #101 from deepseek-harness/fix/windows-render-deadlock
+
+fix(entry): Windows 渲染 helper 先退出、后送达错误响应时仍排空管道，修复永久死锁&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/e0840980715b68f90a0b0e3c64be8fc715ceb20f</id>
+    <title>[dsh-libreoffice-kit] fix(entry): drain Windows render helpers that exit before their error…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/e0840980715b68f90a0b0e3c64be8fc715ceb20f"/>
+    <updated>2026-11-30T14:14:06Z</updated>
+    <published>2026-11-30T14:14:06Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(entry): drain Windows render helpers that exit before their error response
+
+On Windows the render helper can exit before the 5 ms PeekNamedPipe poll reads
+its {&amp;quot;ok&amp;quot;:false} line. The exit-time resume() then lands on an already flowing
+stream; the renderer rejects, readline.close() pauses stdout, and the next poll
+pushes EOF into a paused stream that never emits &amp;#39;end&amp;#39;. finished(), the helper
+&amp;#39;close&amp;#39; and the renderer&amp;#39;s final `await closed` then never settle: the
+ConversionError is lost, the converter stays busy, and timeoutMs cannot fire.
+
+- windowsPipes(): call read(0) after push(null), as Node&amp;#39;s own pipe sockets do
+  at EOF, so a reader that paused with an empty buffer still ends.
+- renderImagesWithNative(): resume stdout after closing readline, so output that
+  follows a rejected response is discarded and the helper drains on every
+  platform.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.3</id>
     <title>[deepseek-harness] v0.2.3-alpha.3</title>
@@ -797,5 +892,239 @@ package-asset media types for the asset route, the WebWorker preview
 copy, and the asset import declarations. verify-client-packages reads
 the url() references of imported dependency stylesheets, and rejects a
 bare stylesheet import that does not resolve from the package.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/c60d95372cb0ca0912b10726cfde41a899b69f1d</id>
+    <title>[dsh-libreoffice-kit] Merge pull request #98 from deepseek-harness/release/0.2.5-rc1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/c60d95372cb0ca0912b10726cfde41a899b69f1d"/>
+    <updated>2026-11-27T07:41:13Z</updated>
+    <published>2026-11-27T07:41:13Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #98 from deepseek-harness/release/0.2.5-rc1
+
+release: prepare LibreOffice Kit 0.2.5-rc1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/42c3c9f669d0f1e925edea6314551d0eed111323</id>
+    <title>[dsh-libreoffice-kit] release: prepare LibreOffice Kit 0.2.5-rc1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/42c3c9f669d0f1e925edea6314551d0eed111323"/>
+    <updated>2026-11-27T07:35:37Z</updated>
+    <published>2026-11-27T07:35:37Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: prepare LibreOffice Kit 0.2.5-rc1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/fdf525165857e8af17d558b6ad858dbcd4e4b491</id>
+    <title>[dsh-libreoffice-kit] Merge pull request #97 from deepseek-harness/fix/frame-forwarding-no-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/fdf525165857e8af17d558b6ad858dbcd4e4b491"/>
+    <updated>2026-11-26T09:50:40Z</updated>
+    <published>2026-11-26T09:50:40Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #97 from deepseek-harness/fix/frame-forwarding-no-senders
+
+fix(frame-forwarding): macOS 改用 no-senders 通知检测对端，修复 Mach 引用和权利泄漏&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/1665a8fa31b1e64614d98c73b611ba8aefbf6d26</id>
+    <title>[dsh-libreoffice-kit] fix(frame-forwarding): watch Mach peers through no-senders notices on…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/1665a8fa31b1e64614d98c73b611ba8aefbf6d26"/>
+    <updated>2026-11-26T09:42:01Z</updated>
+    <published>2026-11-26T09:42:01Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): watch Mach peers through no-senders notices on our own ports
+
+transport.cc takes the DSH #8440 change. A dead-name notice carries one more reference to the dead name, which its receiver owns, so a connection that stopped reading with such a notice still queued, as one does after a goodbye, left that reference in the process; a forged notice could also leave a send-once right behind. Each side now hands its peer the single send right to its own receive port and watches that port for MACH_NOTIFY_NO_SENDERS, whose notice carries no port reference; a peer that vanished before the request is found when a receive times out. receive_mach refuses a reply right before any other check and accepts a no-senders notice only from the kernel on a watched connection port. The SDK receipt records the new transport.cc hash.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/8ba60cef9c1e80daf8422ddc97cdd4245a10d62e</id>
+    <title>[dsh-libreoffice-kit] Merge pull request #96 from deepseek-harness/release/0.2.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/8ba60cef9c1e80daf8422ddc97cdd4245a10d62e"/>
+    <updated>2026-11-26T08:45:55Z</updated>
+    <published>2026-11-26T08:45:55Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #96 from deepseek-harness/release/0.2.4
+
+release: 准备 LibreOffice Kit 0.2.4（frame-forwarding 协议 v2、Linux x64 / ARM64 原生引擎）&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/77a1c5470bc323be8783877b25190342bc095a1f</id>
+    <title>[dsh-libreoffice-kit] fix(frame-forwarding): release the reference a dead-name notice carries</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/77a1c5470bc323be8783877b25190342bc095a1f"/>
+    <updated>2026-11-26T08:16:04Z</updated>
+    <published>2026-11-26T08:16:04Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): release the reference a dead-name notice carries
+
+transport.cc takes the DSH #8440 fix. A dead-name notice carries one more reference to the dead name, which its receiver owns, but receive_mach only destroyed the message, and destroying it does not release the name the notice carries in a plain field. Every peer that died therefore left a dead name behind for the rest of the process. The receiver now checks the notice&amp;#39;s size, releases that reference, and ignores a notice for a port the connection has already replaced instead of ending the connection. The SDK receipt records the new transport.cc hash.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/5531f6bd1d339e4f0a663c7a5439138ff9f7f9b2</id>
+    <title>[dsh-libreoffice-kit] fix(frame-forwarding): destroy Mach messages that carry unexpected po…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/5531f6bd1d339e4f0a663c7a5439138ff9f7f9b2"/>
+    <updated>2026-11-26T07:13:48Z</updated>
+    <published>2026-11-26T07:13:48Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): destroy Mach messages that carry unexpected port rights
+
+Sync transport.cc byte-for-byte with DSH #8440 at f5077b68976. Reject messages carrying an unexpected descriptor or header reply right so mach_msg_destroy releases the rights, and update the SDK source receipt SHA-256.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/71d9a8c0ba092497064273b105e43d2b40349f94</id>
+    <title>[dsh-libreoffice-kit] ci(native): smoke test the staged Linux engines before upload</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/71d9a8c0ba092497064273b105e43d2b40349f94"/>
+    <updated>2026-11-26T07:12:33Z</updated>
+    <published>2026-11-26T07:12:33Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(native): smoke test the staged Linux engines before upload
+
+Exercise a real DOCX conversion with a private profile and an explicit font in both manylinux build containers. A crash, a timeout, or a missing, short or non-PDF output stops the build before it can archive the payload.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/626b3ffc95c3bfeb44c5d8df701d8138a0bc0094</id>
+    <title>[dsh-libreoffice-kit] fix(entry): remove the obsolete file-based native input path</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/626b3ffc95c3bfeb44c5d8df701d8138a0bc0094"/>
+    <updated>2026-11-26T07:10:43Z</updated>
+    <published>2026-11-26T07:10:43Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(entry): remove the obsolete file-based native input path
+
+All native engine pins require the document stdin protocol. Keep version rejection and Linux preview restrictions while removing the unreachable 0.1.x fallback.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/15479451beacbb19d1af19eaaa31a2b655e756ce</id>
+    <title>[dsh-libreoffice-kit] fix(native): flush static Linux ARM64 bridge code without dlsym</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/15479451beacbb19d1af19eaaa31a2b655e756ce"/>
+    <updated>2026-11-26T06:20:15Z</updated>
+    <published>2026-11-26T06:20:15Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): flush static Linux ARM64 bridge code without dlsym
+
+The static helper does not expose libgcc symbols to RTLD_DEFAULT. Select the compiler builtin in the AArch64 UNO bridge so conversion and rendering do not jump through a null cache-flush function. Keep the dynamic Linux and Android/macOS paths unchanged.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/927310fc5ebe6c1ee3e7278025426529cda73a5e</id>
+    <title>[dsh-libreoffice-kit] docs: describe both Linux glibc engines in the 0.2.4 family</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/927310fc5ebe6c1ee3e7278025426529cda73a5e"/>
+    <updated>2026-11-26T04:05:47Z</updated>
+    <published>2026-11-26T04:05:47Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs: describe both Linux glibc engines in the 0.2.4 family&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/06768d1952237c2f68427b81538913586eb5a3f3</id>
+    <title>[dsh-libreoffice-kit] release: declare the Linux glibc engines for 0.2.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/06768d1952237c2f68427b81538913586eb5a3f3"/>
+    <updated>2026-11-26T04:04:37Z</updated>
+    <published>2026-11-26T04:04:37Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: declare the Linux glibc engines for 0.2.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/c70ab48bdbe095b038142fb6b686b77c7561f4d9</id>
+    <title>[dsh-libreoffice-kit] feat(packaging): declare linux-x64-glibc and install WASM only on req…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/c70ab48bdbe095b038142fb6b686b77c7561f4d9"/>
+    <updated>2026-11-26T04:02:17Z</updated>
+    <published>2026-11-26T04:02:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(packaging): declare linux-x64-glibc and install WASM only on request
+
+- The adapter depends on @deepseek-ai/libreoffice-kit-linux-x64-glibc,
+  which npm and pnpm select by os, cpu and libc.
+- WASM is no longer an adapter dependency, so a normal installation
+  downloads at most one engine. Without a usable native engine the adapter
+  names the exact WASM package to install; the WASM manifest no longer
+  restricts os, so an explicit installation needs no --force.
+- Linux engines convert and render only: discoverRuntime().nativePreview
+  is false and openDocument() rejects them; release tooling uses the same
+  rule for preview evidence.
+- Hosted builds compile Linux targets in a pinned manylinux_2_28
+  container. Candidates import SDK prebuilds only for SDK platforms, and
+  Linux x64 qualification records separate native and WASM receipts.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/b0b35a3648ab3d8e2d717e943a1d3d49d9c81e01</id>
+    <title>[dsh-libreoffice-kit] fix(native): build and stage the static Linux engine</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/b0b35a3648ab3d8e2d717e943a1d3d49d9c81e01"/>
+    <updated>2026-11-26T04:02:17Z</updated>
+    <published>2026-11-26T04:02:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): build and stage the static Linux engine
+
+The linux-x64-glibc recipe had never completed. Core patches 0093-0101 fix
+the static GCC build: lpsolve&amp;#39;s static script expands the bundled COLAMD,
+PDFium compiles with the main toolchain instead of whatever Clang the host
+provides, the Graphite header stays behind HAVE_FEATURE_SKIA, svidl&amp;#39;s weak
+type definitions repeat extern, fontconfig and libxml2 link statically with
+their thread and module libraries, the GCC C++ runtime links statically,
+and VCL and the Sfx application initialize on the calling thread as on
+macOS and Windows. Where the SDK has no shared-texture transport, the
+engine links a frame-forwarding implementation that reports it unavailable.
+
+Linux staging now rejects ELF files that still need libstdc++.so.6 or
+libgcc_s.so.1 and drops the unused oosplash launcher.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/7061f003702ae032891154acfecb7c1799d5f747</id>
+    <title>[dsh-libreoffice-kit] ci(native): read Linux build packages from the AlmaLinux CDN</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/7061f003702ae032891154acfecb7c1799d5f747"/>
+    <updated>2026-11-26T04:02:17Z</updated>
+    <published>2026-11-26T04:02:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(native): read Linux build packages from the AlmaLinux CDN
+
+The linux-x64-glibc container job held dnf silently for 18 minutes until
+cancellation while the same step finished in 34 seconds on arm64. Every
+package the job installs comes from AlmaLinux BaseOS, AppStream or
+PowerTools, so read them from repo.almalinux.org without EPEL&amp;#39;s Fedora
+metalink mirrors, retry a stalled install up to three times, and bound the
+step at 20 minutes.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b</id>
+    <title>[dsh-libreoffice-kit] fix(native): apply configured font substitutions on Linux</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b"/>
+    <updated>2026-11-26T04:02:17Z</updated>
+    <published>2026-11-26T04:02:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="dsh-libreoffice-kit"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): apply configured font substitutions on Linux
+
+On Unix VCL asks Fontconfig&amp;#39;s pre-match substitution before its own
+substitution table, and the Linux helper&amp;#39;s empty fonts.conf let Fontconfig
+choose any loaded face for a missing family. The adapter now writes one
+alias per missing family into the profile&amp;#39;s fonts.conf, accepting the
+selected substitute with the requested family&amp;#39;s binding; the helper keeps
+that file and still excludes host font directories.&lt;/pre&gt;</content>
   </entry>
 </feed>
