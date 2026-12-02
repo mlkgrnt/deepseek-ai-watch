@@ -5,9 +5,20 @@
   <subtitle>github.com/deepseek-ai 除 deepseek-harness 与 dsh-* 外全部仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml"/>
-  <updated>2026-12-02T03:25:51Z</updated>
+  <updated>2026-12-02T08:27:57Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/98cea9223f942d0dac14e19a7151da860207d169</id>
+    <title>[FlashMLA] Fix the Ascend sparse prefill when topk_length is 0 (#258)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/FlashMLA/commit/98cea9223f942d0dac14e19a7151da860207d169"/>
+    <updated>2026-12-02T08:27:57Z</updated>
+    <published>2026-12-02T08:27:57Z</published>
+    <author><name>interestingLSY</name></author>
+    <category term="FlashMLA"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Fix the Ascend sparse prefill when topk_length is 0 (#258)&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/68f0edbe7f273b2465303b014a5b763b0d3643df</id>
     <title>[DeepInfer] fix: disable NPU task queue during initialization</title>
