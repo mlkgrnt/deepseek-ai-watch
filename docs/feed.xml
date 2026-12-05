@@ -5,9 +5,457 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-02T08:27:57Z</updated>
+  <updated>2026-12-05T12:54:56Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.4</id>
+    <title>[deepseek-harness] dsh-v0.2.3-alpha.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"/>
+    <updated>2026-12-05T12:54:56Z</updated>
+    <published>2026-12-05T12:54:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="11042405" data-permission-text="Title is private" data-url="https://github.com/deepseek-ai/deepseek-harness/discussions/9900" data-hovercard-type="discussion" data-hovercard-url="/deepseek-ai/deepseek-harness/discussions/9900/hovercard" href="https://github.com/deepseek-ai/deepseek-harness/discussions/9900"&gt;#9900&lt;/a&gt; from deepseek-harness/worktree-release-dsh-0…&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.4</id>
+    <title>[deepseek-harness] dsh-v0.2.3-alpha.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"/>
+    <updated>2026-12-05T12:54:56Z</updated>
+    <published>2026-12-05T12:54:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/9900"&gt;#9900&lt;/a&gt; from deepseek-harness/worktree-release-dsh-0…&lt;/p&gt;
+
+&lt;p&gt;….2.3-alpha.4&lt;/p&gt;
+
+&lt;p&gt;release(dsh): 0.2.3-alpha.4&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/da0d9842537f4ce472691d53ad9467eaa5a0b0a8</id>
+    <title>[deepseek-harness] Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/da0d9842537f4ce472691d53ad9467eaa5a0b0a8"/>
+    <updated>2026-12-05T12:54:56Z</updated>
+    <published>2026-12-05T12:54:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4
+
+release(dsh): 0.2.3-alpha.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c9d3878f63e3a375c09c4f423820e1d5ebb0ed6f</id>
+    <title>[deepseek-harness] fix(deepseek-chat-import): create a short-lived Agent per imported co…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c9d3878f63e3a375c09c4f423820e1d5ebb0ed6f"/>
+    <updated>2026-12-05T12:05:41Z</updated>
+    <published>2026-12-05T12:05:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(deepseek-chat-import): create a short-lived Agent per imported conversation; create test Sessions on the mounted provider over real persistence (#9899)
+
+* test(tool-session-list): seed the session-list snapshot on the mounted provider and record its seed Sessions
+
+The five seed rows of the session-list-tools scenario were created on a
+second Memory provider inside a `ctx.isolate(&amp;#39;sessionData&amp;#39;)` scope so that
+no session log landed beside the recorded conversation. The seed now creates
+them on the mounted provider like any Session, with no isolate and no second
+provider; they persist beside the conversation and the scenario records them
+as child fixtures (session.1-5.v4.jsonl). Their ids in the list_session
+results are tokenized by the fixture redaction.
+
+Headless snapshot harness: the primary role is the root Session carrying the
+scenario task, not the earliest created one; the refresh stabilizer aligns
+an inserted title only for a role that has a prior fixture, since a new role
+has nothing to align against (the refresh of the seed roles threw &amp;quot;inserted
+title has no preceding event time&amp;quot; without it).
+
+* fix(deepseek-chat-import): create a short-lived Agent on each imported conversation
+
+An imported conversation was written through `sessionPersistence.create`
+and announced to nothing: the importer refreshed the list&amp;#39;s cache row itself
+through the projection cache&amp;#39;s `coldSnapshot`, no `session/created` reached
+any listener, and the stored log carried no `session/end-seed` until its
+first resume appended one.
+
+The importer now creates each conversation&amp;#39;s data with
+`sessionData.create(header, { seed })` and hands it to
+`agents.createFromData(data, { mode: &amp;#39;create&amp;#39; })`, disposing the handle at
+once. The factory stores the seed through the mounted backend, enters and
+announces the Session (the cache&amp;#39;s creation write captures the title row),
+and closes the data. The plugin injects `agents` and `sessionData` and no
+longer reads the projection cache; the stored log ends with the
+`session/end-seed` that construction appends to non-empty data, and the first
+resume appends its own marker after the creation-time policy events, as for
+any Session created live.
+
+Tests: the importer unit harness creates data on the Memory provider and
+stands in for the factory; the composition spec mounts dsh-agent and
+dsh-session-title with a stub factory and asserts the cached title; the web
+replay fixture gains the resume marker line. README (+zh) and the config
+catalog follow.
+
+* test(session-controller): create live Sessions on the mounted provider over a JSONL backend instead of an isolated Memory provider
+
+Nine harnesses created their live Sessions on a second Memory provider
+inside a `ctx.isolate(&amp;#39;sessionData&amp;#39;)` scope because their `sessionPersistence`
+was a listing-only double with no `create`. Each now mounts the JSONL backend
+on a temporary root (`mountTestPersistence`), stores its cold records through
+it (`storeSession`), and creates live Sessions on the mounted provider, which
+stores them as it goes; a stored log attaches live the way a resume does
+(`attachStoredSession`: write open, restore marker, enter, announce).
+
+- session-controller agent, controller, projection-discovery, session-cold,
+  subagent-catalog, transport: the doubles&amp;#39; `list`/`inspect` records become
+  stored logs; `inspect` spies become `open` spies on the backend. A race that
+  needs a subagent child under the id of an observed ordinary Session goes
+  through `resolveObservedAgent` with a retained observation, as the Host hands
+  one to a resume; a mocked resume that publishes a subagent-owned identity
+  registers an Agent over that identity. A new case covers a child Session the
+  subagent runtime attached before registering its Agent.
+- session-presets: the stub factory creates on `ctx.sessionData` and resumes
+  by opening the stored log for write; `writtenSinceObservation` appends to the
+  stored log between observation and resume; the separate Memory Context is
+  gone.
+- worktree archive: `detachable` creates on the mounted provider; `detach`
+  flushes (an empty log materializes only then), leaves the store, and closes
+  the data, so the manual `persisted` copy is gone.
+- tool-session-list: the listing-only `HeaderPersistence` becomes the JSONL
+  backend with stored headers and rejecting `open`/`stat` spies; the package
+  gains the backend as a dev dependency.
+
+The no-unknown-casts baseline drops the retired entry.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/85ed63a73d50fe842c5db45294f3c3651e71ffca</id>
+    <title>[deepseek-harness] Merge pull request #9897 from deepseek-harness/fix/message-feedback-s…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/85ed63a73d50fe842c5db45294f3c3651e71ffca"/>
+    <updated>2026-12-05T09:15:51Z</updated>
+    <published>2026-12-05T09:15:51Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9897 from deepseek-harness/fix/message-feedback-subagent-resolution
+
+fix(feedback): resolve the live Session inside the message-feedback service&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/1fd8f715b141a04fd0a3a06e0a8d492570a1f3e5</id>
+    <title>[deepseek-harness] test(feedback): cover resolution without a mounted Session controller</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/1fd8f715b141a04fd0a3a06e0a8d492570a1f3e5"/>
+    <updated>2026-12-05T09:03:01Z</updated>
+    <published>2026-12-05T09:03:01Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(feedback): cover resolution without a mounted Session controller
+
+A composition that mounts no Session controller answers only for attached
+Sessions, so `liveSession()` rejects a cold id itself. The harness models
+that composition with `sessionController: false`, keeping the per-file
+coverage of the service complete.
+
+Refs #9896&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/086c2aa5f394717b2e3e16d8503266623ffd4cb4</id>
+    <title>[deepseek-harness] release(dsh): 0.2.3-alpha.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/086c2aa5f394717b2e3e16d8503266623ffd4cb4"/>
+    <updated>2026-12-05T09:02:32Z</updated>
+    <published>2026-12-05T09:02:32Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.2.3-alpha.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/05662ac2cb23ed2598946b60be46358748bf885e</id>
+    <title>[deepseek-harness] fix(snapshots): call message feedback by wire id in the SDK feedback …</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/05662ac2cb23ed2598946b60be46358748bf885e"/>
+    <updated>2026-12-05T08:51:24Z</updated>
+    <published>2026-12-05T08:51:24Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(snapshots): call message feedback by wire id in the SDK feedback producer
+
+The recorded `text-turn` scenario drives real feedback services from
+`feedback-producer.mjs`, which still passed the resolved Session as a
+separate argument. The producer now names the Session in the request like
+every other caller, so the SDK snapshot and the Python runtime smoke that
+loads the same fixture observe the put and delete events again.
+
+Refs #9896&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c5c376ee036dc2b10a25bf29213a3124466d0823</id>
+    <title>[deepseek-harness] fix(feedback): resolve the live Session inside the message-feedback s…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c5c376ee036dc2b10a25bf29213a3124466d0823"/>
+    <updated>2026-12-05T08:35:27Z</updated>
+    <published>2026-12-05T08:35:27Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(feedback): resolve the live Session inside the message-feedback service
+
+Message feedback accepted only a Session resolved by Typert&amp;#39;s `session`
+lookup, which is Agent-bound and answers `session/agent-busy` for every
+subagent child. A child conversation therefore showed 反馈状态加载失败
+beside each message, and even a running child could not be rated.
+
+The three Remote methods carry the wire `sessionId` again and resolve it
+in the service: an attached Session answers directly, so a running or
+parked continuable child is readable and ratable, and any other id goes
+through the optional `sessionController`, which resumes an ordinary stored
+Session as before. The `session` and `agent` lookups are unchanged, and no
+infrastructure API was added. A child whose Agent has stopped still cannot
+be resolved; the client no longer renders the load failure, so an
+unavailable Session keeps its controls unmarked instead of reporting an
+error beside capabilities that are equally unavailable.
+
+Refs #9896&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3da34276d089ab6c55cc8d8c0c410de730c83f5f</id>
+    <title>[deepseek-harness] Merge pull request #9889 from deepseek-harness/worktree-release-vendo…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3da34276d089ab6c55cc8d8c0c410de730c83f5f"/>
+    <updated>2026-12-05T06:42:03Z</updated>
+    <published>2026-12-05T06:42:03Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9889 from deepseek-harness/worktree-release-vendor-0.2.3-alpha.4
+
+release(vendor): prepare cordis 4.2.0-alpha.3 family for DSH 0.2.3-alpha.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/56bc271e1b1b7577b9ecfcf279662b43ffbf7115</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.2.0-alpha.3, cosmokit 1.10.0-alpha.3, eleme…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/56bc271e1b1b7577b9ecfcf279662b43ffbf7115"/>
+    <updated>2026-12-05T06:01:38Z</updated>
+    <published>2026-12-05T06:01:38Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.2.0-alpha.3, cosmokit 1.10.0-alpha.3, element 0.3.1-alpha.3, fetch-file 1.0.4-alpha.3, group 1.2.0-alpha.3, hmr 1.2.0-alpha.3, http 1.6.1-alpha.3, im/adapter-lark 4.0.1-alpha.3, im/adapter-qq 4.0.1-alpha.3, im/adapter-telegram 4.0.1-alpha.3, im/core 5.0.1-alpha.3, im/element 4.0.1-alpha.3, im/markdown 4.0.1-alpha.3, include 1.2.0-alpha.3, loader 1.2.0-alpha.3, logger-console 1.2.0-alpha.3, schemastery 3.20.0-alpha.3, timer 1.3.0-alpha.3&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/52aa6d5eaf299433c112dcafd04cf3e9898e5723</id>
+    <title>[deepseek-harness] Merge pull request #9858 from deepseek-harness/fix/forge-review-windo…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/52aa6d5eaf299433c112dcafd04cf3e9898e5723"/>
+    <updated>2026-12-05T05:45:27Z</updated>
+    <published>2026-12-05T05:45:27Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9858 from deepseek-harness/fix/forge-review-window-controls
+
+fix(forge): clear the macOS window controls on the review page and name the page on its list toggle&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c1a82ed1da463e031330850ffe1ce3c8c6ff2ac5</id>
+    <title>[deepseek-harness] Merge remote-tracking branch 'origin/master' into fix/forge-review-wi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c1a82ed1da463e031330850ffe1ce3c8c6ff2ac5"/>
+    <updated>2026-12-05T05:15:35Z</updated>
+    <published>2026-12-05T05:15:35Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge remote-tracking branch &amp;#39;origin/master&amp;#39; into fix/forge-review-window-controls
+
+# Conflicts:
+#	packages/experimental/client-ui-forge/README.i18n.yaml&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/47c176fa3d86c22762b60725cfd813674051b64c</id>
+    <title>[deepseek-harness] Merge pull request #9881 from deepseek-harness/feat/pi-ai-1.8.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/47c176fa3d86c22762b60725cfd813674051b64c"/>
+    <updated>2026-12-04T13:01:35Z</updated>
+    <published>2026-12-04T13:01:35Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9881 from deepseek-harness/feat/pi-ai-1.8.0
+
+feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.8.0&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8204d48a7fdee205bbb7ca23bbf634959c44762b</id>
+    <title>[deepseek-harness] fix(llm-pi-ai): retry a Gemini MALFORMED_RESPONSE stop by default</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8204d48a7fdee205bbb7ca23bbf634959c44762b"/>
+    <updated>2026-12-04T12:48:13Z</updated>
+    <published>2026-12-04T12:48:13Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(llm-pi-ai): retry a Gemini MALFORMED_RESPONSE stop by default
+
+Classify the native stop as SERVER and pi-ai&amp;#39;s OpenRouter rendering of the
+same stop, &amp;quot;returned an empty response&amp;quot;, as EMPTY_RESPONSE. Both codes are in
+the default retry policy, matching pi-ai, which retries the stop as a
+transient provider failure. MALFORMED_FUNCTION_CALL stays PI_AI_ERROR.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c3b4cd86f85a7ed65f3213bd467391726715c20b</id>
+    <title>[deepseek-harness] fix(llm-pi-ai): match the upstream SSE failure wording by pattern</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c3b4cd86f85a7ed65f3213bd467391726715c20b"/>
+    <updated>2026-12-04T12:37:56Z</updated>
+    <published>2026-12-04T12:37:56Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(llm-pi-ai): match the upstream SSE failure wording by pattern
+
+Classify a gateway&amp;#39;s &amp;quot;upstream SSE stream failed&amp;quot; wording as TRANSPORT with
+pi-ai&amp;#39;s own pattern, so the Responses error event and the Chat Completions
+SSE error are retried like the response.failed rendering.
+
+State in the README which code a Gemini MALFORMED_RESPONSE stop gets and that
+the default retry policy does not retry it. Replace claude-sonnet-4-5, which
+the pi-ai 1.8.0 catalog removed, in the provider guide&amp;#39;s modelOverrides
+example.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c6b51a7787040530c3ee2dadf0b05c7152532785</id>
+    <title>[deepseek-harness] Merge pull request #9408 from deepseek-harness/feat/session-panel-act…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c6b51a7787040530c3ee2dadf0b05c7152532785"/>
+    <updated>2026-12-04T11:24:59Z</updated>
+    <published>2026-12-04T11:24:59Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9408 from deepseek-harness/feat/session-panel-activity
+
+feat(session-panel)!: report Session activities to a service and show the ongoing ones on the panel button&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a94eb3e4a85a9c9cb70b30fae4fa550bb43ca5c3</id>
+    <title>[deepseek-harness] docs(core-guidelines): isolate external formats and encode valid stat…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a94eb3e4a85a9c9cb70b30fae4fa550bb43ca5c3"/>
+    <updated>2026-12-04T10:36:33Z</updated>
+    <published>2026-12-04T10:36:33Z</published>
+    <author><name>turtle2099</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(core-guidelines): isolate external formats and encode valid states (#9769)
+
+* docs(skills): add the dsh-design-patterns skill
+
+Map design conditions to the patterns this repository already uses, with
+each pattern&amp;#39;s repository form, canonical code, and owning rules, and
+require direct code when no condition holds. dsh-code-review lists the
+skill among its sources.
+
+Refs #9707
+
+Co-authored-by: LegGasai &amp;lt;75920107+LegGasai@users.noreply.github.com&amp;gt;
+
+* docs(skills): make pattern requirements the standard, not existing code
+
+Define each pattern by its requirements and owning rules, use repository
+code only as illustrations, state that existing code can deviate and how
+to handle a deviation, and move extension points out of the pattern table.
+
+Refs #9707
+
+Co-authored-by: LegGasai &amp;lt;75920107+LegGasai@users.noreply.github.com&amp;gt;
+
+* docs(skills): allow a structure that the pattern table does not list
+
+Define a condition as a property of the current code, state that the
+table is not the full set of structures a change may use, add a first
+step that states the cost before the table is read, and add a section
+for a condition that no row lists.
+
+Refs #9707
+
+* docs(skills): use a neutral source name in the adapter example
+
+Refs #9707
+
+* docs(core-guidelines): add G.7 adapter and G.8 lifecycle phase rules
+
+Move the adapter and state machine requirements of dsh-design-patterns
+into DSH Core Guidelines as G.7 and G.8, and link both rules from the
+skill&amp;#39;s condition table.
+
+Refs #9707
+
+* docs(skills): link the registry and event rows to their owning rules
+
+Remove the Registry and Observer sections of dsh-design-patterns, whose
+requirements other documents already own, and name those documents in
+the condition table. Keep in the table the two Cordis dispatch facts
+that no other document states.
+
+Refs #9707
+
+* docs(core-guidelines): isolate external formats and encode valid states
+
+Keep external formats in integration code and convey checked constraints through domain types. Keep the two rules in Core Guidelines instead of a separate skill.
+
+Co-authored-by: LegGasai &amp;lt;75920107+LegGasai@users.noreply.github.com&amp;gt;
+
+---------
+
+Co-authored-by: Turtle &amp;lt;turtle1999@deepseek.com&amp;gt;
+Co-authored-by: LegGasai &amp;lt;75920107+LegGasai@users.noreply.github.com&amp;gt;
+Co-authored-by: LegGasai &amp;lt;jyc132780208@sina.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b7fdfb6ab4df6b1803c24709950fee2986973f3d</id>
+    <title>[deepseek-harness] feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.8.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b7fdfb6ab4df6b1803c24709950fee2986973f3d"/>
+    <updated>2026-12-04T10:17:59Z</updated>
+    <published>2026-12-04T10:17:59Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.8.0&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5b3f545a85489a55a2c78bb495ce0ae2fc1e7f9b</id>
+    <title>[deepseek-harness] Merge pull request #9874 from deepseek-harness/fix/macos-ax-hover-rec…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5b3f545a85489a55a2c78bb495ce0ae2fc1e7f9b"/>
+    <updated>2026-12-04T10:07:36Z</updated>
+    <published>2026-12-04T10:07:36Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9874 from deepseek-harness/fix/macos-ax-hover-recovery
+
+fix(cua-macos): recover Safari accessibility hover lookups&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c38c634630482af4bf8f354f8edbda70bff3f70f</id>
+    <title>[deepseek-harness] Merge pull request #9873 from deepseek-harness/feat/nightly-publish-e…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c38c634630482af4bf8f354f8edbda70bff3f70f"/>
+    <updated>2026-12-04T09:43:15Z</updated>
+    <published>2026-12-04T09:43:15Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9873 from deepseek-harness/feat/nightly-publish-environment
+
+feat(desktop): automate production nightly-only publication&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/303e0f590b9cf51a4718c4c46566d7437d5da6c3</id>
+    <title>[deepseek-harness] Merge pull request #9869 from deepseek-harness/feat/desktop-develop-d…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/303e0f590b9cf51a4718c4c46566d7437d5da6c3"/>
+    <updated>2026-12-04T09:40:09Z</updated>
+    <published>2026-12-04T09:40:09Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9869 from deepseek-harness/feat/desktop-develop-default
+
+feat(desktop): default develop packages to the development feed&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/98cea9223f942d0dac14e19a7151da860207d169</id>
     <title>[FlashMLA] Fix the Ascend sparse prefill when topk_length is 0 (#258)</title>
