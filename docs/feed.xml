@@ -5,9 +5,33 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-05T12:54:56Z</updated>
+  <updated>2026-12-10T03:53:47Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/f894829c56c72ac9cfc5ecae95fbe3583c9b0e60</id>
+    <title>[DeepInfer] chore(eval): answer extraction and rollout scoring (#397)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/f894829c56c72ac9cfc5ecae95fbe3583c9b0e60"/>
+    <updated>2026-12-10T03:53:47Z</updated>
+    <published>2026-12-10T03:53:47Z</published>
+    <author><name>ZhuJiaqi9905</name></author>
+    <category term="DeepInfer"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(eval): answer extraction and rollout scoring (#397)
+
+Co-authored-by: zhujiaqi &amp;lt;jake99@deepseek.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/fb8c0ad63f1abbe96f2a1da5a09170839694d119</id>
+    <title>[DeepInfer] docs: correct asynchronous scheduling order in deployment Q&amp;A</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/fb8c0ad63f1abbe96f2a1da5a09170839694d119"/>
+    <updated>2026-12-10T03:50:42Z</updated>
+    <published>2026-12-10T03:50:42Z</published>
+    <author><name>hkeee21</name></author>
+    <category term="DeepInfer"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs: correct asynchronous scheduling order in deployment Q&amp;amp;A&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.4</id>
     <title>[deepseek-harness] dsh-v0.2.3-alpha.4</title>
