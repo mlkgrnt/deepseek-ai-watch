@@ -5,9 +5,508 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-10T03:53:47Z</updated>
+  <updated>2026-12-11T12:59:15Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1</id>
+    <title>[deepseek-harness] dsh-v0.3.0-alpha.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1"/>
+    <updated>2026-12-11T12:59:15Z</updated>
+    <published>2026-12-11T12:59:15Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="11075188" data-permission-text="Title is private" data-url="https://github.com/deepseek-ai/deepseek-harness/discussions/10340" data-hovercard-type="discussion" data-hovercard-url="/deepseek-ai/deepseek-harness/discussions/10340/hovercard" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10340"&gt;#10340&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1</id>
+    <title>[deepseek-harness] dsh-v0.3.0-alpha.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1"/>
+    <updated>2026-12-11T12:59:15Z</updated>
+    <published>2026-12-11T12:59:15Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10340"&gt;#10340&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;
+
+&lt;p&gt;…0.3.0-alpha.1&lt;/p&gt;
+
+&lt;p&gt;release(dsh): 0.3.0-alpha.1&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90</id>
+    <title>[deepseek-harness] Merge pull request #10340 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"/>
+    <updated>2026-12-11T12:59:15Z</updated>
+    <published>2026-12-11T12:59:15Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10340 from deepseek-harness/worktree-release-dsh-0.3.0-alpha.1
+
+release(dsh): 0.3.0-alpha.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8d5a8f0d760f4f799db2c823c334bed8444dcf05</id>
+    <title>[deepseek-harness] release(dsh): 0.3.0-alpha.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8d5a8f0d760f4f799db2c823c334bed8444dcf05"/>
+    <updated>2026-12-11T12:47:58Z</updated>
+    <published>2026-12-11T12:47:58Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.3.0-alpha.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/630c5a48127302ceaa1b58fad7b3bbaf09cefbaa</id>
+    <title>[deepseek-harness] feat(cua): window borders, entrance animation and a virtual pointer (…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/630c5a48127302ceaa1b58fad7b3bbaf09cefbaa"/>
+    <updated>2026-12-11T12:41:18Z</updated>
+    <published>2026-12-11T12:41:18Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(cua): window borders, entrance animation and a virtual pointer (#9808)
+
+* refactor(cua): rename cua/operation-dispatched to cua/operation-submit
+
+CUA emits the event when it submits a request to the native client. The
+helper validates the request and resolves its target after that, so the name
+says what has happened at that moment. `CuaOperationDispatchedEvent` becomes
+`CuaOperationSubmitEvent`; the fields and the time of emission are unchanged.
+
+* feat(cua): emit cua/operation-prepare when the helper is about to act
+
+`cua/operation-prepare` (parallel) follows `cua/operation-submit` once the
+native helper has made every check that refuses a request before it acts. Its
+event names the Session, the operation and the window that the arguments name,
+and carries the input the operation is about to send: pointer input that the
+helper resolved, or the key or text of a keyboard operation, which CUA reads
+from the request. The text of `typeText` and `paste` reaches every listener as
+submitted and can contain secrets.
+
+A request asks the helper for its `prepare` frame with `prepare: true` in its
+envelope. `submit()` passes an observer to `NativeClient.request()`, and so
+sets that field, only while the event has a listener; without one the Host
+sends the same frames as before. A frame says whether the helper waits. The
+client answers a waiting frame with `dispatch` once the observer settles and
+answers no other frame.
+
+`NativeClient.request()` takes the observer for one request; the constructor
+is unchanged. `submit()` emits both operation events through `ctx.emit` and
+`ctx.parallel`.
+
+* feat(cua-macos): send a prepare frame before every operation acts
+
+The helper accepts `prepare: true` in a request envelope and sends that
+request one `prepare` frame once it has passed its checks. A frame with
+pointer input in the window that the request names waits for the client&amp;#39;s
+`dispatch`, until one second before the deadline less the gesture&amp;#39;s own
+duration; every other frame does not wait, and a request with too little time
+sends its frame without waiting.
+
+Every operation runs through `OperationPrepare.execute`: `resolve` makes the
+checks that can refuse it and returns the step that acts, the one place that
+sends `prepare` frames runs next, and the step acts after cancellation and
+window geometry are verified again following a wait. `typeText`, `pressKey`,
+`sendKeyEvent` down, `selectText`, `toggleMouse` down, a system `mouseMove`,
+`paste` and `show` make their refusals before the frame. The ledger of held
+keys and buttons still refuses a conflicting press under the lock that
+records it; the same check also runs before the frame and records nothing. A
+key or mouse-button release sends its frame and is never refused or delayed
+by it. A read sends its frame before it reads. `show` selects its window
+before the frame, except for a hidden application, whose windows can be
+selected only after it is unhidden.
+
+`typeText` now refuses a held key that the text needs before it types
+anything; it used to type up to that character first. `paste` now finds the
+application&amp;#39;s Paste command before it stages the clipboard.
+
+`click`, `drag` and `scroll` call the function that validates them before
+their frame instead of repeating its checks.
+
+The stdio client relays `prepare` frames and cannot answer them.
+
+* feat(cua-windows): send a prepare frame before every operation acts
+
+The helper reads `prepare` from a request envelope and sends that request one
+`prepare` frame once it has passed its checks. A frame with pointer input in
+the window that the request names waits for the client&amp;#39;s `dispatch`, until one
+second before the deadline less the gesture&amp;#39;s own duration; every other frame
+does not wait, and a request with too little time sends its frame without
+waiting. The client&amp;#39;s `dispatch` is a new control frame.
+
+The input gap admits a request before it resolves, so a request that the gap
+refuses sends no frame, and pointer input waits for the client only after the
+gap is confirmed. An admitted request runs through `OperationPrepare.Execute`:
+`Resolve` makes the checks that can refuse it and returns the step that acts,
+the one place that sends `prepare` frames runs next, and the step acts after
+the window&amp;#39;s geometry is verified again following a wait. The keyboard,
+mouse-button, pointer, element and text-selection functions of `Input` and
+`AccessibilityActions` are split into a `Resolve` method that validates and
+the step it returns; the step records window activity where the operation did
+before. `show` and `activate` check that the helper may control their window
+before the frame. `HeldInputs` still refuses a conflicting press under the
+lock that records it; the same check also runs before the frame and records
+nothing. A system key or mouse-button release sends its frame and is never
+refused or delayed by it. A read sends its frame before it reads.
+
+`typeText` and `paste` post to their window and do not need it in front.
+`paste` checks the size of its content and the keys held on its window while
+it acts, after its frame.
+
+* feat(cua-animations): draw the window border and pointer in an animator process
+
+`dsh-cua-animations` is an experimental Host plugin that turns the `cua/*`
+operation events into instructions for the animator: `cua/operation-prepare`
+with pointer input in a named window becomes `point` and settles when the
+animator answers, a finished
+`cua/operation-submit` that names a window becomes `settle`, and
+`agent/disposed` becomes `clear`.
+
+The plugin starts the animator itself through `ctx.subprocess` on the first
+instruction, starts another after one exits, and terminates it when the plugin
+is unloaded. It registers nothing when the executable does not exist. The
+companion launcher and both platform providers are unchanged.
+
+The package holds both animators&amp;#39; native sources under `native/`: the macOS
+Swift package, the Windows project, the shared border color formula and its
+reference pixels. `native/build.mjs` builds the platform&amp;#39;s animator into
+`native/bin/&amp;lt;platform&amp;gt;-&amp;lt;arch&amp;gt;/` with the record that Desktop packaging checks,
+declared as `dsh.native`; Desktop unpacks that directory because the animator
+reads its shader and configuration from beside itself. CI builds the Windows
+animator&amp;#39;s solution and runs its checks.
+
+The macOS helper&amp;#39;s front window lookup, `NativePlatform.frontWindow()`, skips
+the animator&amp;#39;s panel, which it recognizes by the executable name.
+
+`dsh-cua-bundle` mounts the plugin in a row that is on by default.
+
+* docs(cua-animations): record why the animations run in an animator process
+
+The Agent Note records the decisions behind `dsh-cua-animations` and the
+`prepare` step that it listens to: why `cua/operation-submit` and
+`cua/operation-prepare` are two events, why every method sends a `prepare`
+frame while only pointer input waits, why a request asks for its own frame,
+why each helper sends that frame in one place after its checks and verifies
+the window again before it acts, why the native client takes its observer
+with the request, and why the plugin starts and stops the animator instead of
+the companion launcher.
+
+* feat(cua-animations): fade out the border and pointer when their time ends
+
+A border or pointer whose last Session has left fades to transparent over one
+second and is released when the fade ends. The pointer now stays for ten
+seconds after its operation. An operation during the fade restores the same
+border or pointer at full opacity without replaying the entrance. A drawing
+whose window has left the screen, and every drawing under reduced motion,
+is released at once.
+
+Each animator keeps the owners of a border or pointer and its fade in one
+Presence value, and both assert the same phase sequences. The Windows checks
+gain --overlays, which measures how long a built animator keeps its overlay
+windows and the opacity steps of a border fade.
+
+The Agent Note on the animator process records why a border and pointer leave
+by fading: the fade changes only the opacity of the frame on screen, an
+operation during it keeps the same border and pointer, and a drawing whose
+window has left the screen is released at once.
+
+* test(cua-animations): share the repeated steps of the animator tests
+
+The macOS border tests wait through one eventually helper instead of eight
+copies of the same polling loop, start their held border through one
+heldBorder helper, and render the expected frame with the GPU the border
+already uses instead of compiling the shader a second time.
+
+The plugin spec submits operations and disposes the Agent through two
+fixture helpers. The animator spec names the rejection of an exited animator
+once, and its overdue-instruction test runs on fake timers: the animator is
+not stopped 39 ms after a 20 ms limit and is stopped at 40 ms.
+
+The Windows border check builds the name of an exported frame in one place.
+
+* build: build the Computer Use animator in pnpm run build
+
+The artifacts stage of scripts/build.ts gains a gate that runs the
+cua-animations build:native script on macOS and Windows, so a source checkout
+gets the animator executable from pnpm run build and make build instead of
+from a separate manual command.
+
+Before it adds the gate, the build asks native/build.mjs --check-toolchain
+whether the Swift toolchain or the .NET SDK is installed. Without one the
+build warns that Computer Use draws no window border or pointer and skips the
+gate. With one, a compile failure fails the build. Desktop packaging still
+calls native/build.mjs directly and still fails without a toolchain.
+
+* fix(cua): release the desktop queue while a request waits for the Host
+
+A request that waits for the client&amp;#39;s answer to its prepare frame held the
+helper&amp;#39;s desktop queue for that wait, so the requests of every other
+connection waited behind a listener in the Host, and the request acted on
+checks made before the wait.
+
+The request now resolves and makes its checks in the queue, leaves the queue,
+sends the frame and waits at most two seconds. It then passes the same
+admission as a new request: its place in the queue and the input gap. After
+that it verifies the window&amp;#39;s geometry and resolves again, which makes every
+check of the first resolution again, and it acts on the second resolution. A
+request that is refused a turn or a check after the wait fails with that
+error and posts nothing. A cancelled request and a request whose Host
+disconnected still post nothing.
+
+On Windows, ExecuteWithInputGapAsync admits through AdmitAsync and
+OperationPrepare.Execute runs the wait through an outside callback. On macOS,
+RequestScheduler gains enter and leave, DesktopTurn holds one request&amp;#39;s slot,
+and DesktopInputActivity.admit takes it once the input gap is confirmed.
+RecentActivity.beginAction also notifies the watches that other clients began
+while the acting request was outside the queue.
+
+No protocol frame, schema, exported type or configuration field changes.
+
+* feat(cua-animations): light the border of the window that activate and show bring up
+
+app.activate() and app.show() name an application and no window, so the
+plugin, which lights the window that the arguments of a finished operation
+name, drew no border for them.
+
+The reply of activate now names its window: the Windows helper reports the
+window that it brought to the foreground, and the macOS helper reports the
+frontmost window when the activated application owns it. finished of
+cua/operation-submit resolves with that window for a successful activate or
+show, and with an empty value for every other request. The plugin settles the
+window from the arguments, or otherwise the one that finished reports.
+
+The model reads the same result of activate as before: CUA removes the window
+from it. The border lights when the operation finishes, so the window appears
+first and its border follows.
+
+* fix(cua-animations): skip small macOS window overlays
+
+* fix(cua-animations): compile border shaders on demand and reuse Windows bytecode&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/793c603ab4a2a559a9be88d4eeb1be84b08ec087</id>
+    <title>[deepseek-harness] Merge pull request #10337 from deepseek-harness/docs/deepseek-chat-im…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/793c603ab4a2a559a9be88d4eeb1be84b08ec087"/>
+    <updated>2026-12-11T11:56:14Z</updated>
+    <published>2026-12-11T11:56:14Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10337 from deepseek-harness/docs/deepseek-chat-import-guide
+
+docs(user): add a guide for importing DeepSeek chats and using Chat mode&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3b25258ddc608139650ece24c7495a0024cee779</id>
+    <title>[deepseek-harness] Merge pull request #10300 from deepseek-harness/refactor/remove-dsh-n…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3b25258ddc608139650ece24c7495a0024cee779"/>
+    <updated>2026-12-11T11:20:07Z</updated>
+    <published>2026-12-11T11:20:07Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10300 from deepseek-harness/refactor/remove-dsh-native
+
+refactor(desktop): 去掉 dsh.native 约定，app-cast helper 改走专用打包路径&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f49ff99366f9a1ad4298b5a15263ea69302ca007</id>
+    <title>[deepseek-harness] Merge pull request #10319 from deepseek-harness/feat/cua-session-island</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f49ff99366f9a1ad4298b5a15263ea69302ca007"/>
+    <updated>2026-12-11T10:49:00Z</updated>
+    <published>2026-12-11T10:49:00Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10319 from deepseek-harness/feat/cua-session-island
+
+feat(cua): show active Computer Use apps on the Session island&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/32f1089fecf1d0068722d8c7ebc88b1ba969a00f</id>
+    <title>[deepseek-harness] docs(user-guide): add a guide for importing DeepSeek chats and using …</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/32f1089fecf1d0068722d8c7ebc88b1ba969a00f"/>
+    <updated>2026-12-11T10:38:14Z</updated>
+    <published>2026-12-11T10:38:14Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(user-guide): add a guide for importing DeepSeek chats and using Chat mode
+
+Add a bilingual user guide under docs/user/guide and publish it in the Guide section of the documentation site. The guide covers importing from the signed-in account, uploading an export ZIP from the DeepSeek website, continuing an imported conversation, and Chat mode. Link it from the Web UI guide.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7298f9107e821121b0fb409beac5f6aec3f1c946</id>
+    <title>[deepseek-harness] Merge pull request #10306 from deepseek-harness/fix/sidechat-policy-w…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7298f9107e821121b0fb409beac5f6aec3f1c946"/>
+    <updated>2026-12-11T10:34:39Z</updated>
+    <published>2026-12-11T10:34:39Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10306 from deepseek-harness/fix/sidechat-policy-withdrawal-notice
+
+fix(sidechat): emit plain-language withdrawal notice when branching out of side conversation&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c001aca41fdc1e494010655bcf8fca9f5bf9fcbb</id>
+    <title>[deepseek-harness] test: fix desktop build mock for app-cast packaging</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c001aca41fdc1e494010655bcf8fca9f5bf9fcbb"/>
+    <updated>2026-12-11T10:30:55Z</updated>
+    <published>2026-12-11T10:30:55Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test: fix desktop build mock for app-cast packaging&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ef13a5478402ecf06c90bd7b1559606ef38ca071</id>
+    <title>[deepseek-harness] refactor(desktop): build the app-cast helper on a dedicated packaging…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ef13a5478402ecf06c90bd7b1559606ef38ca071"/>
+    <updated>2026-12-11T10:30:39Z</updated>
+    <published>2026-12-11T10:30:39Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(desktop): build the app-cast helper on a dedicated packaging path
+
+Remove the `dsh.native` package.json convention. Its only declarer was
+@deepseek-ai/dsh-app-cast, and only Desktop&amp;#39;s packaging scripts read it.
+
+Windows packaging now builds the capture helper in the source tree in the
+`windows:app-cast-helper` stage, before the package is packed, the way it
+builds the Computer Use helper. Runtime preparation checks the packed helper
+against its build record, its hash, the target CPU and the LibreOffice Kit
+version the runtime installs; the build record now names the SDK version.
+
+Desktop no longer builds or ships a separate macOS helper: the Computer Use
+helper application starts the copy its own build bundles.
+
+native-package-builds.mjs keeps the build environment and the object-header
+check that other native builds use.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/621264398a59bb1243ad7a6b42c3698160ebd203</id>
+    <title>[deepseek-harness] Merge pull request #10330 from deepseek-harness/fix/packaged-cua-skil…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/621264398a59bb1243ad7a6b42c3698160ebd203"/>
+    <updated>2026-12-11T10:28:51Z</updated>
+    <published>2026-12-11T10:28:51Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10330 from deepseek-harness/fix/packaged-cua-skill-path
+
+fix(cua): load the computer-use skill from packaged runtimes&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a8532d86846716baf52d3235ca84a8d9e12c3df1</id>
+    <title>[deepseek-harness] fix(cua): load the computer-use skill from packaged runtimes</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a8532d86846716baf52d3235ca84a8d9e12c3df1"/>
+    <updated>2026-12-11T09:57:35Z</updated>
+    <published>2026-12-11T09:57:35Z</published>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cua): load the computer-use skill from packaged runtimes
+
+Refs #4440&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/cbd105ca75526e1429a3e3ce98c91cfc086ec4c1</id>
+    <title>[deepseek-harness] fix(sidechat): emit plain-language withdrawal notice when branching o…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/cbd105ca75526e1429a3e3ce98c91cfc086ec4c1"/>
+    <updated>2026-12-11T09:28:29Z</updated>
+    <published>2026-12-11T09:28:29Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(sidechat): emit plain-language withdrawal notice when branching out of side conversation&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/de2b153544d357dbed7bf4847b18aecb439d6b81</id>
+    <title>[deepseek-harness] Merge pull request #10285 from deepseek-harness/feat/sidechat-tab-sta…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/de2b153544d357dbed7bf4847b18aecb439d6b81"/>
+    <updated>2026-12-11T09:28:23Z</updated>
+    <published>2026-12-11T09:28:23Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10285 from deepseek-harness/feat/sidechat-tab-status-dot
+
+feat(sidechat): show running and waiting status dots on side tab titles&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5054f29414146f29a8a3c369f33bbd796ba97c44</id>
+    <title>[deepseek-harness] feat(cua): show active Computer Use apps on the Session island</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5054f29414146f29a8a3c369f33bbd796ba97c44"/>
+    <updated>2026-12-11T09:20:42Z</updated>
+    <published>2026-12-11T09:20:42Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(cua): show active Computer Use apps on the Session island&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3308338cc197692f98db0e6fa64fd43c8adfe0f0</id>
+    <title>[deepseek-harness] feat(sidechat): hide unused side conversations from Session panel and…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3308338cc197692f98db0e6fa64fd43c8adfe0f0"/>
+    <updated>2026-12-11T09:02:07Z</updated>
+    <published>2026-12-11T09:02:07Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(sidechat): hide unused side conversations from Session panel and auto-archive on close&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/325e7ad23d2c5ef42d4daecbef9afc1422cc37d3</id>
+    <title>[deepseek-harness] feat(sidechat): show running and waiting status dots on side tab titles</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/325e7ad23d2c5ef42d4daecbef9afc1422cc37d3"/>
+    <updated>2026-12-11T09:02:07Z</updated>
+    <published>2026-12-11T09:02:07Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(sidechat): show running and waiting status dots on side tab titles&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f29f7a5514a0efe3b96e7e78369a3d92e72c679e</id>
+    <title>[deepseek-harness] Merge pull request #10322 from deepseek-harness/fix/cua-launch-guidance</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f29f7a5514a0efe3b96e7e78369a3d92e72c679e"/>
+    <updated>2026-12-11T08:58:35Z</updated>
+    <published>2026-12-11T08:58:35Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10322 from deepseek-harness/fix/cua-launch-guidance
+
+fix(cua): clarify when to use getApp and launch&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/dc499d777c64a25ecf33033c01a9208432a57c8c</id>
+    <title>[deepseek-harness] fix(cua): reserve app.launch for new instances</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/dc499d777c64a25ecf33033c01a9208432a57c8c"/>
+    <updated>2026-12-11T08:45:18Z</updated>
+    <published>2026-12-11T08:45:18Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cua): reserve app.launch for new instances&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/87df421be8935482addfe084df263cb776bed4fe</id>
+    <title>[deepseek-harness] Merge pull request #10325 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/87df421be8935482addfe084df263cb776bed4fe"/>
+    <updated>2026-12-11T08:44:19Z</updated>
+    <published>2026-12-11T08:44:19Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10325 from deepseek-harness/worktree-release-vendor-0.3.0-alpha.1
+
+release(vendor): prepare cordis 4.2.0-alpha.4 family for DSH 0.3.0-alpha.1&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/f894829c56c72ac9cfc5ecae95fbe3583c9b0e60</id>
     <title>[DeepInfer] chore(eval): answer extraction and rollout scoring (#397)</title>
