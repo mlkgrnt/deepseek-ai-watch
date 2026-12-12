@@ -5,9 +5,370 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-11T12:59:15Z</updated>
+  <updated>2026-12-12T10:18:00Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.1</id>
+    <title>[deepseek-harness] dsh-v0.3.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"/>
+    <updated>2026-12-12T10:18:00Z</updated>
+    <published>2026-12-12T10:18:00Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="11079548" data-permission-text="Title is private" data-url="https://github.com/deepseek-ai/deepseek-harness/discussions/10360" data-hovercard-type="discussion" data-hovercard-url="/deepseek-ai/deepseek-harness/discussions/10360/hovercard" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10360"&gt;#10360&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.1</id>
+    <title>[deepseek-harness] dsh-v0.3.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"/>
+    <updated>2026-12-12T10:18:00Z</updated>
+    <published>2026-12-12T10:18:00Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10360"&gt;#10360&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;
+
+&lt;p&gt;…0.3.0-rc.1&lt;/p&gt;
+
+&lt;p&gt;release(dsh): 0.3.0-rc.1&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87</id>
+    <title>[deepseek-harness] Merge pull request #10360 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"/>
+    <updated>2026-12-12T10:18:00Z</updated>
+    <published>2026-12-12T10:18:00Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10360 from deepseek-harness/worktree-release-dsh-0.3.0-rc.1
+
+release(dsh): 0.3.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5ff3e4c3bb041248dbdcd3c6fc7c960dbea850fd</id>
+    <title>[deepseek-harness] Merge pull request #10357 from deepseek-harness/feat/cua-system-input…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5ff3e4c3bb041248dbdcd3c6fc7c960dbea850fd"/>
+    <updated>2026-12-12T10:14:42Z</updated>
+    <published>2026-12-12T10:14:42Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10357 from deepseek-harness/feat/cua-system-input-disabled-prompt
+
+docs(cua): state disabled system input is set by user in settings&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b0b57bb6ac5ec4e47b2179825cbae391a490d65c</id>
+    <title>[deepseek-harness] release(dsh): 0.3.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b0b57bb6ac5ec4e47b2179825cbae391a490d65c"/>
+    <updated>2026-12-12T10:05:41Z</updated>
+    <published>2026-12-12T10:05:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.3.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/44006be3658616fadaaa73e9edf7ffa92bbdf814</id>
+    <title>[deepseek-harness] docs(cua): state disabled system input is set by user in settings</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/44006be3658616fadaaa73e9edf7ffa92bbdf814"/>
+    <updated>2026-12-12T10:02:32Z</updated>
+    <published>2026-12-12T10:02:32Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(cua): state disabled system input is set by user in settings
+
+Refs #8103&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/20239b93c4ed73183e7e99a2f1e1b41ac3359ac6</id>
+    <title>[deepseek-harness] Merge pull request #10355 from deepseek-harness/refactor/remove-clien…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/20239b93c4ed73183e7e99a2f1e1b41ac3359ac6"/>
+    <updated>2026-12-12T09:48:10Z</updated>
+    <published>2026-12-12T09:48:10Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10355 from deepseek-harness/refactor/remove-client-ui-rewind
+
+refactor(experimental)!: remove @deepseek-ai/dsh-client-ui-rewind&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/0d2c7cba36bc65db369c27a8dcd4ca02ddf3de0d</id>
+    <title>[deepseek-harness] fix(session-panel): add activity item actions slot and restore subage…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/0d2c7cba36bc65db369c27a8dcd4ca02ddf3de0d"/>
+    <updated>2026-12-12T09:42:36Z</updated>
+    <published>2026-12-12T09:42:36Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(session-panel): add activity item actions slot and restore subagent open-in-sidebar (#10353)
+
+* fix(session-panel): add activity item actions slot and restore subagent open-in-sidebar
+
+Add conversation.session.panel.activity.item.actions, a keyed slot beside item.status, item.details, and item.content for row-end controls of an activity&amp;#39;s items. An occupied key replaces the goto arrow in every row of that activity, since pressing the row already navigates; the expand chevron stays after it.
+
+The Subagents activity uses it to restore the row&amp;#39;s Open in sidebar control that was missed during the sessionPanelActivities overhaul.
+
+* fix(ui-primitives): restart HoverCard dwell when re-enabled while hovered
+
+Track whether a hover-capable pointer remains inside the HoverCard anchor and restart the dwell delay when disabled transitions from true to false without a fresh pointerenter, such as moving from a row-end action button back to the activity row body.
+
+* fix(ui-primitives): clear HoverCard hover state on anchor press
+
+Clear hoveredRef in dismissFromAnchor so clicking an anchor control (such as a row menu trigger) keeps the HoverCard dismissed when disabled returns to false until the pointer leaves and re-enters the anchor.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/75dacaaed4d1feb8d514718b48e44ff0e1c0039f</id>
+    <title>[deepseek-harness] fix(desktop): kill cua helper after auto-update (#9848)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/75dacaaed4d1feb8d514718b48e44ff0e1c0039f"/>
+    <updated>2026-12-12T09:30:22Z</updated>
+    <published>2026-12-12T09:30:22Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(desktop): kill cua helper after auto-update (#9848)
+
+* docs(desktop): 补充 Windows 更新时 CUA helper 在用的对照测试
+
+* fix(desktop): 自动更新时结束占用旧安装目录的 CUA helper
+
+* docs(desktop): record installed Windows CUA update results
+
+* fix(cua-windows): 用 kill-on-close Job 管理共享服务生命周期
+
+连接器持有按用户、会话和 helper 摘要区分的命名 Job，共享服务启动时加入，连接器核对服务端映像后也把已运行服务认领进 Job。最后一个连接器退出或被终止时内核结束服务，释放 exe 文件流。保留安装器对旧 helper 的兜底强杀，并将其完整路径匹配改为不区分大小写。
+
+* fix(cua-windows): 移除多余的服务 Job 认领路径
+
+shared server 在创建管道前已加入同摘要 Job，连接器无需也不能认领旧 helper。恢复用 Applications.RunningExecutable 校验服务端映像和会话，并修正 Windows 更新手测文档的按钮文案。
+
+* revert(desktop): 撤回安装器结束 CUA helper 的兜底
+
+按评审意见，安装器不再按映像路径结束 helper；helper 的生命周期改由 dsh 主进程持有的 Job 管理。
+恢复 installer-directories.nsh、installer.nsh、目录替换 smoke 脚本与 fixture，以及 packaging README 的对应段落。
+
+* fix(cua-windows): 由 Host 进程持有共享服务的 Job 句柄
+
+helper 的 --serve 新增可选参数 --host-pid。原生 Windows 的 Host 传入自身 PID，连接器把一个只读、
+不可继承的 Job 句柄复制进 Host 进程；Host 退出或被终止时由内核关闭该句柄，最后一个句柄关闭时
+内核结束共享服务。WSL 的 Host 无法持有 Windows 句柄，仍由连接器持有。
+
+同步 README、Agent Note 与 Windows 更新手测文档；手测文档的结果表重置为未运行，
+保留不含 Job 生命周期的 helper 导致目录替换失败的对照。
+
+* fix(cua-windows): 让提权与未提权的 Host 共用生命周期 Job
+
+创建 Job 时显式设置安全描述符：owner 与访问权限为当前用户，完整性标签为 Medium。
+默认描述符取创建者的完整性标签和访问列表，提权 Host 创建的 Job 会把 Explorer 启动的
+Medium 服务和未提权的 Host 挡在外面，服务启动时报 Win32 错误 5 退出，CUA 无法启动。
+
+新增对描述符的检查，并在 Agent Note 记录这一约束。
+
+* refactor(cua-windows): 用 SafeHandle 持有生命周期 Job 句柄
+
+SharedJob 以 SafeHandle 子类持有 Job 句柄，HandTo 用 SafeProcessHandle 持有 Host 进程句柄，不再手动调用 CloseHandle。行为不变。
+
+* Breakaway from anonymous job
+
+* Fix constant value
+
+---------
+
+Co-authored-by: Huo Yaoyuan &amp;lt;huoyaoyuan@hotmail.com&amp;gt;
+Co-authored-by: imccyu &amp;lt;276526105+imccyu@users.noreply.github.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3b13fbfb3b09f6deb91c9ea1f89499f30d3a10c7</id>
+    <title>[deepseek-harness] refactor(experimental)!: remove @deepseek-ai/dsh-client-ui-rewind</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3b13fbfb3b09f6deb91c9ea1f89499f30d3a10c7"/>
+    <updated>2026-12-12T09:17:46Z</updated>
+    <published>2026-12-12T09:17:46Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(experimental)!: remove @deepseek-ai/dsh-client-ui-rewind&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/23bdbd78c106048f509d17a119c4f0d55c09f6e4</id>
+    <title>[deepseek-harness] perf(cua-animations): remove window polling, simplify feedback behavi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/23bdbd78c106048f509d17a119c4f0d55c09f6e4"/>
+    <updated>2026-12-12T08:23:01Z</updated>
+    <published>2026-12-12T08:23:01Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(cua-animations): remove window polling, simplify feedback behavior (#10348)
+
+* perf(cua-animations): reduce macOS static overlay refreshes and keyframes
+
+* perf(cua-animations): replace macOS polling with window events and expiry deadlines
+
+* perf(cua-animations): replace Windows overlay polling with events and one-shot deadlines
+
+* fix(cua-animations): refresh macOS overlays when Reduce Motion changes
+
+* test(cua-animations): wait for static pointer feedback to settle
+
+* fix(cua-animations): report native tracking failures while the animator is running
+
+* docs(cua-animations): document static feedback, window tracking and live diagnostics&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d73cdb6d198c86e0b3c8808a9a641116ce58037b</id>
+    <title>[deepseek-harness] feat(cua): separate preferences, add operation animations toggle, and…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d73cdb6d198c86e0b3c8808a9a641116ce58037b"/>
+    <updated>2026-12-12T08:23:00Z</updated>
+    <published>2026-12-12T08:23:00Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(cua): separate preferences, add operation animations toggle, and polish settings copy (#10318)
+
+* feat(cua): separate preferences, add operation animations toggle, and polish settings copy
+
+* feat(cua-animations): use static reduced-motion mode when animations are disabled
+
+* chore(cua): refine automation support caution copy and sync Cordis catalog
+
+* chore(cua): tighten intro, caution, and pointer animation copy
+
+* fix(cua): gate animation preference on built binary and sync exports fixture
+
+* chore(cua): avoid nested ternary in PermissionPanel and prune baseline&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/56f9741c461414694018fa87fec64405e3a9201a</id>
+    <title>[deepseek-harness] feat(cua-animations): fade out window border and cursor after turn en…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/56f9741c461414694018fa87fec64405e3a9201a"/>
+    <updated>2026-12-12T08:23:00Z</updated>
+    <published>2026-12-12T08:23:00Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(cua-animations): fade out window border and cursor after turn end (#10308)
+
+* feat(cua-animations): fade out a Session&amp;#39;s drawings when its turn ends
+
+A turn that ends now sends clear for the Session, and operations that finish before the Session submits its next operation no longer settle, which would light the border again for 60 seconds.
+
+* Keep the virtual pointer visible for 30 seconds after an operation
+
+* fix(cua-animations): skip feedback on small Windows windows
+
+* fix(cua-animations): clear session drawings without tracking ended turns
+
+* fix(cua-animations): avoid returning void from the disposal listener&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/77145c15867695d6fc23ac5d43c95b0487a5978e</id>
+    <title>[deepseek-harness] Merge pull request #10349 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/77145c15867695d6fc23ac5d43c95b0487a5978e"/>
+    <updated>2026-12-12T08:11:39Z</updated>
+    <published>2026-12-12T08:11:39Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10349 from deepseek-harness/worktree-release-vendor-0.3.0-rc.1
+
+release(vendor): prepare cordis 4.2.0 family for DSH 0.3.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b4c898c9c280e23dd08bec7f33b4df7cc8210293</id>
+    <title>[deepseek-harness] Merge pull request #10350 from deepseek-harness/feat/cua-main-plugin-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b4c898c9c280e23dd08bec7f33b4df7cc8210293"/>
+    <updated>2026-12-12T07:48:52Z</updated>
+    <published>2026-12-12T07:48:52Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10350 from deepseek-harness/feat/cua-main-plugin-list
+
+feat(plugins): list Computer use first in Experimental plugins&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bbe35c3c63f6030baf989403e89cf15773b8cf9d</id>
+    <title>[deepseek-harness] test(plugins): drop redundant ordering tests and fix Linux web snapshots</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bbe35c3c63f6030baf989403e89cf15773b8cf9d"/>
+    <updated>2026-12-12T07:06:36Z</updated>
+    <published>2026-12-12T07:06:36Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(plugins): drop redundant ordering tests and fix Linux web snapshots&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/876cd78c6dad5bd7857637e927141db85c53f672</id>
+    <title>[deepseek-harness] feat(plugins): list Computer use first in Experimental plugins</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/876cd78c6dad5bd7857637e927141db85c53f672"/>
+    <updated>2026-12-12T05:47:26Z</updated>
+    <published>2026-12-12T05:47:26Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(plugins): list Computer use first in Experimental plugins&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a2ac5eaa54577cab5eb3b077c57790ac5220a0ec</id>
+    <title>[deepseek-harness] Merge pull request #10338 from deepseek-harness/feat/app-cast-dismiss…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a2ac5eaa54577cab5eb3b077c57790ac5220a0ec"/>
+    <updated>2026-12-12T05:12:47Z</updated>
+    <published>2026-12-12T05:12:47Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10338 from deepseek-harness/feat/app-cast-dismiss-memory
+
+feat(app-cast): remember dismissed preview windows per session in memory&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2e9570062f702646e39db54b129ae26bcef34417</id>
+    <title>[deepseek-harness] docs(app-cast): align JSDoc, README, floating-layer note and tests wi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2e9570062f702646e39db54b129ae26bcef34417"/>
+    <updated>2026-12-12T04:59:41Z</updated>
+    <published>2026-12-12T04:59:41Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(app-cast): align JSDoc, README, floating-layer note and tests with session dismissal&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/0e1a18acf751e7b2a3f78266c7e9d0d3db599d36</id>
+    <title>[deepseek-harness] docs(app-cast): clarify session-scoped preview dismissal</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/0e1a18acf751e7b2a3f78266c7e9d0d3db599d36"/>
+    <updated>2026-12-12T03:19:36Z</updated>
+    <published>2026-12-12T03:19:36Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(app-cast): clarify session-scoped preview dismissal&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/de88f43e781f21a569e309a4431a219ba0b3f72a</id>
+    <title>[deepseek-harness] refactor(app-cast): drop wire visit field and simplify retry RPC</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/de88f43e781f21a569e309a4431a219ba0b3f72a"/>
+    <updated>2026-12-12T02:56:32Z</updated>
+    <published>2026-12-12T02:56:32Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(app-cast): drop wire visit field and simplify retry RPC&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/64d71e4d83b3cab02c83ff31cdc97c00ba90bf62</id>
+    <title>[deepseek-harness] feat(app-cast): remember dismissed preview windows per session in memory</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/64d71e4d83b3cab02c83ff31cdc97c00ba90bf62"/>
+    <updated>2026-12-12T02:56:32Z</updated>
+    <published>2026-12-12T02:56:32Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(app-cast): remember dismissed preview windows per session in memory&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-alpha.1</id>
     <title>[deepseek-harness] dsh-v0.3.0-alpha.1</title>
