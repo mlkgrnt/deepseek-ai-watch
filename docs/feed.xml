@@ -5,9 +5,412 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-14T05:40:35Z</updated>
+  <updated>2026-12-14T08:36:59Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.2</id>
+    <title>[deepseek-harness] v0.3.0-rc.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2"/>
+    <updated>2026-12-14T08:36:59Z</updated>
+    <published>2026-12-14T08:36:59Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.3.0-rc.2"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.3.0-rc.2"&gt;English&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="user-content-cn-v0.3.0-rc.2"&gt;新增功能&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/he-yufeng/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/he-yufeng"&gt;@he-yufeng&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;问题修复&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;经 NPM 发布版本中针对 Computer Use 辅助程序进行签名。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;兼容旧版 profile 中残留的 &lt;code&gt;agents&lt;/code&gt; 配置导启动失败的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;修复会话面板中展开行为可能非预期的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;其他变更&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;提供 cua-mcp 官方模板，可通过 &lt;code&gt;dsh --profile cua-mcp&lt;/code&gt; 方式直接启动。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="user-content-en-v0.3.0-rc.2"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Enable Computer Use from Built-in plugin configuration in the Plugins page. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/he-yufeng/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/he-yufeng"&gt;@he-yufeng&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Sign the Computer Use helper in npm releases. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix startup failures from leftover &lt;code&gt;agents&lt;/code&gt; configuration in legacy profiles. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix unexpected section expansion behavior in the session panel. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Chores&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add an official cua-mcp profile template that launches directly with &lt;code&gt;dsh --profile cua-mcp&lt;/code&gt;. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.1...dsh-v0.3.0-rc.2"&gt;&lt;tt&gt;dsh-v0.3.0-rc.1...dsh-v0.3.0-rc.2&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.2</id>
+    <title>[deepseek-harness] v0.3.0-rc.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2"/>
+    <updated>2026-12-14T08:36:59Z</updated>
+    <published>2026-12-14T08:36:59Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10504"&gt;#10504&lt;/a&gt; from deepseek-harness/fix/cua-windows-toggl…&lt;/p&gt;
+
+&lt;p&gt;…e-mouse-up&lt;/p&gt;
+
+&lt;p&gt;fix(cua-windows): release held system mouse on toggleMouse up&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5cbf6b8d614020bb10f4c1343b0f26c61a40767f</id>
+    <title>[deepseek-harness] Merge pull request #10513 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5cbf6b8d614020bb10f4c1343b0f26c61a40767f"/>
+    <updated>2026-12-14T07:48:01Z</updated>
+    <published>2026-12-14T07:48:01Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10513 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.2-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/1ae00a60b3aba5a0f2cd3d3745581cbd27103fa3</id>
+    <title>[deepseek-harness] Merge pull request #10399 from deepseek-harness/worktree/pi-ai-1-10-0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/1ae00a60b3aba5a0f2cd3d3745581cbd27103fa3"/>
+    <updated>2026-12-14T07:44:25Z</updated>
+    <published>2026-12-14T07:44:25Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10399 from deepseek-harness/worktree/pi-ai-1-10-0
+
+feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.10.0&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/415d6fdfea02b64bf51d8eff9b1b97606ed01c8c</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.3.0 0.3.0-rc.2 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/415d6fdfea02b64bf51d8eff9b1b97606ed01c8c"/>
+    <updated>2026-12-14T07:27:03Z</updated>
+    <published>2026-12-14T07:27:03Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.3.0 0.3.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3ccebaa518f7404fcf5c6ad80921b4445387e961</id>
+    <title>[deepseek-harness] feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.10.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3ccebaa518f7404fcf5c6ad80921b4445387e961"/>
+    <updated>2026-12-14T07:26:16Z</updated>
+    <published>2026-12-14T07:26:16Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.10.0
+
+Use the catalog that adds GPT-6.3 Astra and restores Qwen Token Plan thinking controls. Keep the Gemini replay patch aligned with the Desktop runtime and document removed model IDs, reduced capacities and reasoning levels.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2fd159206a8750d768e648300234737a95dd0ffb</id>
+    <title>[deepseek-harness] Merge pull request #10510 from deepseek-harness/feat/connectors-impor…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2fd159206a8750d768e648300234737a95dd0ffb"/>
+    <updated>2026-12-14T07:22:42Z</updated>
+    <published>2026-12-14T07:22:42Z</published>
+    <author><name>grllll</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10510 from deepseek-harness/feat/connectors-import-hide-imported
+
+feat(connectors): 导入 MCP 服务器时不再列出已经导入的相同服务器&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3c8592f5417a5cb74e52832ac656260f3a3b58ee</id>
+    <title>[deepseek-harness] Merge pull request #10504 from deepseek-harness/fix/cua-windows-toggl…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3c8592f5417a5cb74e52832ac656260f3a3b58ee"/>
+    <updated>2026-12-14T07:17:45Z</updated>
+    <published>2026-12-14T07:17:45Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10504 from deepseek-harness/fix/cua-windows-toggle-mouse-up
+
+fix(cua-windows): release held system mouse on toggleMouse up&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c20ae92ff01886548fb991af87cfd836d2ca241d</id>
+    <title>[deepseek-harness] Merge pull request #10500 from deepseek-harness/fix/session-panel-exp…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c20ae92ff01886548fb991af87cfd836d2ca241d"/>
+    <updated>2026-12-14T07:14:06Z</updated>
+    <published>2026-12-14T07:14:06Z</published>
+    <author><name>Tuyixiang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10500 from deepseek-harness/fix/session-panel-expand-budget
+
+fix(ui-session-panel): keep other sections folded when expanding an activity fold&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f83d33857042e8b54bfa46af9e39d1c035714481</id>
+    <title>[deepseek-harness] docs(client-ui-connectors): state when the MCP import leaves a server…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f83d33857042e8b54bfa46af9e39d1c035714481"/>
+    <updated>2026-12-14T06:56:12Z</updated>
+    <published>2026-12-14T06:56:12Z</published>
+    <author><name>grllll</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(client-ui-connectors): state when the MCP import leaves a server out and whose name a tag names
+
+The scanImports() comment said that a server row of the same name with the
+same URL or command leaves a server out of the lists. The code also requires
+a row the form can edit, and treats names that differ only in case, `-`, or
+`_` as one name. The comment and the ImportSource comment now state both
+conditions; the generated API catalog and boot pages follow.
+
+The README and the dialog comment said that the &amp;quot;Name taken&amp;quot; tag names a
+server of the tab. A server the MCP manager holds takes the name too, so
+they now say an existing server.
+
+Refs #10507&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/cde7681fa4a5ee93e7489997ed8aa8fa0cac8964</id>
+    <title>[deepseek-harness] fix(cua-windows): release held system mouse on toggleMouse up</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/cde7681fa4a5ee93e7489997ed8aa8fa0cac8964"/>
+    <updated>2026-12-14T06:53:37Z</updated>
+    <published>2026-12-14T06:53:37Z</published>
+    <author><name>he-yufeng</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cua-windows): release held system mouse on toggleMouse up&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8af1ae3c028acecac0f35b4dcd74133e486f3c09</id>
+    <title>[deepseek-harness] feat(web): greet signed-in accounts on the blank home (#10275)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8af1ae3c028acecac0f35b4dcd74133e486f3c09"/>
+    <updated>2026-12-14T06:42:37Z</updated>
+    <published>2026-12-14T06:42:37Z</published>
+    <author><name>ZiyaZhang</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(web): greet signed-in accounts on the blank home (#10275)
+
+* feat(web): greet signed-in accounts on the blank home
+
+Add the root-scoped `conversation.hero.headline` hoc Slot around the
+default headline and preview badge of the standalone blank home, and
+register the `account-greeting` layer from the account settings plugin.
+
+For a signed-in account whose profile is loaded, three of ten
+appearances of the blank home replace the default headline with a line
+chosen by the device-local hour: late night, morning, a daytime question
+about what to create, or evening. The line addresses the profile name
+when the name has a visible character and at most 20 UTF-16 code units,
+and otherwise greets without a name.
+
+* refactor(web): narrow the home greeting to the requested behavior
+
+Drop what the request did not ask for: the greeting&amp;#39;s fade-in, the
+invisible-character filter on profile names, and the separate rules
+module. The layer now holds the time and name rules and is tested
+through its rendered headline in one spec; the web e2e keeps the
+headline expected output and drops its style check. HeroShell&amp;#39;s
+optional `standalone` prop now states what omitting it does.
+
+* feat(web): rotate four daytime lines in the home greeting
+
+From 11:00 to 17:59 the minute a home appears in picks one of four lines,
+so each takes a quarter of daytime greetings: what to create today, a deep
+dive, where to start, and a welcome. The other parts of the day keep their
+single line, and every account language carries the new lines.
+
+The e2e records all four daytime lines and closes each scenario&amp;#39;s page when
+it ends. The greeting JSDoc states the second rule directly.
+
+* feat(web): drop the profile name from the home greeting
+
+The greeting no longer reads the account profile. Any signed-in account
+can be greeted once its sign-in state arrives, and no line includes the
+profile name or other account details. Greeting by name needed rules for
+blank and long names and room for a name of any length; plain lines need
+neither.
+
+The late-night, morning, and evening lines become longer plain lines:
+what is on the user&amp;#39;s mind tonight, letting curiosity lead the way, and
+exploring the edges of intelligence together. Daytime drops the question
+about where to start and rotates three lines, the last of which becomes
+a welcome back that asks about a new idea. Each account language keeps
+one key per line, six in all, and a line that wraps on a narrow home
+breaks into centered lines of similar length.
+
+The web e2e waits for the default headline to leave instead of for the
+name, and records the three daytime lines and the English evening line.
+The unit spec and the README pair follow the new lines.
+
+* fix(web): keep the preview badge with the home greeting
+
+The headline Slot now wraps only the default headline text. The preview
+badge renders after the Slot output in the title group, so a greeting
+replaces the slogan and the badge stays.
+
+---------
+
+Co-authored-by: ZiyaZhang &amp;lt;199893125+ZiyaZhang@users.noreply.github.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e15a8519cb0e1724296f32e6260fc79174bd8451</id>
+    <title>[deepseek-harness] Merge pull request #10493 from deepseek-harness/fix/pi-image-size-def…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e15a8519cb0e1724296f32e6260fc79174bd8451"/>
+    <updated>2026-12-14T06:42:32Z</updated>
+    <published>2026-12-14T06:42:32Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10493 from deepseek-harness/fix/pi-image-size-default
+
+fix(llm-pi-ai): 为模型目录缺失的图片宽高上限设置 2000 像素默认值&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9f1513f2f4c826d99d902842ace744c3de9f004a</id>
+    <title>[deepseek-harness] Merge pull request #10315 from deepseek-harness/refactor/agent-testin…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9f1513f2f4c826d99d902842ace744c3de9f004a"/>
+    <updated>2026-12-14T06:39:01Z</updated>
+    <published>2026-12-14T06:39:01Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10315 from deepseek-harness/refactor/agent-testing-register
+
+refactor(agent): 将测试 Agent 注册移至 agent-loop-testkit&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f64ef0b8bf8e7885d21c6831b1c3ea87f5669da3</id>
+    <title>[deepseek-harness] refactor(agent): move test registration into agent-loop-testkit</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f64ef0b8bf8e7885d21c6831b1c3ea87f5669da3"/>
+    <updated>2026-12-14T06:27:04Z</updated>
+    <published>2026-12-14T06:27:04Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(agent): move test registration into agent-loop-testkit&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9cdde3d7824e0a8222add5a15282786111ba8397</id>
+    <title>[deepseek-harness] refactor(agent): move register to testing subpath</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9cdde3d7824e0a8222add5a15282786111ba8397"/>
+    <updated>2026-12-14T06:27:04Z</updated>
+    <published>2026-12-14T06:27:04Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(agent): move register to testing subpath
+
+Add the @deepseek-ai/dsh-agent/testing entry point with registerTestAgent, remove the test-only AgentRegistry.register public method, and migrate tests, benchmarks, scripts, docs, and the upgrade guide.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/687f19ded15514eb319f8d325b4311c92003a4fa</id>
+    <title>[deepseek-harness] fix(agent): require runtime Agent fixtures in the testing subpath</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/687f19ded15514eb319f8d325b4311c92003a4fa"/>
+    <updated>2026-12-14T06:27:04Z</updated>
+    <published>2026-12-14T06:27:04Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(agent): require runtime Agent fixtures in the testing subpath&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/347c985b42a436be24f7c2c3681fb410c9f26624</id>
+    <title>[deepseek-harness] docs(agent): move the registration upgrade guide to v0.3.0-rc.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/347c985b42a436be24f7c2c3681fb410c9f26624"/>
+    <updated>2026-12-14T06:27:04Z</updated>
+    <published>2026-12-14T06:27:04Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(agent): move the registration upgrade guide to v0.3.0-rc.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2bf2e71e63c8cff1b962fb0dc8af6bd06f6772e6</id>
+    <title>[deepseek-harness] ci(approval): exempt generated Cordis catalogs from Product Approval …</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2bf2e71e63c8cff1b962fb0dc8af6bd06f6772e6"/>
+    <updated>2026-12-14T06:26:33Z</updated>
+    <published>2026-12-14T06:26:33Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(approval): exempt generated Cordis catalogs from Product Approval (#10502)
+
+The api-catalog.ts and slot-catalog.ts files are generated by
+scripts/gen-cordis-api.ts and change whenever a plugin&amp;#39;s API or slots
+change, so they no longer require a product-approvers review.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6ec0e8adb3809f4463c90e1073ed933fbe45325d</id>
+    <title>[deepseek-harness] feat(client-ui-connectors): name the conflict on the tag of a taken s…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6ec0e8adb3809f4463c90e1073ed933fbe45325d"/>
+    <updated>2026-12-14T06:25:43Z</updated>
+    <published>2026-12-14T06:25:43Z</published>
+    <author><name>grllll</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(client-ui-connectors): name the conflict on the tag of a taken server name
+
+A server that cannot be imported because a server of the tab holds its name
+carried the same tag as every other blocked server, and the reason showed only
+in the tag&amp;#39;s hint. Its tag now reads &amp;quot;Name taken&amp;quot;; its hint, and the tag of
+every other reason, are unchanged.
+
+Refs #10507&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/611c5f98ce254c4a106a210c8c68884889dab142</id>
+    <title>[deepseek-harness] feat(client-ui-connectors): leave servers the tab already holds out o…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/611c5f98ce254c4a106a210c8c68884889dab142"/>
+    <updated>2026-12-14T06:25:26Z</updated>
+    <published>2026-12-14T06:25:26Z</published>
+    <author><name>grllll</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(client-ui-connectors): leave servers the tab already holds out of the MCP import
+
+The import dialog lists every server of the Codex and Claude Code files, so
+after one import the servers it wrote stay in the lists as servers that cannot
+be imported. The scan now leaves out a server that a server row of the same
+name already holds with the URL, or the command, arguments, and working
+directory, that an import would write, and counts it in `held` of its file.
+The row&amp;#39;s headers, environment variables, authentication, and switch are set
+after an import and do not count. A file whose servers the rows all hold shows
+that they are imported, and the dialog opens on the first file whose list
+holds a server.
+
+A server whose name a row holds with another URL or command stays listed and
+blocked, as does a name that only the MCP manager holds.
+
+Refs #10507&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/fa95a067ea9f485d84d287ad4ca09f4b22da0fe5</id>
+    <title>[deepseek-harness] fix(agent-loop): accept legacy agents config profile (#10488)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/fa95a067ea9f485d84d287ad4ca09f4b22da0fe5"/>
+    <updated>2026-12-14T06:19:53Z</updated>
+    <published>2026-12-14T06:19:53Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(agent-loop): accept legacy agents config profile (#10488)
+
+* fix(agent-loop): accept empty legacy agents lists
+
+* fix(agent-loop): ignore deprecated agents config on startup
+
+* chore(agent-loop): typecheck legacy configuration diagnostics
+
+* fix(agent-loop): read legacy values from the profile schema
+
+* docs(agent-loop): keep legacy profile guidance in the package reference&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/009ee50ae7f076c2e73a15318a4429a442971c5f</id>
     <title>[DeepEP] Split signal and data NCCL windows (#863)</title>
