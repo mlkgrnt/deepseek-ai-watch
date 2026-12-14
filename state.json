@@ -93,7 +93,10 @@
     "tag:github.com,2008:Grit::Commit/a1b3af393843dda98c270b5c98a49bb505e38e34",
     "tag:github.com,2008:Grit::Commit/a422b5a3693ff8b72a8ab414677c0acb57b5ffcb",
     "tag:github.com,2008:Grit::Commit/b306af06afd412c88e51e71802951606e40b7358",
-    "tag:github.com,2008:Grit::Commit/567632dd59810d77b3cc05553df953cc0f779799"
+    "tag:github.com,2008:Grit::Commit/567632dd59810d77b3cc05553df953cc0f779799",
+    "tag:github.com,2008:Grit::Commit/7defae53e5ab9fe73549bfe663f42bd70af0f9a0",
+    "tag:github.com,2008:Grit::Commit/d6361012ff609ab27f99d2d2f6f4c1e46edbdc0a",
+    "tag:github.com,2008:Grit::Commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba"
    ],
    "release": [
     "tag:github.com,2008:Repository/933928679/v1.2.1"

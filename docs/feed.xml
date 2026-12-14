@@ -5,9 +5,31 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-12T18:49:36Z</updated>
+  <updated>2026-12-14T04:18:23Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/7defae53e5ab9fe73549bfe663f42bd70af0f9a0</id>
+    <title>[DeepEP] Pack channel tail signals by runtime rank count (#794)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP/commit/7defae53e5ab9fe73549bfe663f42bd70af0f9a0"/>
+    <updated>2026-12-14T04:18:23Z</updated>
+    <published>2026-12-14T04:18:23Z</published>
+    <author><name>polarstormx</name></author>
+    <category term="DeepEP"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Pack channel tail signals by runtime rank count (#794)&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/d6361012ff609ab27f99d2d2f6f4c1e46edbdc0a</id>
+    <title>[DeepEP] Refine comments in get_scaleout_channel_signaled_tail_ptr</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP/commit/d6361012ff609ab27f99d2d2f6f4c1e46edbdc0a"/>
+    <updated>2026-12-14T03:49:03Z</updated>
+    <published>2026-12-14T03:49:03Z</published>
+    <author><name>polarstormx</name></author>
+    <category term="DeepEP"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Refine comments in get_scaleout_channel_signaled_tail_ptr&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/5393484725695547dbe5e84f28688ea5b11ea762</id>
     <title>[DeepInfer] feat(examples): support model downloads from ModelScope</title>
@@ -2552,5 +2574,48 @@ choose any loaded face for a missing family. The adapter now writes one
 alias per missing family into the profile&amp;#39;s fonts.conf, accepting the
 selected substitute with the requested family&amp;#39;s binding; the helper keeps
 that file and still excludes host font directories.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba</id>
+    <title>[DeepEP] Pack channel tail signals by runtime rank count (fix v2.5 hybrid disp…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP/commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba"/>
+    <updated>2026-10-26T03:41:49Z</updated>
+    <published>2026-10-26T03:41:49Z</published>
+    <category term="DeepEP"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Pack channel tail signals by runtime rank count (fix v2.5 hybrid dispatch regression)
+
+The v2.5 refactor (#763) replaced the hand-laid tail-signal buffers with
+static 2D arrays:
+
+    int64_t scaleout_channel_signaled_tail[kNumMaxChannels][kNumMaxRanks];
+    int     channel_scaleup_tail          [kNumMaxChannels][kNumMaxRanks];
+
+Indexing them as [channel][rank] uses the compile-time inner dimension
+(kNumMaxRanks = 1024) as the row stride, so consecutive channels&amp;#39; tail
+signals are kNumMaxRanks apart -- 8 KiB for the int64 scaleout tail. With a
+small runtime rank count (e.g. EP16 -&amp;gt; num_scaleout_ranks = 2) the counters
+end up spread 8 KiB apart.
+
+That stride reaches the wire unchanged (red_add_rel computes ptr - lsa_base,
+ncclGin carries it as a window offset, and GDAKI places it into the raddr of
+the ATOMIC_FA WQE), and the responder NIC&amp;#39;s sustained atomic rate collapses
+as the per-counter stride grows. The forward warp&amp;#39;s tail-wait (fwdwait)
+balloons ~2.5x and hybrid inter-node dispatch time roughly doubles. It is a
+NIC atomic-rate / address problem, not a bandwidth problem; raising num_sms
+does not help.
+
+Pack both tail arrays densely by the runtime rank count, matching the
+pre-#763 (v2.1.0) layout and the indexing idiom already used by
+get_scaleout_rank_count_ptr. Measured on B300 + NCCL 2.32.3, EP16 hybrid,
+num_sms=32, TC162 (token 1024-&amp;gt;16384):
+
+  dispatch time 408/718/1080/2068/3872 us -&amp;gt; 187/299/464/777/1426 us
+                (~2.2x - 2.7x faster, back on par with v2.1.0)
+  combine  time improves ~1.07x - 1.53x
+
+The max flat index (kNumMaxChannels * num_scaleout_ranks) stays within the
+kNumMaxChannels * kNumMaxRanks backing storage since num_scaleout_ranks and
+num_scaleup_ranks are both &amp;lt;= kNumMaxRanks.&lt;/pre&gt;</content>
   </entry>
 </feed>
