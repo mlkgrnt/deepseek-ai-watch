@@ -5,9 +5,23 @@
   <subtitle>github.com/deepseek-ai 除 deepseek-harness 与 dsh-* 外全部仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-rest.xml"/>
-  <updated>2026-12-14T05:40:35Z</updated>
+  <updated>2026-12-16T04:16:08Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/cdd32f0ce5827ccdb817745d961d27c5353ec61e</id>
+    <title>[DeepInfer] fix(sampler): fall back to EOS for fully masked logits</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/cdd32f0ce5827ccdb817745d961d27c5353ec61e"/>
+    <updated>2026-12-16T04:16:08Z</updated>
+    <published>2026-12-16T04:16:08Z</published>
+    <author><name>hkeee21</name></author>
+    <category term="DeepInfer"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(sampler): fall back to EOS for fully masked logits
+
+Reject drafts on fully masked rows and apply the EOS fallback before
+stop detection. If the grammar rejects EOS, abort only that request.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/009ee50ae7f076c2e73a15318a4429a442971c5f</id>
     <title>[DeepEP] Split signal and data NCCL windows (#863)</title>
