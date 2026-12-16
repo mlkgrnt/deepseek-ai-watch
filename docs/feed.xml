@@ -5,9 +5,186 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-16T04:16:08Z</updated>
+  <updated>2026-12-16T08:23:14Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3</id>
+    <title>[deepseek-harness] v0.3.0-rc.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"/>
+    <updated>2026-12-16T08:23:14Z</updated>
+    <published>2026-12-16T08:23:14Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.3.0-rc.3"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.3.0-rc.3"&gt;English&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="user-content-cn-v0.3.0-rc.3"&gt;新增功能&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;体验优化&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;问题修复&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;修复聊天模式在启用插件时会额外带入非预期工具的问题 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;修复 macOS 上 CUA 窗口截图可能选中虚拟指针或流光提示面板的问题 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;修复 Windows 上 CUA 在操作失败或取消时完整释放已按下按键和鼠标按钮的问题 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;修复 Windows 上 CUA 将 UWP 临时窗口当作可操作窗口及缩放截图误报尺寸失败的问题 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/huoyaoyuan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/huoyaoyuan"&gt;@huoyaoyuan&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="user-content-en-v0.3.0-rc.3"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Enabled the Computer Use (CUA) plugin by default and improved guidance and reminders for agents and users by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved the Computer Use (CUA) screen-cast preview with a virtual pointer that shows the agent's movement path and click locations by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed Chat mode bringing in unexpected extra tools when plugins are enabled by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fixed macOS CUA window captures selecting the virtual pointer or glow hint panel by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fixed Windows CUA fully releasing pressed keys and mouse buttons after an operation fails or is cancelled by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fixed Windows CUA treating transient UWP windows as operable and falsely reporting scaled-capture size failures by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/huoyaoyuan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/huoyaoyuan"&gt;@huoyaoyuan&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.2...dsh-v0.3.0-rc.3"&gt;&lt;tt&gt;dsh-v0.3.0-rc.2...dsh-v0.3.0-rc.3&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3</id>
+    <title>[deepseek-harness] v0.3.0-rc.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"/>
+    <updated>2026-12-16T08:23:14Z</updated>
+    <published>2026-12-16T08:23:14Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10635"&gt;#10635&lt;/a&gt; from deepseek-harness/fix/app-cast-macos-pa…&lt;/p&gt;
+
+&lt;p&gt;…rent&lt;/p&gt;
+
+&lt;p&gt;fix(app-cast): reuse window preview for attached macOS windows&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d87fa15ef2c744cab21b4684eb7bd3d882c36a39</id>
+    <title>[deepseek-harness] Merge pull request #10654 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d87fa15ef2c744cab21b4684eb7bd3d882c36a39"/>
+    <updated>2026-12-16T07:47:33Z</updated>
+    <published>2026-12-16T07:47:33Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10654 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.3-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.3 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a42b6d8fce1524095b69fdc90bb3ffad0701294f</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.3.0 0.3.0-rc.3 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a42b6d8fce1524095b69fdc90bb3ffad0701294f"/>
+    <updated>2026-12-16T07:37:19Z</updated>
+    <published>2026-12-16T07:37:19Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.3.0 0.3.0-rc.3 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8ff52a1ffb47243851f84502865acc38d94d2e94</id>
+    <title>[deepseek-harness] Merge pull request #10323 from deepseek-harness/feat/linux-dsh-command</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8ff52a1ffb47243851f84502865acc38d94d2e94"/>
+    <updated>2026-12-16T07:25:18Z</updated>
+    <published>2026-12-16T07:25:18Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10323 from deepseek-harness/feat/linux-dsh-command
+
+feat(desktop): 支持 Linux AppImage 管理 dsh 终端命令&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/181d6850adc0aee018af2e4d66def7f42f23e3be</id>
+    <title>[deepseek-harness] Merge pull request #10635 from deepseek-harness/fix/app-cast-macos-pa…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/181d6850adc0aee018af2e4d66def7f42f23e3be"/>
+    <updated>2026-12-16T06:24:43Z</updated>
+    <published>2026-12-16T06:24:43Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10635 from deepseek-harness/fix/app-cast-macos-parent
+
+fix(app-cast): reuse window preview for attached macOS windows&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3f68b580dd0cc0446f2ec805396773d8015084b5</id>
+    <title>[deepseek-harness] fix(desktop): isolate AppImage mounts and handle launcher moves and r…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3f68b580dd0cc0446f2ec805396773d8015084b5"/>
+    <updated>2026-12-16T06:12:13Z</updated>
+    <published>2026-12-16T06:12:13Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(desktop): isolate AppImage mounts and handle launcher moves and registration errors&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ef7b2f417bc60732baa90feea4a8578cc1afecd2</id>
+    <title>[deepseek-harness] fix(app-cast): hide windows with a live ancestor in either macOS hier…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ef7b2f417bc60732baa90feea4a8578cc1afecd2"/>
+    <updated>2026-12-16T05:51:37Z</updated>
+    <published>2026-12-16T05:51:37Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): hide windows with a live ancestor in either macOS hierarchy&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e5327f90c57fbe20f024761d3cceabab3a7ef943</id>
+    <title>[deepseek-harness] Merge pull request #10100 from deepseek-harness/feat/standard-progres…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e5327f90c57fbe20f024761d3cceabab3a7ef943"/>
+    <updated>2026-12-16T05:10:01Z</updated>
+    <published>2026-12-16T05:10:01Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10100 from deepseek-harness/feat/standard-progress-updates
+
+feat(context): 让编码助手在多步工具任务中简短汇报进展&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4ed4fe5b487a51dd168529f8b611c230fffb59af</id>
+    <title>[deepseek-harness] feat(context): share brief progress during multi-step tool work</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4ed4fe5b487a51dd168529f8b611c230fffb59af"/>
+    <updated>2026-12-16T04:45:29Z</updated>
+    <published>2026-12-16T04:45:29Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(context): share brief progress during multi-step tool work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/dcf673a75db7f37d6215b29521987c95df19ce34</id>
+    <title>[deepseek-harness] fix(app-cast): restore the parent overlay when a child leaves the pre…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/dcf673a75db7f37d6215b29521987c95df19ce34"/>
+    <updated>2026-12-16T04:40:41Z</updated>
+    <published>2026-12-16T04:40:41Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): restore the parent overlay when a child leaves the preview&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6066d4947324e6535148c4a280d3d042c9c8c0c3</id>
+    <title>[deepseek-harness] Merge pull request #10627 from deepseek-harness/fix/dockkit-drag-frames</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6066d4947324e6535148c4a280d3d042c9c8c0c3"/>
+    <updated>2026-12-16T04:34:48Z</updated>
+    <published>2026-12-16T04:34:48Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10627 from deepseek-harness/fix/dockkit-drag-frames
+
+fix(dockkit): 防止在嵌入页面上松手后浮窗继续跟随鼠标&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/cdd32f0ce5827ccdb817745d961d27c5353ec61e</id>
     <title>[DeepInfer] fix(sampler): fall back to EOS for fully masked logits</title>
@@ -21,6 +198,118 @@
 
 Reject drafts on fully masked rows and apply the EOS fallback before
 stop detection. If the grammar rejects EOS, abort only that request.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/75729de47248c614e45cf5dc1ba9a5c601c382b2</id>
+    <title>[deepseek-harness] test(app-cast): await parent capture shutdown before advancing the ch…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/75729de47248c614e45cf5dc1ba9a5c601c382b2"/>
+    <updated>2026-12-16T03:53:01Z</updated>
+    <published>2026-12-16T03:53:01Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(app-cast): await parent capture shutdown before advancing the child clock&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bd95b7f5fd52d9ec1f7d3b679c0580f648fce5ec</id>
+    <title>[deepseek-harness] fix(desktop): simplify command actions and run AppImage filesystem te…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bd95b7f5fd52d9ec1f7d3b679c0580f648fce5ec"/>
+    <updated>2026-12-16T03:44:14Z</updated>
+    <published>2026-12-16T03:44:14Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(desktop): simplify command actions and run AppImage filesystem tests on Linux&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/89ae95768e476c6123da5280ca41f9299639cb84</id>
+    <title>[deepseek-harness] Merge remote-tracking branch 'origin/master' into codex/linux-command</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/89ae95768e476c6123da5280ca41f9299639cb84"/>
+    <updated>2026-12-16T03:40:16Z</updated>
+    <published>2026-12-16T03:40:16Z</published>
+    <author><name>winewill</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge remote-tracking branch &amp;#39;origin/master&amp;#39; into codex/linux-command&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/90399f2991e24c28d755007b14f6e4f208d56464</id>
+    <title>[deepseek-harness] fix(app-cast): wait only for closing channels before resolving previews</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/90399f2991e24c28d755007b14f6e4f208d56464"/>
+    <updated>2026-12-16T03:30:20Z</updated>
+    <published>2026-12-16T03:30:20Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): wait only for closing channels before resolving previews&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/da6d0bdb1606d32159461189463de7de9cf0c48b</id>
+    <title>[deepseek-harness] fix(app-cast): keep hidden receivers available until their Host captu…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/da6d0bdb1606d32159461189463de7de9cf0c48b"/>
+    <updated>2026-12-16T03:28:26Z</updated>
+    <published>2026-12-16T03:28:26Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): keep hidden receivers available until their Host captures end&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/539b5b29d4d981eb6ae40933978b58db94f596cf</id>
+    <title>[deepseek-harness] fix(app-cast): retain live windows and filter by WindowServer then ac…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/539b5b29d4d981eb6ae40933978b58db94f596cf"/>
+    <updated>2026-12-16T03:26:16Z</updated>
+    <published>2026-12-16T03:26:16Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): retain live windows and filter by WindowServer then accessibility&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/07161bb8dc2a7ae0b3b9652dd56c7b3ba1c7a680</id>
+    <title>[deepseek-harness] test(app-cast): clarify fixture replies and expected preview IDs</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/07161bb8dc2a7ae0b3b9652dd56c7b3ba1c7a680"/>
+    <updated>2026-12-15T17:39:11Z</updated>
+    <published>2026-12-15T17:39:11Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(app-cast): clarify fixture replies and expected preview IDs&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a9c2ee8f83ff9e23287f0cf2d288d26edbef072c</id>
+    <title>[deepseek-harness] fix(app-cast): show macOS children separately until an ancestor has a…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a9c2ee8f83ff9e23287f0cf2d288d26edbef072c"/>
+    <updated>2026-12-15T17:36:50Z</updated>
+    <published>2026-12-15T17:36:50Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): show macOS children separately until an ancestor has a live preview&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9068447fd6090841381ff21af2b6b25e862a72b3</id>
+    <title>[deepseek-harness] Merge pull request #10633 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9068447fd6090841381ff21af2b6b25e862a72b3"/>
+    <updated>2026-12-15T17:15:14Z</updated>
+    <published>2026-12-15T17:15:14Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10633 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.3-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.3 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/1c551104a37a64034689e5a98a53cfb285119c54</id>
+    <title>[deepseek-harness] fix(app-cast): share a preview when either AX or WindowServer links t…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/1c551104a37a64034689e5a98a53cfb285119c54"/>
+    <updated>2026-12-15T17:05:58Z</updated>
+    <published>2026-12-15T17:05:58Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(app-cast): share a preview when either AX or WindowServer links the windows&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.2</id>
