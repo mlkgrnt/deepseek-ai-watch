@@ -5,9 +5,351 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-16T08:23:14Z</updated>
+  <updated>2026-12-17T11:52:56Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4</id>
+    <title>[deepseek-harness] v0.3.0-rc.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4"/>
+    <updated>2026-12-17T11:52:56Z</updated>
+    <published>2026-12-17T11:52:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.3.0-rc.4"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.3.0-rc.4"&gt;English&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="user-content-cn-v0.3.0-rc.4"&gt;体验优化&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;优化 Bash 工具的参数兼容性，执行时支持省略 &lt;code&gt;description&lt;/code&gt; 参数直接运行命令。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="user-content-en-v0.3.0-rc.4"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improve Bash tool parameter compatibility so commands run directly when &lt;code&gt;description&lt;/code&gt; is omitted at execution time. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.3...dsh-v0.3.0-rc.4"&gt;&lt;tt&gt;dsh-v0.3.0-rc.3...dsh-v0.3.0-rc.4&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4</id>
+    <title>[deepseek-harness] v0.3.0-rc.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4"/>
+    <updated>2026-12-17T11:52:56Z</updated>
+    <published>2026-12-17T11:52:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/10727"&gt;#10727&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;
+
+&lt;p&gt;…0.3.0-rc.4&lt;/p&gt;
+
+&lt;p&gt;release(dsh): 0.3.0-rc.4&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b</id>
+    <title>[deepseek-harness] Merge pull request #10732 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b"/>
+    <updated>2026-12-17T11:31:37Z</updated>
+    <published>2026-12-17T11:31:37Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.4 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8de0897840ef9f6d15148b330778bb5f0a39eb36</id>
+    <title>[deepseek-harness] Merge pull request #10714 from deepseek-harness/worktree/shorten-modu…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8de0897840ef9f6d15148b330778bb5f0a39eb36"/>
+    <updated>2026-12-17T11:19:46Z</updated>
+    <published>2026-12-17T11:19:46Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10714 from deepseek-harness/worktree/shorten-module-comments
+
+docs(comments): scan long comments and link module summaries to design references&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/140960b16adc6c80927c1805077e182efd3b1db7</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.3.0 0.3.0-rc.4 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/140960b16adc6c80927c1805077e182efd3b1db7"/>
+    <updated>2026-12-17T11:09:46Z</updated>
+    <published>2026-12-17T11:09:46Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.3.0 0.3.0-rc.4 to master
+
+# Conflicts:
+#	packages/client/ui-tool/README.i18n.yaml
+#	packages/client/ui-workflow-run/package.json
+#	packages/context/file-reference-local/package.json
+#	packages/context/progress-updates/package.json
+#	packages/experimental/client-ui-exec-host/package.json
+#	packages/experimental/exec-host-policy/package.json
+#	packages/experimental/tool-ralph/package.json
+#	packages/workflow/tool-workflow/package.json
+#	packages/workflow/workflow-ptc/package.json
+#	packages/workflow/workflow/package.json&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/22a53e17f6b4c38096bfa655da76c46f2f9887b3</id>
+    <title>[deepseek-harness] Merge pull request #10727 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/22a53e17f6b4c38096bfa655da76c46f2f9887b3"/>
+    <updated>2026-12-17T10:45:39Z</updated>
+    <published>2026-12-17T10:45:39Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10727 from deepseek-harness/worktree-release-dsh-0.3.0-rc.4
+
+release(dsh): 0.3.0-rc.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d775c59e6ca80cc9bea5f2304377145e8f744554</id>
+    <title>[deepseek-harness] Merge pull request #10729 from deepseek-harness/fix/10713-bash-descri…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d775c59e6ca80cc9bea5f2304377145e8f744554"/>
+    <updated>2026-12-17T10:42:02Z</updated>
+    <published>2026-12-17T10:42:02Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10729 from deepseek-harness/fix/10713-bash-description-030
+
+fix(bash):keep description but bypass validation&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8039a8d2a7422394893b1e0ea5c1f1dc6e5a5b8e</id>
+    <title>[deepseek-harness] release(dsh): 0.3.0-rc.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8039a8d2a7422394893b1e0ea5c1f1dc6e5a5b8e"/>
+    <updated>2026-12-17T10:07:10Z</updated>
+    <published>2026-12-17T10:07:10Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.3.0-rc.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8cf7820f06dc0df0ef9372864fb1fac4450551ba</id>
+    <title>[deepseek-harness] fix(bash): backport optional runtime descriptions to DSH 0.3.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8cf7820f06dc0df0ef9372864fb1fac4450551ba"/>
+    <updated>2026-12-17T10:05:59Z</updated>
+    <published>2026-12-17T10:05:59Z</published>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(bash): backport optional runtime descriptions to DSH 0.3.0
+
+Backport #10715 (3461594f0a9644d51f92be39023b7463d3586bfa) and regenerate translation hashes against the release README.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8cc60049e7ebf869d5ff8c4ff8a825303b1ba64f</id>
+    <title>[deepseek-harness] Merge pull request #10634 from deepseek-harness/feat/connectors-mcp-i…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8cc60049e7ebf869d5ff8c4ff8a825303b1ba64f"/>
+    <updated>2026-12-17T09:39:11Z</updated>
+    <published>2026-12-17T09:39:11Z</published>
+    <author><name>grllll</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10634 from deepseek-harness/feat/connectors-mcp-import-antigravity
+
+feat(connectors): 支持从 Antigravity 导入 MCP 服务器，来源切换改为滑块&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/cb43482fcb45a8d9c48127efb8ba86f727ab19d1</id>
+    <title>[deepseek-harness] Merge pull request #10680 from deepseek-harness/feat/allowed-hosts-4-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/cb43482fcb45a8d9c48127efb8ba86f727ab19d1"/>
+    <updated>2026-12-17T09:22:47Z</updated>
+    <published>2026-12-17T09:22:47Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10680 from deepseek-harness/feat/allowed-hosts-4-worktree-refusal
+
+feat(worktree): refuse an execution host only while a Session is in a worktree&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/aa10d3a46b01fd4c83a54b8a674cbfc3ef8eb6d8</id>
+    <title>[deepseek-harness] Merge pull request #10305 from deepseek-harness/feat/allowed-hosts-3-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/aa10d3a46b01fd4c83a54b8a674cbfc3ef8eb6d8"/>
+    <updated>2026-12-17T09:22:47Z</updated>
+    <published>2026-12-17T09:22:47Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10305 from deepseek-harness/feat/allowed-hosts-3-remote-workspace
+
+feat(client-ui-exec-host): add folders on other machines as workspaces&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a303ddbb7f19eac8d66bb497779e3ba74cdfedee</id>
+    <title>[deepseek-harness] docs(comments): scan long comments and link module summaries to their…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a303ddbb7f19eac8d66bb497779e3ba74cdfedee"/>
+    <updated>2026-12-17T08:03:19Z</updated>
+    <published>2026-12-17T08:03:19Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(comments): scan long comments and link module summaries to their references&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a272f10ba21cec296ce09a03be98880f38419b6b</id>
+    <title>[deepseek-harness] Merge pull request #10692 from deepseek-harness/fix/plugin-manager-up…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a272f10ba21cec296ce09a03be98880f38419b6b"/>
+    <updated>2026-12-17T07:56:01Z</updated>
+    <published>2026-12-17T07:56:01Z</published>
+    <author><name>lsdsjy</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10692 from deepseek-harness/fix/plugin-manager-upgrade-jump-and-nav-memory
+
+fix(plugin-manager): focus upgraded plugins, remember My Plugins navigation, and resize sidebar&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9822a819bad4c87911aab55961288225c23755c9</id>
+    <title>[deepseek-harness] Merge pull request #10671 from deepseek-harness/thysrael/fix-remote-a…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9822a819bad4c87911aab55961288225c23755c9"/>
+    <updated>2026-12-17T07:41:40Z</updated>
+    <published>2026-12-17T07:41:40Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10671 from deepseek-harness/thysrael/fix-remote-at-ref
+
+fix(file-reference): list and resolve @ file references on the selected execution host&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7ce6b48f36cbfa4aa431584614d6fd2901072881</id>
+    <title>[deepseek-harness] feat(web): 开启智能体团队协作时在模型按钮上显示 Team (#10668)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7ce6b48f36cbfa4aa431584614d6fd2901072881"/>
+    <updated>2026-12-17T07:15:00Z</updated>
+    <published>2026-12-17T07:15:00Z</published>
+    <author><name>Dudu-0223</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(web): 开启智能体团队协作时在模型按钮上显示 Team (#10668)
+
+* feat(web): show Team in the model picker when teamwork is enabled
+
+* fix(web): simplify Team label and keep it on missing models
+
+* refactor(web): share provider fixtures and rename caption class
+
+* fix(web): restore Team icon and keep its blue caption visible
+
+* fix(web): keep the effort caption beside the Team icon
+
+* refactor(web): contribute the Team icon through a slot
+
+* fix(web): export the Team icon slot owner type
+
+* fix(web): keep long Team effort labels clear of Send and restore the compact model icon&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/607efd66ae2075e0b95667311a8add85905d2f62</id>
+    <title>[deepseek-harness] test(exec-host-policy): cover cancellation of a host selection</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/607efd66ae2075e0b95667311a8add85905d2f62"/>
+    <updated>2026-12-17T06:27:18Z</updated>
+    <published>2026-12-17T06:27:18Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(exec-host-policy): cover cancellation of a host selection
+
+No case passed a signal to the real setCurrentHost, so dropping it failed no test. The selection&amp;#39;s target is built for every kind but the local machine, so a kind added later fails to compile instead of selecting the local machine. The note separates the refusal of a selection from the refusal of a move into a recorded worktree.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4e1705ed10eeca2a6280958d514bab2017131415</id>
+    <title>[deepseek-harness] feat(worktree): refuse an execution host only while a Session is in a…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4e1705ed10eeca2a6280958d514bab2017131415"/>
+    <updated>2026-12-17T06:27:18Z</updated>
+    <published>2026-12-17T06:27:18Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(worktree): refuse an execution host only while a Session is in a worktree
+
+exec-host-policy refused every host selection once a Session&amp;#39;s log held a
+worktree record, which it recognized by the worktree plugin&amp;#39;s record names,
+and it wrote `workspace-root/change` itself.
+
+- `WorkingDirectoryService.setHost` records a selection through the
+  `working-directory/access` waterfall, so the service is the only writer
+  of `workspace-root/change` and a selection is ordered with directory
+  moves.
+- `setCurrentHost(agent, host, signal?)` and `change_host` select through
+  it. `WorktreeSessionError` and the worktree part of the exec-host-policy
+  projection are removed.
+- The worktree plugin refuses an access that selects an execution host
+  while the Session&amp;#39;s directory is in a worktree its log records, and
+  allows it again after the Session left.
+- A recorded scenario shows the refusal the model reads and the selection
+  after `exit_worktree`.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/099ca74356c05503396229a65b28e25f71c6aac0</id>
+    <title>[deepseek-harness] fix(client-ui-exec-host): draw a folder-with-cloud glyph for the head…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/099ca74356c05503396229a65b28e25f71c6aac0"/>
+    <updated>2026-12-17T06:25:21Z</updated>
+    <published>2026-12-17T06:25:21Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(client-ui-exec-host): draw a folder-with-cloud glyph for the header action
+
+The header action adds a folder on another machine, and the shared icon set
+holds no glyph with that meaning: the hub and the globe it showed before say
+nothing about a folder. The package draws the glyph its own button needs,
+a folder whose lower right corner gives way to a cloud, at the shared
+regular stroke.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d435b5a6d5da55933711e98a45c52f1e1b8f4266</id>
+    <title>[deepseek-harness] docs(agent-loop-testkit): describe the unregistered scoped Agent fixture</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d435b5a6d5da55933711e98a45c52f1e1b8f4266"/>
+    <updated>2026-12-17T05:50:10Z</updated>
+    <published>2026-12-17T05:50:10Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(agent-loop-testkit): describe the unregistered scoped Agent fixture&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/97baf90c63e5bcf58f8b88261957005010b1cab6</id>
+    <title>[deepseek-harness] fix(client-ui-exec-host): use the shared globe glyph for the header a…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/97baf90c63e5bcf58f8b88261957005010b1cab6"/>
+    <updated>2026-12-17T05:50:10Z</updated>
+    <published>2026-12-17T05:50:10Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(client-ui-exec-host): use the shared globe glyph for the header action
+
+The header&amp;#39;s own Add workspace button shows a folder, so the action beside
+it shows the library&amp;#39;s globe-outline glyph instead of the hub that the
+host mark and the Session panel row keep.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7a8ec8a571f843ecba3a30c36e746a63402ac66c</id>
+    <title>[deepseek-harness] fix(client-ui-exec-host): address the review of remote workspaces</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7a8ec8a571f843ecba3a30c36e746a63402ac66c"/>
+    <updated>2026-12-17T05:50:10Z</updated>
+    <published>2026-12-17T05:50:10Z</published>
+    <author><name>turtle1999</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(client-ui-exec-host): address the review of remote workspaces
+
+- A resumed Session whose log selects no execution host is placed, or
+  refused, like one that starts: a start this listener refused leaves such
+  a log, and the next request resumes it. A placed Session is refused on
+  resume while the Host runs no exec-host-policy service.
+- watchHosts lists again when the exec-host-policy service or the
+  execution-host registry loads or unloads.
+- The Session panel row reads the page&amp;#39;s host list. The Remote method
+  state(), its two types, and the per-Session controller are removed.
+- The row waits for the Session&amp;#39;s projection and names a host by its
+  handle once the list&amp;#39;s stream failed, as the mark does.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3</id>
     <title>[deepseek-harness] v0.3.0-rc.3</title>
