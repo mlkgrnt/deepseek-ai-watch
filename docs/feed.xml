@@ -5,9 +5,20 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-18T15:43:30Z</updated>
+  <updated>2026-12-19T13:58:52Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03</id>
+    <title>[3FS] fix(storage): copy postResult.error() for each batchRead job (#490)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/3FS/commit/1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03"/>
+    <updated>2026-12-19T13:58:52Z</updated>
+    <published>2026-12-19T13:58:52Z</published>
+    <author><name>yigitkucuk</name></author>
+    <category term="3FS"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(storage): copy postResult.error() for each batchRead job (#490)&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/690c46a99e692b3ed167db959214253db160feb0</id>
     <title>[3FS] docs(webui): link RapiDoc to rapidocui.com, its current site</title>
