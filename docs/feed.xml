@@ -5,9 +5,28 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-19T13:58:52Z</updated>
+  <updated>2026-12-21T03:56:13Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepJIT:commit:tag:github.com,2008:Grit::Commit/a52348212de84a345dd0ee789032cec65b6c969e</id>
+    <title>[DeepJIT] Add Extra User Metadata and Improve Cache Directory Hierarchy (#61)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepJIT/commit/a52348212de84a345dd0ee789032cec65b6c969e"/>
+    <updated>2026-12-21T03:56:13Z</updated>
+    <published>2026-12-21T03:56:13Z</published>
+    <author><name>kurisu6912</name></author>
+    <category term="DeepJIT"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Add Extra User Metadata and Improve Cache Directory Hierarchy (#61)
+
+* Add optional user-controlled extra metadata to disk cache entries
+
+* Change disk cache directory hierarchy
+
+---------
+
+Co-authored-by: Shuran Meng &amp;lt;sirui@deepseek.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03</id>
     <title>[3FS] fix(storage): copy postResult.error() for each batchRead job (#490)</title>
