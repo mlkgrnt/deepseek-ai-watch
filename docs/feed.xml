@@ -5,9 +5,27 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-23T06:03:32Z</updated>
+  <updated>2026-12-23T07:09:16Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/721c286b1c0ae99b7d2540bf40e2f954514ea707</id>
+    <title>[3FS] fix(folly): stop calling nallocx without jemalloc on aarch64 (#538)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/3FS/commit/721c286b1c0ae99b7d2540bf40e2f954514ea707"/>
+    <updated>2026-12-23T07:09:16Z</updated>
+    <published>2026-12-23T07:09:16Z</published>
+    <author><name>pty3595</name></author>
+    <category term="3FS"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(folly): stop calling nallocx without jemalloc on aarch64 (#538)
+
+folly&amp;#39;s FastStaticBool stores -1 for &amp;quot;false&amp;quot; in a std::atomic&amp;lt;char&amp;gt;. char
+is unsigned on aarch64, so it is read back as 255 and &amp;quot;jemalloc is not in
+use&amp;quot; turns into &amp;quot;in use&amp;quot;. goodMallocSize then calls nallocx, which is null
+in binaries that do not link jemalloc, such as monitor_collector_main.
+
+Backport facebook/folly@7ba53539b577, which uses signed char instead.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/758fbc42a3d6b78550af5bb85ad51e9e8cbf70e3</id>
     <title>[3FS] fix(storage): recheck committed checksum mismatches before completing…</title>
