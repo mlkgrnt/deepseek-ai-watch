@@ -5,9 +5,34 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-22T05:25:47Z</updated>
+  <updated>2026-12-23T06:03:32Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/758fbc42a3d6b78550af5bb85ad51e9e8cbf70e3</id>
+    <title>[3FS] fix(storage): recheck committed checksum mismatches before completing…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/3FS/commit/758fbc42a3d6b78550af5bb85ad51e9e8cbf70e3"/>
+    <updated>2026-12-23T06:03:32Z</updated>
+    <published>2026-12-23T06:03:32Z</published>
+    <author><name>SF-Zhou</name></author>
+    <category term="3FS"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(storage): recheck committed checksum mismatches before completing resync (#537)
+
+A delete and recreate between replica scans can reuse a chunk ID and
+version. Recheck current-chain mismatches under the source chunk lock
+before completing resync. Report persistent mismatches and leave the
+successor in SYNCING.
+
+Refresh routing for each candidate and read only its metadata with
+syncScan or legacy queryChunk. Fail the round if a legacy peer cannot
+verify an empty ID. Probe the chunk lock with tryLockShared directly
+since folly rejects starting a coro::Task on InlineExecutor, and expose
+StorageTarget::tryLockChunkShared for the queued recheck tests.
+
+Cover concurrent recreation, scan boundaries, legacy RPCs and routing
+snapshot release in the resync tests.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepJIT:commit:tag:github.com,2008:Grit::Commit/ca6c35fdbf9d925980261c4b4361373931d92d1d</id>
     <title>[DeepJIT] Add support for per-compile extra disk cache metadata (#62)</title>
