@@ -5,9 +5,763 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-17T11:52:56Z</updated>
+  <updated>2026-12-23T08:33:01Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5</id>
+    <title>[deepseek-harness] v0.3.0-rc.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5"/>
+    <updated>2026-12-23T08:33:01Z</updated>
+    <published>2026-12-23T08:33:01Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.3.0-rc.5"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.3.0-rc.5"&gt;English&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="user-content-cn-v0.3.0-rc.5"&gt;体验优化&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;优化 pwsh 工具的参数兼容性，执行时支持省略 &lt;code&gt;description&lt;/code&gt; 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="user-content-en-v0.3.0-rc.5"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improve pwsh tool parameter compatibility so commands run directly when &lt;code&gt;description&lt;/code&gt; is omitted, and improve status display for foreground commands that time out and move to the background by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.4...dsh-v0.3.0-rc.5"&gt;&lt;tt&gt;dsh-v0.3.0-rc.4...dsh-v0.3.0-rc.5&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5</id>
+    <title>[deepseek-harness] v0.3.0-rc.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5"/>
+    <updated>2026-12-23T08:33:01Z</updated>
+    <published>2026-12-23T08:33:01Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11026"&gt;#11026&lt;/a&gt; from deepseek-harness/worktree-release-dsh-…&lt;/p&gt;
+
+&lt;p&gt;…0.3.0-rc.5&lt;/p&gt;
+
+&lt;p&gt;release(dsh): 0.3.0-rc.5&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c6539ebc8944965a06ebcc78df817f79feaea9fb</id>
+    <title>[deepseek-harness] Merge pull request #11031 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c6539ebc8944965a06ebcc78df817f79feaea9fb"/>
+    <updated>2026-12-23T07:25:56Z</updated>
+    <published>2026-12-23T07:25:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11031 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.5-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.5 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/76bbe9f013d50d8d87b582b058cb9ef12b559352</id>
+    <title>[deepseek-harness] Merge pull request #11029 from deepseek-harness/feat/pi-ai-1.11.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/76bbe9f013d50d8d87b582b058cb9ef12b559352"/>
+    <updated>2026-12-23T07:18:34Z</updated>
+    <published>2026-12-23T07:18:34Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11029 from deepseek-harness/feat/pi-ai-1.11.0
+
+feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.11.0&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7d8b79429436a50741a7242d9d7dda06b0645e49</id>
+    <title>[deepseek-harness] Merge pull request #11024 from deepseek-harness/fix/system-prompt-liv…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7d8b79429436a50741a7242d9d7dda06b0645e49"/>
+    <updated>2026-12-23T07:18:03Z</updated>
+    <published>2026-12-23T07:18:03Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11024 from deepseek-harness/fix/system-prompt-live-settings
+
+fix(system-prompt): apply identity, runtime-context and tool-order edits without a restart&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/117cb77b465be1c91f2d2c3010c2a4cbfe15aa28</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.3.0 0.3.0-rc.5 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/117cb77b465be1c91f2d2c3010c2a4cbfe15aa28"/>
+    <updated>2026-12-23T07:05:05Z</updated>
+    <published>2026-12-23T07:05:05Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.3.0 0.3.0-rc.5 to master
+
+# Conflicts:
+#	apps/cli/package.json
+#	apps/desktop-host/package.json
+#	apps/desktop-publisher/package.json
+#	apps/desktop/package.json
+#	apps/plugin-market-generator/package.json
+#	apps/web/package.json
+#	package.json
+#	packages/account/deepseek-account/package.json
+#	packages/account/deepseek-auth/package.json
+#	packages/account/deepseek-chat-import/package.json
+#	packages/acp/acp/package.json
+#	packages/api/gateway/package.json
+#	packages/api/job-controller/package.json
+#	packages/api/remote-access/package.json
+#	packages/api/remotes/package.json
+#	packages/api/session-controller/package.json
+#	packages/api/settings-controller/package.json
+#	packages/api/terminal-controller/package.json
+#	packages/api/workspace-controller/package.json
+#	packages/api/workspace-files/package.json
+#	packages/attachment/attachment-local/package.json
+#	packages/attachment/attachment/package.json
+#	packages/boot/app-boot/package.json
+#	packages/boot/cmdline/package.json
+#	packages/boot/config-editor/package.json
+#	packages/boot/hmr/package.json
+#	packages/boot/plugin-manager/package.json
+#	packages/boot/plugin-market/package.json
+#	packages/boot/remote-config/package.json
+#	packages/browser-use/browser-use/package.json
+#	packages/bundle/acp-app/package.json
+#	packages/bundle/base/package.json
+#	packages/bundle/headless/package.json
+#	packages/bundle/sdk-app/package.json
+#	packages/bundle/sdk-minimal/package.json
+#	packages/bundle/sdk-preset/package.json
+#	packages/bundle/web-app/package.json
+#	packages/client/config/package.json
+#	packages/client/connection/package.json
+#	packages/client/file-upload/package.json
+#	packages/client/hmr/package.json
+#	packages/client/locale/package.json
+#	packages/client/modules/package.json
+#	packages/client/product-analytics/package.json
+#	packages/client/remote-connection/package.json
+#	packages/client/resources/package.json
+#	packages/client/script-realm-iframe/package.json
+#	packages/client/script-realm/package.json
+#	packages/client/shortcuts/package.json
+#	packages/client/store/package.json
+#	packages/client/ui-account-notifications/package.json
+#	packages/client/ui-action-cards/package.json
+#	packages/client/ui-agent-preset/package.json
+#	packages/client/ui-agent-team/package.json
+#	packages/client/ui-approval/package.json
+#	packages/client/ui-attachment/package.json
+#	packages/client/ui-brand-official/package.json
+#	packages/client/ui-chat/package.json
+#	packages/client/ui-code-viewer/package.json
+#	packages/client/ui-commands/package.json
+#	packages/client/ui-connector-account/package.json
+#	packages/client/ui-context-menu/package.json
+#	packages/client/ui-conversation/package.json
+#	packages/client/ui-creation-recommendations/package.json
+#	packages/client/ui-deliverables/package.json
+#	packages/client/ui-device-info/package.json
+#	packages/client/ui-directory-picker-browse/package.json
+#	packages/client/ui-directory-picker-native/package.json
+#	packages/client/ui-dockkit/package.json
+#	packages/client/ui-entry-customization/package.json
+#	packages/client/ui-file-actions/package.json
+#	packages/client/ui-file-drag/package.json
+#	packages/client/ui-goal/package.json
+#	packages/client/ui-input-trigger/package.json
+#	packages/client/ui-jobs/package.json
+#	packages/client/ui-layout/package.json
+#	packages/client/ui-message-feedback/package.json
+#	packages/client/ui-model-selection/package.json
+#	packages/client/ui-open-in-app/package.json
+#	packages/client/ui-permission-presets/package.json
+#	packages/client/ui-plan/package.json
+#	packages/client/ui-plugin-manager/package.json
+#	packages/client/ui-plugin-market/package.json
+#	packages/client/ui-plugin-recommendations/package.json
+#	packages/client/ui-primitives/package.json
+#	packages/client/ui-react/package.json
+#	packages/client/ui-reference/package.json
+#	packages/client/ui-renderer/package.json
+#	packages/client/ui-responsive/package.json
+#	packages/client/ui-schedule/package.json
+#	packages/client/ui-secret-mask/package.json
+#	packages/client/ui-session-panel/package.json
+#	packages/client/ui-session-status/package.json
+#	packages/client/ui-session/package.json
+#	packages/client/ui-settings-account/package.json
+#	packages/client/ui-settings-agent-loop/package.json
+#	packages/client/ui-settings-general/package.json
+#	packages/client/ui-settings-models/package.json
+#	packages/client/ui-settings-session-log/package.json
+#	packages/client/ui-settings-shell/package.json
+#	packages/client/ui-settings-subagent/package.json
+#	packages/client/ui-settings-web-search/package.json
+#	packages/client/ui-settings/package.json
+#	packages/client/ui-shortcuts/package.json
+#	packages/client/ui-sidebar-browser/package.json
+#	packages/client/ui-sidebar-documentpreview/package.json
+#	packages/client/ui-sidebar-files/package.json
+#	packages/client/ui-sidebar-right/package.json
+#	packages/client/ui-sidebar-terminal/package.json
+#	packages/client/ui-sidebar/package.json
+#	packages/client/ui-skill/package.json
+#	packages/client/ui-slots/package.json
+#	packages/client/ui-subagent/package.json
+#	packages/client/ui-theme/package.json
+#	packages/client/ui-tool/package.json
+#	packages/client/ui-trajectory/package.json
+#	packages/client/ui-user-questions/package.json
+#	packages/client/ui-workspace/package.json
+#	packages/client/web/package.json
+#	packages/compaction/command-compact/package.json
+#	packages/compaction/compaction-basic/package.json
+#	packages/compaction/compaction-image-offload/package.json
+#	packages/compaction/compaction-tool-result-pruner/package.json
+#	packages/compaction/compaction/package.json
+#	packages/computer-use/app-cast/package.json
+#	packages/computer-use/computer-use/package.json
+#	packages/computer-use/cua-animations/package.json
+#	packages/computer-use/cua-macos/package.json
+#	packages/computer-use/cua-mcp/package.json
+#	packages/computer-use/cua-windows/package.json
+#	packages/computer-use/cua/package.json
+#	packages/connector/cli-account/package.json
+#	packages/connector/dingtalk/package.json
+#	packages/connector/feishu/package.json
+#	packages/connector/linear/package.json
+#	packages/connector/notion/package.json
+#	packages/connector/tencent-docs/package.json
+#	packages/connector/tencent-meeting/package.json
+#	packages/connector/upstream-skills/package.json
+#	packages/connector/wecom/package.json
+#	packages/context/agent-instructions/package.json
+#	packages/context/file-reference-local/package.json
+#	packages/context/file-reference/package.json
+#	packages/context/harness-dev-context/package.json
+#	packages/context/latest-reminder/package.json
+#	packages/context/progress-updates/package.json
+#	packages/context/session-reference/package.json
+#	packages/context/time-context/package.json
+#	packages/context/tmux-context/package.json
+#	packages/context/working-directory-context/package.json
+#	packages/core/agent-default-model/package.json
+#	packages/core/agent-loop/package.json
+#	packages/core/agent/package.json
+#	packages/core/scope/package.json
+#	packages/core/session-data/package.json
+#	packages/core/session-store/package.json
+#	packages/core/session/package.json
+#	packages/core/system-prompt/package.json
+#	packages/core/tool-registry-native/package.json
+#	packages/core/tool-registry-ptc/package.json
+#	packages/core/tools/package.json
+#	packages/credentials/authorization/package.json
+#	packages/credentials/credentials-local/package.json
+#	packages/credentials/credentials/package.json
+#	packages/deliverables/deliverable-file-references/package.json
+#	packages/deliverables/tool-present/package.json
+#	packages/deliverables/workspace-changes/package.json
+#	packages/document/office-kit/package.json
+#	packages/document/tool-document/package.json
+#	packages/experimental/api-speech-to-text/package.json
+#	packages/experimental/auto-review/package.json
+#	packages/experimental/badge-skill-bundle/package.json
+#	packages/experimental/browser-use-chrome-devtools-mcp/package.json
+#	packages/experimental/browser-use-playwright-mcp/package.json
+#	packages/experimental/browser-use-runtime/package.json
+#	packages/experimental/browser-use-stagehand-native/package.json
+#	packages/experimental/claude-code-mods/package.json
+#	packages/experimental/client-ui-claude-code-mods/package.json
+#	packages/experimental/client-ui-connectors/package.json
+#	packages/experimental/client-ui-cot-translation/package.json
+#	packages/experimental/client-ui-exec-host/package.json
+#	packages/experimental/client-ui-forge/package.json
+#	packages/experimental/client-ui-im-connector/package.json
+#	packages/experimental/client-ui-office-frame-forwarding/package.json
+#	packages/experimental/client-ui-read-aloud/package.json
+#	packages/experimental/client-ui-sidechat/package.json
+#	packages/experimental/client-ui-slot-inspector/package.json
+#	packages/experimental/client-ui-stats/package.json
+#	packages/experimental/client-ui-voice-input/package.json
+#	packages/experimental/computer-use-cua-driver-mcp/package.json
+#	packages/experimental/computer-use-cua-driver-native/package.json
+#	packages/experimental/cot-translation-bundle/package.json
+#	packages/experimental/exec-host-local/package.json
+#	packages/experimental/exec-host-policy/package.json
+#	packages/experimental/exec-host-ssh-config/package.json
+#	packages/experimental/exec-host-ssh/package.json
+#	packages/experimental/exec-host/package.json
+#	packages/experimental/forge-bundle/package.json
+#	packages/experimental/forge-github/package.json
+#	packages/experimental/forge-gitlab/package.json
+#	packages/experimental/forge-session/package.json
+#	packages/experimental/forge/package.json
+#	packages/experimental/hook-protocol/package.json
+#	packages/experimental/hooks-claude-code/package.json
+#	packages/experimental/hooks-codex/package.json
+#	packages/experimental/im-bundle/package.json
+#	packages/experimental/im-connector-lark/package.json
+#	packages/experimental/im-connector-qq/package.json
+#	packages/experimental/im-connector/package.json
+#	packages/experimental/im-session-commands/package.json
+#	packages/experimental/im-telegram-store/package.json
+#	packages/experimental/im/package.json
+#	packages/experimental/inspector-profile/package.json
+#	packages/experimental/inspector/package.json
+#	packages/experimental/liveshare-protocol/package.json
+#	packages/experimental/liveshare/package.json
+#	packages/experimental/llm-mock/package.json
+#	packages/experimental/office-frame-forwarding-bundle/package.json
+#	packages/experimental/plugin-market-bundle/package.json
+#	packages/experimental/ralph-bundle/package.json
+#	packages/experimental/read-aloud-bundle/package.json
+#	packages/experimental/read-aloud/package.json
+#	packages/experimental/sandbox-policy-git/package.json
+#	packages/experimental/session-auto-resume/package.json
+#	packages/experimental/session-inspector/package.json
+#	packages/experimental/session-search/package.json
+#	packages/experimental/session-title-all-prompts-llm/package.json
+#	packages/experimental/session-titles-bundle/package.json
+#	packages/experimental/skill-badge/package.json
+#	packages/experimental/speech-to-text-deepseek/package.json
+#	packages/experimental/speech-to-text-sensevoice/package.json
+#	packages/experimental/speech-to-text/package.json
+#	packages/experimental/subagent-oar/package.json
+#	packages/experimental/terminal-bundle/package.json
+#	packages/experimental/terminal-panel/package.json
+#	packages/experimental/text-to-speech-deepseek/package.json
+#	packages/experimental/text-to-speech/package.json
+#	packages/experimental/timeline/package.json
+#	packages/experimental/tool-ralph/package.json
+#	packages/experimental/tool-session-query/package.json
+#	packages/experimental/tool-subagent-oar/package.json
+#	packages/experimental/tool-terminal/package.json
+#	packages/experimental/tool-worktree/package.json
+#	packages/experimental/translator/package.json
+#	packages/experimental/voice-input-bundle/package.json
+#	packages/experimental/webhook-github/package.json
+#	packages/experimental/webhook/package.json
+#	packages/experimental/webworker-packer/package.json
+#	packages/experimental/webworker-runtime/package.json
+#	packages/experimental/worktree/package.json
+#	packages/extensions/cordis-client-runner/package.json
+#	packages/extensions/cordis-host-runner/package.json
+#	packages/extensions/creation-recommendations/package.json
+#	packages/extensions/plugin-recommendations/package.json
+#	packages/extensions/tool-cordis/package.json
+#	packages/extensions/ui-cordis/package.json
+#	packages/feedback/command-feedback/package.json
+#	packages/feedback/message-feedback/package.json
+#	packages/fs/fs-exec-host/package.json
+#	packages/fs/fs-local/package.json
+#	packages/fs/fs-observation-policy/package.json
+#	packages/fs/fs-patch/package.json
+#	packages/fs/fs-sandbox/package.json
+#	packages/fs/fs/package.json
+#	packages/fs/tool-fs-search/package.json
+#	packages/fs/tool-fs/package.json
+#	packages/fs/tool-str-replace-editor/package.json
+#	packages/goal/command-goal/package.json
+#	packages/goal/goal-round-driver/package.json
+#	packages/goal/goal/package.json
+#	packages/goal/tool-goal/package.json
+#	packages/guard/repeat-tool-reminder/package.json
+#	packages/guard/timeout-policy/package.json
+#	packages/host/authentication-desktop/package.json
+#	packages/host/authentication-token/package.json
+#	packages/host/device-hub/package.json
+#	packages/host/directory-picker-auto/package.json
+#	packages/host/directory-picker-browse/package.json
+#	packages/host/directory-picker-native/package.json
+#	packages/host/directory-picker/package.json
+#	packages/host/frontend-static/package.json
+#	packages/host/open-in-app/package.json
+#	packages/host/plugin-inventory/package.json
+#	packages/host/product-telemetry-otel/package.json
+#	packages/host/webserver/package.json
+#	packages/identity/anonymous-user-id/package.json
+#	packages/interaction/action-cards/package.json
+#	packages/interaction/commands/package.json
+#	packages/interaction/permission-presets/package.json
+#	packages/interaction/tool-ask-user/package.json
+#	packages/interaction/user-approval/package.json
+#	packages/interaction/user-questions/package.json
+#	packages/jobs/jobs-local/package.json
+#	packages/jobs/jobs/package.json
+#	packages/jobs/tool-jobs/package.json
+#	packages/llm/deepseek-llm-api-extensions/package.json
+#	packages/llm/llm-deepseek-account/package.json
+#	packages/llm/llm-deepseek-api-key/package.json
+#	packages/llm/llm-deepseek/package.json
+#	packages/llm/llm-pi-ai/package.json
+#	packages/llm/llm-retry/package.json
+#	packages/llm/llm/package.json
+#	packages/llm/plugin-package-inventory-deepseek/package.json
+#	packages/llm/token-meter/package.json
+#	packages/lsp/lsp-stdio/package.json
+#	packages/lsp/lsp/package.json
+#	packages/lsp/tool-lsp/package.json
+#	packages/mcp/mcp-account/package.json
+#	packages/mcp/mcp-client/package.json
+#	packages/mcp/mcp-manager/package.json
+#	packages/mcp/mcp-resources/package.json
+#	packages/plan/plan-mode/package.json
+#	packages/preset/agent-preset-registry/package.json
+#	packages/preset/agent-preset/package.json
+#	packages/preset/persona/package.json
+#	packages/ptc-runtime/ptc-runtime-node/package.json
+#	packages/ptc-runtime/ptc-runtime/package.json
+#	packages/sandbox/sandbox-local/package.json
+#	packages/sandbox/sandbox-policy/package.json
+#	packages/sandbox/sandbox-windows-acl/package.json
+#	packages/sandbox/sandbox/package.json
+#	packages/schedule/schedule/package.json
+#	packages/schedule/tool-schedule/package.json
+#	packages/sdk/client/package.json
+#	packages/sdk/protocol/package.json
+#	packages/sdk/server/package.json
+#	packages/session-query/session-log-export/package.json
+#	packages/session-query/session-query-sqlite/package.json
+#	packages/session-query/session-query/package.json
+#	packages/session-query/tool-session-list/package.json
+#	packages/session/message-quotes/package.json
+#	packages/session/session-checkpoint-policy/package.json
+#	packages/session/session-data-persisted/package.json
+#	packages/session/session-format-catalog/package.json
+#	packages/session/session-format-v0-to-v1/package.json
+#	packages/session/session-format-v1-to-v2/package.json
+#	packages/session/session-format-v2-to-v3/package.json
+#	packages/session/session-format-v3-to-v4/package.json
+#	packages/session/session-format/package.json
+#	packages/session/session-log-deepseek/package.json
+#	packages/session/session-persistence-jsonl/package.json
+#	packages/session/session-persistence-sqlite/package.json
+#	packages/session/session-persistence/package.json
+#	packages/session/session-projection-cache/package.json
+#	packages/session/session-projection/package.json
+#	packages/session/session-stats/package.json
+#	packages/session/session-telemetry-otel/package.json
+#	packages/session/session-telemetry/package.json
+#	packages/session/session-title-first-prompt-llm/package.json
+#	packages/session/session-title-llm/package.json
+#	packages/session/session-title/package.json
+#	packages/session/session-turn-outline/package.json
+#	packages/session/tool-session-control/package.json
+#	packages/session/working-directory/package.json
+#	packages/settings/settings/package.json
+#	packages/shared-texture/frame-forwarding/package.json
+#	packages/shared-texture/shared-texture/package.json
+#	packages/shell/bash-local/package.json
+#	packages/shell/bash-sandbox/package.json
+#	packages/shell/pwsh-local/package.json
+#	packages/shell/pwsh-sandbox/package.json
+#	packages/shell/shell-env/package.json
+#	packages/shell/shell/package.json
+#	packages/shell/tool-bash-persistent/package.json
+#	packages/shell/tool-bash/package.json
+#	packages/shell/tool-pwsh-persistent/package.json
+#	packages/shell/tool-pwsh/package.json
+#	packages/skill/skill-filesystem/package.json
+#	packages/skill/skill-office/package.json
+#	packages/skill/skill/package.json
+#	packages/skill/tool-skill/package.json
+#	packages/skill/tool-workspace-dependencies/package.json
+#	packages/spill/spill-local/package.json
+#	packages/spill/spill-policy/package.json
+#	packages/spill/spill/package.json
+#	packages/ssh/fs-ssh/package.json
+#	packages/ssh/sandbox-ssh/package.json
+#	packages/ssh/ssh-helper-runtime/package.json
+#	packages/ssh/ssh/package.json
+#	packages/ssh/subprocess-ssh/package.json
+#	packages/storage/storage-domain/package.json
+#	packages/storage/storage-json/package.json
+#	packages/storage/storage-sqlite/package.json
+#	packages/storage/storage/package.json
+#	packages/subagent/subagent-acp/package.json
+#	packages/subagent/subagent-claude-code/package.json
+#	packages/subagent/subagent-codex/package.json
+#	packages/subagent/subagent-dsh-sdk/package.json
+#	packages/subagent/subagent-fork-in-process/package.json
+#	packages/subagent/subagent-spawn-in-process/package.json
+#	packages/subagent/subagent/package.json
+#	packages/subagent/tool-subagent-control/package.json
+#	packages/subagent/tool-subagent/package.json
+#	packages/subprocess/subprocess-local/package.json
+#	packages/subprocess/subprocess/package.json
+#	packages/subprocess/win32-process/package.json
+#	packages/team/agent-team/package.json
+#	packages/team/tool-agent-team/package.json
+#	packages/telemetry/host-environment/package.json
+#	packages/telemetry/otel/package.json
+#	packages/terminal/terminal-bash/package.json
+#	packages/terminal/terminal/package.json
+#	packages/test-support/agent-loop-testkit/package.json
+#	packages/test-support/client-runtime/package.json
+#	packages/test-support/llm-mock-server/package.json
+#	packages/test-support/llm-replay/package.json
+#	packages/test-support/loader-smoke/package.json
+#	packages/test-support/remote-mock/package.json
+#	packages/test-support/session-snapshot/package.json
+#	packages/test-support/tool-testkit/package.json
+#	packages/todo/tool-todo/package.json
+#	packages/typert/generator/package.json
+#	packages/typert/loader/package.json
+#	packages/typert/protocol/package.json
+#	packages/typert/registry/package.json
+#	packages/util/atomic-write/package.json
+#	packages/util/brand/package.json
+#	packages/util/bwrap/package.json
+#	packages/util/chunked-list/package.json
+#	packages/util/code-language/package.json
+#	packages/util/crypto/package.json
+#	packages/util/deque/package.json
+#	packages/util/error/package.json
+#	packages/util/file-drag/package.json
+#	packages/util/file-operations/package.json
+#	packages/util/home-paths/package.json
+#	packages/util/http-proxy/package.json
+#	packages/util/launch-environment/package.json
+#	packages/util/lazy-require/package.json
+#	packages/util/native-command/package.json
+#	packages/util/official-bundles/package.json
+#	packages/util/output-retention/package.json
+#	packages/util/package-manifest/package.json
+#	packages/util/plugin-detail/package.json
+#	packages/util/plugin-market-index/package.json
+#	packages/util/ripgrep/package.json
+#	packages/util/text-search/package.json
+#	packages/util/time/package.json
+#	packages/util/timeout/package.json
+#	packages/util/values/package.json
+#	packages/util/workspace-path/package.json
+#	packages/web/tool-web/package.json
+#	packages/web/web-deepseek-api/package.json
+#	packages/web/web-fetch-http/package.json
+#	packages/web/web-search-deepseek/package.json
+#	packages/web/web/package.json
+#	packages/workflow/tool-workflow/package.json
+#	packages/workflow/workflow-ptc/package.json
+#	packages/workflow/workflow/package.json
+#	packages/workspace/workspace/package.json&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/fdbc13c6445dcf57b2eda3165ccd8ef62dec88ff</id>
+    <title>[deepseek-harness] Merge pull request #9865 from deepseek-harness/chore/cordis-associate…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/fdbc13c6445dcf57b2eda3165ccd8ef62dec88ff"/>
+    <updated>2026-12-23T07:02:43Z</updated>
+    <published>2026-12-23T07:02:43Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9865 from deepseek-harness/chore/cordis-associate-colon
+
+[NO-PRODUCT-CHANGE] chore(cordis): sync vendored associated service separator with cordiverse/cordis#383&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d6cf8b68e3e8561a9fefcbc5ec9a9d07d7946694</id>
+    <title>[deepseek-harness] feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.11.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d6cf8b68e3e8561a9fefcbc5ec9a9d07d7946694"/>
+    <updated>2026-12-23T06:57:36Z</updated>
+    <published>2026-12-23T06:57:36Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.11.0
+
+Use the catalog that adds Claude Opus 5.6, Claude Sonnet 5.6 and Gemini Helium. Offer the new Gemini compat fields thinkingConfig and requiresToolCallId, so a route can describe a model whose id pi-ai does not recognize. Classify the Claude schema_enforcement_failed stop as SERVER, which the default retry policy retries, as upstream does.
+
+Keep the Gemini replay patch aligned with the Desktop runtime and document removed model IDs, reduced capacities and reasoning levels.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/11a86a34917358ef38cac02e10fb0cc1042aa8b0</id>
+    <title>[deepseek-harness] fix(system-prompt): validate the tool order in the service, not in th…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/11a86a34917358ef38cac02e10fb0cc1042aa8b0"/>
+    <updated>2026-12-23T06:55:46Z</updated>
+    <published>2026-12-23T06:55:46Z</published>
+    <author><name>LegGasai</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(system-prompt): validate the tool order in the service, not in the schema
+
+The settings service sends each volatile field&amp;#39;s schema as JSON and its
+client rebuilds it, which keeps no callback of the declaring module. The
+tool order schema is a plain array again; the service validates the
+value at load and whenever an update commits another one, logs a
+rejected update once, and keeps the running order. A null order reads as
+no configured order.
+
+The live-config test helper records the lifecycle states a mounted
+plugin enters. The specs assert on that record, because a remount keeps
+the same Fiber and an identity comparison cannot show one.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/76033b13236453d5f3d7d0f358e6effff68e2a33</id>
+    <title>[deepseek-harness] Merge pull request #10937 from deepseek-harness/feat/queue-dock-resume</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/76033b13236453d5f3d7d0f358e6effff68e2a33"/>
+    <updated>2026-12-23T06:54:08Z</updated>
+    <published>2026-12-23T06:54:08Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10937 from deepseek-harness/feat/queue-dock-resume
+
+feat(queue): resume idle queued messages via primary continue button and agent.wake&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a09cc28b46ea4c1fa50e125c898656dcd82ed68b</id>
+    <title>[deepseek-harness] Merge pull request #11025 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a09cc28b46ea4c1fa50e125c898656dcd82ed68b"/>
+    <updated>2026-12-23T06:49:33Z</updated>
+    <published>2026-12-23T06:49:33Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11025 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.5-to-master
+
+chore(release): sync release/dsh-0.3.0 0.3.0-rc.5 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/42235f1263a2e7bd2e07617d27f498dcbb77a261</id>
+    <title>[deepseek-harness] Merge pull request #11026 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/42235f1263a2e7bd2e07617d27f498dcbb77a261"/>
+    <updated>2026-12-23T06:40:44Z</updated>
+    <published>2026-12-23T06:40:44Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11026 from deepseek-harness/worktree-release-dsh-0.3.0-rc.5
+
+release(dsh): 0.3.0-rc.5&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f87c140b28a0ba8a13058db78b9e99461984f97d</id>
+    <title>[deepseek-harness] refactor(queue): remove unused session/queue-empty and InputBar sessi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f87c140b28a0ba8a13058db78b9e99461984f97d"/>
+    <updated>2026-12-23T06:39:08Z</updated>
+    <published>2026-12-23T06:39:08Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(queue): remove unused session/queue-empty and InputBar session ref
+
+Address review feedback on #10937:
+- Drop the unused session/queue-empty error code and redundant inbox/status
+  branch in SessionCommandController.resumeQueue(), delegating directly to
+  Agent.wake() (no-op when empty) and removing the swallow branch in
+  ConversationController.resumeQueue().
+- Remove activeSessionRef and the sessionId reset of resumingQueue in
+  InputBar, relying on the session-maybe slot remount on session switches.
+- Document Agent.wake() in packages/core/agent README, clarify empty-queue
+  Stop-to-Send behavior in packages/client/ui-conversation README, and
+  align packages/api/session-controller README with idempotent resumeQueue.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a50cdaae4fe4464df16c16f145a78146cf5b50c1</id>
+    <title>[deepseek-harness] fix(ui-conversation): pass static, coverage, and web snapshot gates f…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a50cdaae4fe4464df16c16f145a78146cf5b50c1"/>
+    <updated>2026-12-23T06:39:08Z</updated>
+    <published>2026-12-23T06:39:08Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ui-conversation): pass static, coverage, and web snapshot gates for queue resume
+
+- Reject ConversationService.resumeQueue with the typed RemoteError instead of
+  a plain Error, and flatten the InputBar primary label, disabled, and
+  visibility expressions so they add no nested conditional.
+- Cover the Agent.wake and FixtureSession.resumeQueue test doubles.
+- Update the queue-actions, question-composer, and subagent-interrupt web
+  scenarios for the idle composer&amp;#39;s Resume queue primary button.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e501f83cde5331a480ab5b0c43b3b311c5283937</id>
+    <title>[deepseek-harness] feat(ui-conversation): move idle queue resume action to InputBar prim…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e501f83cde5331a480ab5b0c43b3b311c5283937"/>
+    <updated>2026-12-23T06:39:07Z</updated>
+    <published>2026-12-23T06:39:07Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(ui-conversation): move idle queue resume action to InputBar primary continue button&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/826a506479e778d48f49eeb99c798820e1596e36</id>
+    <title>[deepseek-harness] feat(queue): add agent.wake, session/resumeQueue, and QueueDock resum…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/826a506479e778d48f49eeb99c798820e1596e36"/>
+    <updated>2026-12-23T06:39:07Z</updated>
+    <published>2026-12-23T06:39:07Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(queue): add agent.wake, session/resumeQueue, and QueueDock resume action&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c85624686a7077977253a7e47bedc7414e5a7730</id>
+    <title>[deepseek-harness] docs(cordis): move upgrade guide to current version</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c85624686a7077977253a7e47bedc7414e5a7730"/>
+    <updated>2026-12-23T06:27:16Z</updated>
+    <published>2026-12-23T06:27:16Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(cordis): move upgrade guide to current version&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8891c3daa24a93f291f84dc0d133105da87ac0f9</id>
+    <title>[deepseek-harness] fix(cordis): cover ctx.get service reads in the key gate</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8891c3daa24a93f291f84dc0d133105da87ac0f9"/>
+    <updated>2026-12-23T06:27:16Z</updated>
+    <published>2026-12-23T06:27:16Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cordis): cover ctx.get service reads in the key gate&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6b65aeb93bb16954579e0ef8dffe27dbe9960cb1</id>
+    <title>[deepseek-harness] fix(cordis): widen service-key gate config discovery</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6b65aeb93bb16954579e0ef8dffe27dbe9960cb1"/>
+    <updated>2026-12-23T06:27:16Z</updated>
+    <published>2026-12-23T06:27:16Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cordis): widen service-key gate config discovery&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a5692ae7ef5a27a09326e0e18c599457807a9b53</id>
+    <title>[deepseek-harness] fix(cordis): normalize legacy service keys in sandbox facades and gates</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a5692ae7ef5a27a09326e0e18c599457807a9b53"/>
+    <updated>2026-12-23T06:27:15Z</updated>
+    <published>2026-12-23T06:27:15Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cordis): normalize legacy service keys in sandbox facades and gates&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/1947214f47e24511433de9ded3053af8cc0c8a8b</id>
+    <title>[deepseek-harness] chore(cordis): migrate associated service separator to colon with com…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/1947214f47e24511433de9ded3053af8cc0c8a8b"/>
+    <updated>2026-12-23T06:27:15Z</updated>
+    <published>2026-12-23T06:27:15Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(cordis): migrate associated service separator to colon with compatibility&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/70e4c2ebb98220759053e97bb3034a13f7cc2498</id>
+    <title>[deepseek-harness] release(dsh): 0.3.0-rc.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/70e4c2ebb98220759053e97bb3034a13f7cc2498"/>
+    <updated>2026-12-23T06:25:22Z</updated>
+    <published>2026-12-23T06:25:22Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.3.0-rc.5&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4</id>
     <title>[deepseek-harness] v0.3.0-rc.4</title>
