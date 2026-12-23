@@ -5,9 +5,20 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-23T08:33:01Z</updated>
+  <updated>2026-12-23T08:47:32Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:DeepEP-Ascend:commit:tag:github.com,2008:Grit::Commit/574659ecb8808515d9c7dc1e42a49dfc0f4ddf71</id>
+    <title>[DeepEP-Ascend] docs: add Ascend/DeepEP to Community forks in README (#41)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP-Ascend/commit/574659ecb8808515d9c7dc1e42a49dfc0f4ddf71"/>
+    <updated>2026-12-23T08:47:32Z</updated>
+    <published>2026-12-23T08:47:32Z</published>
+    <author><name>qiran-crypto</name></author>
+    <category term="DeepEP-Ascend"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs: add Ascend/DeepEP to Community forks in README (#41)&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5</id>
     <title>[deepseek-harness] v0.3.0-rc.5</title>
