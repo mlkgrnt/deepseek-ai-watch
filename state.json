@@ -726,26 +726,6 @@
   },
   "deepseek-harness": {
    "commit": [
-    "tag:github.com,2008:Grit::Commit/c6539ebc8944965a06ebcc78df817f79feaea9fb",
-    "tag:github.com,2008:Grit::Commit/76bbe9f013d50d8d87b582b058cb9ef12b559352",
-    "tag:github.com,2008:Grit::Commit/7d8b79429436a50741a7242d9d7dda06b0645e49",
-    "tag:github.com,2008:Grit::Commit/117cb77b465be1c91f2d2c3010c2a4cbfe15aa28",
-    "tag:github.com,2008:Grit::Commit/fdbc13c6445dcf57b2eda3165ccd8ef62dec88ff",
-    "tag:github.com,2008:Grit::Commit/d6cf8b68e3e8561a9fefcbc5ec9a9d07d7946694",
-    "tag:github.com,2008:Grit::Commit/11a86a34917358ef38cac02e10fb0cc1042aa8b0",
-    "tag:github.com,2008:Grit::Commit/76033b13236453d5f3d7d0f358e6effff68e2a33",
-    "tag:github.com,2008:Grit::Commit/a09cc28b46ea4c1fa50e125c898656dcd82ed68b",
-    "tag:github.com,2008:Grit::Commit/42235f1263a2e7bd2e07617d27f498dcbb77a261",
-    "tag:github.com,2008:Grit::Commit/f87c140b28a0ba8a13058db78b9e99461984f97d",
-    "tag:github.com,2008:Grit::Commit/a50cdaae4fe4464df16c16f145a78146cf5b50c1",
-    "tag:github.com,2008:Grit::Commit/e501f83cde5331a480ab5b0c43b3b311c5283937",
-    "tag:github.com,2008:Grit::Commit/826a506479e778d48f49eeb99c798820e1596e36",
-    "tag:github.com,2008:Grit::Commit/c85624686a7077977253a7e47bedc7414e5a7730",
-    "tag:github.com,2008:Grit::Commit/6b65aeb93bb16954579e0ef8dffe27dbe9960cb1",
-    "tag:github.com,2008:Grit::Commit/8891c3daa24a93f291f84dc0d133105da87ac0f9",
-    "tag:github.com,2008:Grit::Commit/a5692ae7ef5a27a09326e0e18c599457807a9b53",
-    "tag:github.com,2008:Grit::Commit/1947214f47e24511433de9ded3053af8cc0c8a8b",
-    "tag:github.com,2008:Grit::Commit/70e4c2ebb98220759053e97bb3034a13f7cc2498",
     "tag:github.com,2008:Grit::Commit/e018ed8b99eca2bef24dcd5299146e4e9ab002c4",
     "tag:github.com,2008:Grit::Commit/94ed7d754ca12c8ad049fd27d05f3bfacacd2810",
     "tag:github.com,2008:Grit::Commit/a7d7b38af84fc0de30b4726271adbb3a4e687dd9",
@@ -765,7 +745,27 @@
     "tag:github.com,2008:Grit::Commit/96035d8c5b3ed9701f4940fa8c512119f6c2964b",
     "tag:github.com,2008:Grit::Commit/59a8bb0212c7ecb08e671d2c796f49a7e4ada909",
     "tag:github.com,2008:Grit::Commit/0107ee82a96932a2d5d87752bc93b604fa846d80",
-    "tag:github.com,2008:Grit::Commit/59a8211a1d533286cd7d52d0534d09902c4ec307"
+    "tag:github.com,2008:Grit::Commit/59a8211a1d533286cd7d52d0534d09902c4ec307",
+    "tag:github.com,2008:Grit::Commit/22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
+    "tag:github.com,2008:Grit::Commit/ddb8c10c0ec6f98184f6c2f80a2fee064f9a375c",
+    "tag:github.com,2008:Grit::Commit/9b5c1a353d525648e71baea4492c813a1b51f9f6",
+    "tag:github.com,2008:Grit::Commit/d985ff1cb300065324408555770f72fbc2a6be86",
+    "tag:github.com,2008:Grit::Commit/e311c288ec103e0ce94710e7ec3b3cb3789d833d",
+    "tag:github.com,2008:Grit::Commit/eedd7487c3b86bb3bc314932388a8a2879717e65",
+    "tag:github.com,2008:Grit::Commit/0f8f5ea5e655d3d727c4f163ad58586d0d764ef2",
+    "tag:github.com,2008:Grit::Commit/fb9d4e0a12bda325440a35a0fc3dc4ad08ed8bc2",
+    "tag:github.com,2008:Grit::Commit/8b5582ac3469a92583bbaf38c83eccde7750df09",
+    "tag:github.com,2008:Grit::Commit/db9c4558abd1b4c622afbe18404c0afe9d73c660",
+    "tag:github.com,2008:Grit::Commit/5e9fd7e5c308d8f458c09c6a1c6c182ca94b5ad0",
+    "tag:github.com,2008:Grit::Commit/5d907b5e0c87ed2a42359a387553611caeac4ea7",
+    "tag:github.com,2008:Grit::Commit/0f37db39e90f9d20c543274187a18b7f42cfc02c",
+    "tag:github.com,2008:Grit::Commit/a0259375525a16c304e5e3d70a3c7d4523c67b44",
+    "tag:github.com,2008:Grit::Commit/4dbd82bc594e55036e60ba1c40eb6bb05bc6863a",
+    "tag:github.com,2008:Grit::Commit/8e436bbb91aeb895e59ab93ff174c418230824d4",
+    "tag:github.com,2008:Grit::Commit/2ee66f7cbce69f292987d109ccd56bae9aba561d",
+    "tag:github.com,2008:Grit::Commit/118d1ec312089f1e079cd3652b1ad3ff3ab270cf",
+    "tag:github.com,2008:Grit::Commit/c2d85abee832f72caeace8141315e16cf90ec2c7",
+    "tag:github.com,2008:Grit::Commit/7e69215dc274e05322ce466dbaf6fdd99f25f18a"
    ],
    "release": [
     "tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.2",
@@ -786,7 +786,8 @@
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5",
-    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1"
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1",
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.2"
    ],
    "tag": [
     "tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.2",
@@ -807,7 +808,8 @@
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.3",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.4",
     "tag:github.com,2008:Repository/1333065091/dsh-v0.3.0-rc.5",
-    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1"
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1",
+    "tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.2"
    ]
   },
   "deepseek-recipe": {

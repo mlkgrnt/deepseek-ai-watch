@@ -5,9 +5,581 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-23T13:50:24Z</updated>
+  <updated>2026-12-26T07:14:45Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.2</id>
+    <title>[deepseek-harness] v0.4.0-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2"/>
+    <updated>2026-12-26T07:14:45Z</updated>
+    <published>2026-12-26T07:14:45Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;perf(ui-session-panel): stop docking selectors from searching the who…&lt;/p&gt;
+
+&lt;p&gt;…le transcript (&lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11198"&gt;#11198&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;* perf(ui-session-panel): mark the Conversation instead of searching it for the panel&lt;/p&gt;
+
+&lt;p&gt;Two :has() rules searched the whole transcript for the Session panel's marks
+&lt;br /&gt;after every change in it, also while the panel was closed. The panel now marks
+&lt;br /&gt;the Conversation body and scrollport itself, and the rules match those marks.&lt;/p&gt;
+
+&lt;p&gt;One layout effect changes both marks, and only unmounting clears them.
+&lt;br /&gt;Clearing them before each change would let another layout effect measure the
+&lt;br /&gt;room already gone and not yet animated, and the transcript would jump.&lt;/p&gt;
+
+&lt;p&gt;* refactor(ui-chat): let Chat mark the Conversation for its aside occupant&lt;/p&gt;
+
+&lt;p&gt;The Session panel looked up the Conversation body and scrollport itself. Chat
+&lt;br /&gt;already holds the elements around it, so it now gives the aside's occupant a
+&lt;br /&gt;callback that marks them, and the panel holds none.&lt;/p&gt;
+
+&lt;p&gt;The panel's layout effects run before Chat attaches its elements. Chat keeps
+&lt;br /&gt;the requested marks and applies them first when it attaches, before it
+&lt;br /&gt;measures.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.2</id>
+    <title>[deepseek-harness] v0.4.0-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2"/>
+    <updated>2026-12-26T07:14:45Z</updated>
+    <published>2026-12-26T07:14:45Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;perf(ui-session-panel): stop docking selectors from searching the who…&lt;/p&gt;
+
+&lt;p&gt;…le transcript (&lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11198"&gt;#11198&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;* perf(ui-session-panel): mark the Conversation instead of searching it for the panel&lt;/p&gt;
+
+&lt;p&gt;Two :has() rules searched the whole transcript for the Session panel's marks
+&lt;br /&gt;after every change in it, also while the panel was closed. The panel now marks
+&lt;br /&gt;the Conversation body and scrollport itself, and the rules match those marks.&lt;/p&gt;
+
+&lt;p&gt;One layout effect changes both marks, and only unmounting clears them.
+&lt;br /&gt;Clearing them before each change would let another layout effect measure the
+&lt;br /&gt;room already gone and not yet animated, and the transcript would jump.&lt;/p&gt;
+
+&lt;p&gt;* refactor(ui-chat): let Chat mark the Conversation for its aside occupant&lt;/p&gt;
+
+&lt;p&gt;The Session panel looked up the Conversation body and scrollport itself. Chat
+&lt;br /&gt;already holds the elements around it, so it now gives the aside's occupant a
+&lt;br /&gt;callback that marks them, and the panel holds none.&lt;/p&gt;
+
+&lt;p&gt;The panel's layout effects run before Chat attaches its elements. Chat keeps
+&lt;br /&gt;the requested marks and applies them first when it attaches, before it
+&lt;br /&gt;measures.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/22f5e5ba5fe4990824a6d5101e75d752763d9ac0</id>
+    <title>[deepseek-harness] perf(ui-session-panel): stop docking selectors from searching the who…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/22f5e5ba5fe4990824a6d5101e75d752763d9ac0"/>
+    <updated>2026-12-26T04:53:28Z</updated>
+    <published>2026-12-26T04:53:28Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-session-panel): stop docking selectors from searching the whole transcript  (#11198)
+
+* perf(ui-session-panel): mark the Conversation instead of searching it for the panel
+
+Two :has() rules searched the whole transcript for the Session panel&amp;#39;s marks
+after every change in it, also while the panel was closed. The panel now marks
+the Conversation body and scrollport itself, and the rules match those marks.
+
+One layout effect changes both marks, and only unmounting clears them.
+Clearing them before each change would let another layout effect measure the
+room already gone and not yet animated, and the transcript would jump.
+
+* refactor(ui-chat): let Chat mark the Conversation for its aside occupant
+
+The Session panel looked up the Conversation body and scrollport itself. Chat
+already holds the elements around it, so it now gives the aside&amp;#39;s occupant a
+callback that marks them, and the panel holds none.
+
+The panel&amp;#39;s layout effects run before Chat attaches its elements. Chat keeps
+the requested marks and applies them first when it attaches, before it
+measures.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ddb8c10c0ec6f98184f6c2f80a2fee064f9a375c</id>
+    <title>[deepseek-harness] Merge pull request #11215 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ddb8c10c0ec6f98184f6c2f80a2fee064f9a375c"/>
+    <updated>2026-12-26T04:37:50Z</updated>
+    <published>2026-12-26T04:37:50Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11215 from deepseek-harness/worktree-release-vendor-0.4.0-alpha.2
+
+release(vendor): prepare cordis 4.2.2-alpha.4 family for DSH 0.4.0-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9b5c1a353d525648e71baea4492c813a1b51f9f6</id>
+    <title>[deepseek-harness] Merge pull request #10893 from deepseek-harness/thysrael/explicit-hos…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9b5c1a353d525648e71baea4492c813a1b51f9f6"/>
+    <updated>2026-12-26T04:07:38Z</updated>
+    <published>2026-12-26T04:07:38Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10893 from deepseek-harness/thysrael/explicit-hostid-workspace-files
+
+feat(workspace-files): route file and directory operations by explicit hostId&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d985ff1cb300065324408555770f72fbc2a6be86</id>
+    <title>[deepseek-harness] Merge pull request #11046 from deepseek-harness/refactor/cordis-std-t…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d985ff1cb300065324408555770f72fbc2a6be86"/>
+    <updated>2026-12-25T18:04:54Z</updated>
+    <published>2026-12-25T18:04:54Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11046 from deepseek-harness/refactor/cordis-std-timer
+
+[NO-PRODUCT-CHANGE] chore(cordis): migrate timer service to std:timer&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e311c288ec103e0ce94710e7ec3b3cb3789d833d</id>
+    <title>[deepseek-harness] docs(cordis): move the std timer upgrade guide to v0.4.0-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e311c288ec103e0ce94710e7ec3b3cb3789d833d"/>
+    <updated>2026-12-25T17:51:33Z</updated>
+    <published>2026-12-25T17:51:33Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(cordis): move the std timer upgrade guide to v0.4.0-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/eedd7487c3b86bb3bc314932388a8a2879717e65</id>
+    <title>[deepseek-harness] fix(cordis-runner): expose ctx.std namespace through sandbox guards</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/eedd7487c3b86bb3bc314932388a8a2879717e65"/>
+    <updated>2026-12-25T17:49:42Z</updated>
+    <published>2026-12-25T17:49:42Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cordis-runner): expose ctx.std namespace through sandbox guards&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/0f8f5ea5e655d3d727c4f163ad58586d0d764ef2</id>
+    <title>[deepseek-harness] chore(cordis): migrate timer service to std:timer</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/0f8f5ea5e655d3d727c4f163ad58586d0d764ef2"/>
+    <updated>2026-12-25T17:49:42Z</updated>
+    <published>2026-12-25T17:49:42Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(cordis): migrate timer service to std:timer&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/fb9d4e0a12bda325440a35a0fc3dc4ad08ed8bc2</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.2.2-alpha.4, cosmokit 1.10.2-alpha.4, eleme…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/fb9d4e0a12bda325440a35a0fc3dc4ad08ed8bc2"/>
+    <updated>2026-12-25T17:37:41Z</updated>
+    <published>2026-12-25T17:37:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.2.2-alpha.4, cosmokit 1.10.2-alpha.4, element 0.3.3-alpha.4, fetch-file 1.0.6-alpha.4, group 1.2.2-alpha.4, hmr 1.2.2-alpha.4, http 1.6.3-alpha.4, im/adapter-lark 4.0.3-alpha.4, im/adapter-qq 4.0.3-alpha.4, im/adapter-telegram 4.0.3-alpha.4, im/core 5.0.3-alpha.4, im/element 4.0.3-alpha.4, im/markdown 4.0.3-alpha.4, include 1.2.2-alpha.4, loader 1.2.2-alpha.4, logger-console 1.2.2-alpha.4, schemastery 3.20.2-alpha.4, timer 1.3.2-alpha.4&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8b5582ac3469a92583bbaf38c83eccde7750df09</id>
+    <title>[deepseek-harness] perf(ui-conversation): lay out every View the same and let Trajectory…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8b5582ac3469a92583bbaf38c83eccde7750df09"/>
+    <updated>2026-12-25T17:11:02Z</updated>
+    <published>2026-12-25T17:11:02Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-conversation): lay out every View the same and let Trajectory adapt (#11199)
+
+* perf(ui-conversation): lay out every View the same and let Trajectory adapt
+
+The scrollport and the main panel searched the transcript with :has() for what
+the open View needs, then restyled themselves, the composer and the width
+handles for Trajectory. The search ran for every node added to a transcript,
+also while only Chat was open.
+
+The Conversation layout no longer knows any View: the composer is the same
+sticky seat for all of them. Trajectory and Statistics are ordinary flex items
+that reach under the composer by the height it publishes. Chat&amp;#39;s layout is
+unchanged.
+
+* docs(ui-theme): name a current reader of the scrollbar width
+
+The composer seat no longer reads --dsh-scrollbar-width. The README drops that
+entry, and the comments name ui-plugin-manager&amp;#39;s MyPluginsWorkspace list, which
+still aligns itself beside a scrollbar.
+
+* test(web): expect Trajectory to start below the selected tab bar
+
+The view used to cover the bar&amp;#39;s 1px overhang and rank below the tab row. It
+now ranks with the tab row and leaves that pixel free, so the test checks that
+the toolbar starts below the bar. The bar still owns its overhang.
+
+* fix(ui-chat): let Chat set the scroll behavior it needs on its scrollport
+
+The removed :has() rules turned off scroll anchoring on the Conversation&amp;#39;s
+scrollport while Chat follows the tail, and vertical overscroll while Chat is
+mounted. The anchoring rule did not repeat Chat&amp;#39;s own: the browser anchored on
+the View area outside Chat, so a narrower window after a cleared long draft
+left the tail by the draft&amp;#39;s height.
+
+ChatViewport already writes this scrollport&amp;#39;s anchoring during folds. It now
+also covers following the tail and overscroll, and clears both on detach.
+
+* test(web): let the scrollport settle between width changes
+
+The case failed now and then, on master too: a resize that reaches the page
+together with the scroll event of a cleared draft makes Chat treat that scroll
+as the reader&amp;#39;s. The case guards scroll anchoring, so it waits until the
+scrollport has kept its position and size before the next width.
+
+* fix(ui-chat): set scroll anchoring when React commits the follow state
+
+Chat wrote it as soon as it published the state, a few milliseconds before
+the rows of that state were in the document. The mark that it replaces changed
+with the commit, so the scrollport now changes there too.
+
+* fix(ui-chat): mark the scrollport itself instead of looking for marks inside it
+
+Chat keeps its scroll code as it was. The two marks move from its root element
+to the scrollport, set by layout effects and removed when Chat unmounts, and
+the two rules of the scrollport only lose their :has().
+
+* refactor(ui-chat): mark the scrollport that ChatViewport already holds
+
+ChatViewport resolves the scroll container once on attach. The marks now use
+that reference instead of looking the element up again on each follow change.
+
+* fix(ui-conversation): keep composer height changes out of the transcript
+
+A Chromium defect makes a changed custom property compare as different below
+elements that reset it, when another property was added next to it. Which names
+are affected depends on their memory addresses, so in some page loads every
+change of the composer&amp;#39;s height restyled the whole transcript. The body now
+declares both variables that the scrollport writes, so the scrollport only
+overwrites them.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/db9c4558abd1b4c622afbe18404c0afe9d73c660</id>
+    <title>[deepseek-harness] ci(preview): publish the API map with PR previews (#10473)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/db9c4558abd1b4c622afbe18404c0afe9d73c660"/>
+    <updated>2026-12-25T14:25:25Z</updated>
+    <published>2026-12-25T14:25:25Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(preview): publish the API map with PR previews (#10473)
+
+* ci(preview): publish content-addressed API extractor evidence
+
+* ci(api-map): delegate PR and master processing to private Pages workflows
+
+* ci(api-map): pass only the two master publication secrets
+
+* ci(api-map): follow the legacy TypeScript switch from master
+
+* refactor(api-map): rename preview route and publication references
+
+* ci(api-map): reuse existing archive secrets&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5e9fd7e5c308d8f458c09c6a1c6c182ca94b5ad0</id>
+    <title>[deepseek-harness] feat(typert-generator): export API map declarations, call sites and c…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5e9fd7e5c308d8f458c09c6a1c6c182ca94b5ad0"/>
+    <updated>2026-12-25T14:25:24Z</updated>
+    <published>2026-12-25T14:25:24Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(typert-generator): export API map declarations, call sites and compositions (#10472)
+
+* feat(api-extractor): extract API-map evidence from TypeRT
+
+* refactor(typert): rename the API extractor workspace package
+
+* refactor(typert): scan explicit APIs per compiler face
+
+* refactor(typert): bind API entries and own preview snapshots
+
+* refactor(typert): expose static literals and extract official profiles over complete compiler faces
+
+* fix(api-extractor): preserve only verified group entries in official profile recipes
+
+* fix(api-extractor): resolve calls by compiler identity and trace Client mount evidence
+
+* feat(api-extractor): retain API caller paths, written signatures and same-face type references
+
+* fix(api-extractor): match the current workspace version
+
+* fix(api-extractor): retain callable and inherited paths and their imported signature types
+
+* fix(api-extractor): identify calls through built-in Context services
+
+* fix(api-extractor): trace compiler-instantiated mapped call signatures
+
+* fix(api-extractor): include resolved enum values in comparison signatures
+
+* fix(api-extractor): key unique-symbol members by their declarations
+
+* fix(api-extractor): link enum members and their individual source locations
+
+* refactor(typert): lend authored Program sources and release completed face hosts
+
+* fix(api-extractor): follow typeof values and parameter property signatures
+
+* fix(api-extractor): select checker members and index ordinary type references independently
+
+* feat(typert): locate resolved type references in printed signatures
+
+* refactor(typert): resolve source members and signatures independently of API selection
+
+* docs(typert): specify source query targets and ranges
+
+* refactor(typert): let Generator own source scans and completed face projections
+
+* refactor(typert): own Remote projection and expose queryable workspace sources
+
+* fix(api-extractor): avoid a nested conditional when recording call evidence
+
+* refactor(typert): group Generator modules by responsibility without splitting implementations
+
+* fix(typert): bind calls by value, stabilize declarations and isolate source programs
+
+* fix(typert): resolve framework members by value and check virtual source programs
+
+* fix(typert): retain receiver paths, module identities and overlay imports
+
+* fix(typert): follow function value aliases and retain constructor default calls
+
+* fix(typert): preserve construction paths, forwarded calls and API parameter positions
+
+* fix(api-map): preserve callable aliases, literal signatures and deferred defaults
+
+* fix(api-map): require certain aliases and preserve inherited construction paths
+
+* fix(api-map): bound conditional aliases and preserve definition scopes
+
+* fix(api-map): share conditional candidates and class definition scopes
+
+* fix(api-map): constrain class scopes and invalidate all receiver candidates
+
+* fix(api-map): retain construction callers and conservative write evidence
+
+* fix(api-map): keep class-expression inheritance and reject replaced direct values
+
+* fix(api-map): invalidate rewritten fields and preserve computed-name initialization
+
+* fix(api-map): apply field invalidation to constructor parameter properties
+
+* fix(api-map): separate deferred bodies and complete parameter-property evidence
+
+* fix(api-map): share receiver-write checks and reject short-circuit value aliases
+
+* refactor(api-map): use compiler types and lexical source dependencies
+
+* fix(api-map): retain service reads and expression signature sources
+
+* fix(api-map): apply author review decisions and report checkout state
+
+* fix(api-map): retain union callees and exclude invocation service marks
+
+* test(typert): compare canonical compiler filenames on Windows&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5d907b5e0c87ed2a42359a387553611caeac4ea7</id>
+    <title>[deepseek-harness] feat(settings): 支持插件打开指定设置分区 (#10874)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5d907b5e0c87ed2a42359a387553611caeac4ea7"/>
+    <updated>2026-12-25T12:19:21Z</updated>
+    <published>2026-12-25T12:19:21Z</published>
+    <author><name>07akioni</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(settings): 支持插件打开指定设置分区 (#10874)&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a0259375525a16c304e5e3d70a3c7d4523c67b44</id>
+    <title>[deepseek-harness] Merge pull request #11189 from deepseek-harness/perf/settings-divider</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a0259375525a16c304e5e3d70a3c7d4523c67b44"/>
+    <updated>2026-12-25T11:42:56Z</updated>
+    <published>2026-12-25T11:42:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11189 from deepseek-harness/perf/settings-divider
+
+perf(web): draw settings dividers without :has() and keep menu focus on Escape&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/0f37db39e90f9d20c543274187a18b7f42cfc02c</id>
+    <title>[deepseek-harness] Merge pull request #11162 from deepseek-harness/perf/css-has-invalida…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/0f37db39e90f9d20c543274187a18b7f42cfc02c"/>
+    <updated>2026-12-25T11:42:56Z</updated>
+    <published>2026-12-25T11:42:56Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11162 from deepseek-harness/perf/css-has-invalidation
+
+perf(ui-chat): stop chat spacing selectors from restyling the whole transcript&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4dbd82bc594e55036e60ba1c40eb6bb05bc6863a</id>
+    <title>[deepseek-harness] feat(composer): 支持候选刷新和自定义引用图标 (#10873)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4dbd82bc594e55036e60ba1c40eb6bb05bc6863a"/>
+    <updated>2026-12-25T11:33:11Z</updated>
+    <published>2026-12-25T11:33:11Z</published>
+    <author><name>07akioni</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(composer): 支持候选刷新和自定义引用图标 (#10873)
+
+* feat(composer): 支持候选刷新和自定义引用图标
+
+* fix(input-trigger): 高亮项位置不变时保留候选列表的滚动位置
+
+* fix(conversation): 在插槽目录中公开草稿引用图标的参数与回退规则
+
+* test(references): 覆盖草稿和已发送文本的自定义图标与默认图标
+
+* fix(composer): 从编辑器显式传递当前会话的引用图标渲染器
+
+* fix(input-trigger): 自动关闭菜单或注销来源时立即取消候选刷新
+
+* test(input-trigger): 分别验证候选刷新时的高亮位置和菜单滚动&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8e436bbb91aeb895e59ab93ff174c418230824d4</id>
+    <title>[deepseek-harness] perf(ui-chat): let flow rows carry what the stylesheet searched for</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8e436bbb91aeb895e59ab93ff174c418230824d4"/>
+    <updated>2026-12-25T11:13:30Z</updated>
+    <published>2026-12-25T11:13:30Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-chat): let flow rows carry what the stylesheet searched for
+
+The gap above a row, the line above the running status and the actions of
+an earlier message depended on :has(), :nth-last-child(of) and sibling
+selectors without a class or attribute. Chromium merges the elements that
+all :has() rules on the page can affect, so opening a menu or Settings
+restyled the whole loaded transcript.
+
+The row now states three facts that its seat already knows: its Turn&amp;#39;s
+duration is still empty, it is the first steering message of a batch, or
+it is a user message of an earlier exchange. The gaps stay in the
+stylesheet, in the same rules and order, and every sibling selector names
+both sides.
+
+The first-row and status rules look past at most one row that shows
+nothing, the most that any transcript has there.
+
+Every user message of the latest exchange now shows its actions at rest;
+only the last message did. The hidden divider of a rewind child keeps a
+row&amp;#39;s gap.
+
+Tests that quoted selectors are gone; browser tests assert the distances,
+the line and which actions show.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2ee66f7cbce69f292987d109ccd56bae9aba561d</id>
+    <title>[deepseek-harness] perf(settings): draw the line between settings without :has()</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2ee66f7cbce69f292987d109ccd56bae9aba561d"/>
+    <updated>2026-12-25T11:13:26Z</updated>
+    <published>2026-12-25T11:13:26Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(settings): draw the line between settings without :has()
+
+Every registration drew a line below its last root, and a :has() rule took
+the line away from the last one. That rule styled :last-child, which names
+no class or attribute. Chromium merges the elements that all :has() rules
+on the page can affect, so this one rule made every element count: a small
+change elsewhere on the page restyled the loaded transcript, with Settings
+closed.
+
+The page now draws one line before each registration that follows another
+one, so no rule has to find the last registration. The rendered pixels are
+the same.
+
+The browser test measures the lines between, above and below the rows,
+whichever element draws them, and also covers a leading empty registration.
+The unit test that quoted the selectors is removed.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/118d1ec312089f1e079cd3652b1ad3ff3ab270cf</id>
+    <title>[deepseek-harness] fix(ui-primitives): keep focus on the trigger when a menu closes befo…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/118d1ec312089f1e079cd3652b1ad3ff3ab270cf"/>
+    <updated>2026-12-25T11:13:25Z</updated>
+    <published>2026-12-25T11:13:25Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ui-primitives): keep focus on the trigger when a menu closes before autoFocus runs
+
+Rows that load after an autoFocus menu opens are focused by a passive effect. When Escape or Shift+Tab
+arrived between the commit of those rows and that effect, the menu returned focus to its trigger, and React
+then ran the pending effect before the closing render. The effect focused a row of the closing list, so
+focus dropped to the page body when the list unmounted.
+
+Skip autoFocus when focus went back to the trigger since the last render.
+
+Refs #9282&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c2d85abee832f72caeace8141315e16cf90ec2c7</id>
+    <title>[deepseek-harness] feat(sidebar): 支持后台标签页和侧栏外拖放 (#10872)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c2d85abee832f72caeace8141315e16cf90ec2c7"/>
+    <updated>2026-12-25T11:10:53Z</updated>
+    <published>2026-12-25T11:10:53Z</published>
+    <author><name>07akioni</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(sidebar): 支持后台标签页和侧栏外拖放 (#10872)
+
+* feat(sidebar): 支持后台标签页和侧栏外拖放
+
+* fix(sidebar): 复用隐藏标签时订阅挂载请求
+
+* docs(sidebar): 区分会话布局和屏幕上的正文可见性
+
+* docs(sidebar): 在导航控制器章节说明按会话操作标签页的方法
+
+* fix(sidebar): 保留后台会话直到隐藏标签正文挂载或请求取消
+
+* docs(sidebar): 说明后台打开资源与指定宿主和替换标签的优先级
+
+* refactor(sidebar): 由打开方指定是否立即挂载，独立保留标签正文
+
+* refactor(sidebar): 用 openMode 统一页面和资源的前后台打开方式
+
+* refactor(sidebar): 导航记录和打开请求统一使用 openMode
+
+* refactor(sidebar): Dockkit 与侧栏共用打开模式和导航版本&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7e69215dc274e05322ce466dbaf6fdd99f25f18a</id>
+    <title>[deepseek-harness] feat(workspace-files): route file and directory operations by explici…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7e69215dc274e05322ce466dbaf6fdd99f25f18a"/>
+    <updated>2026-12-25T10:20:51Z</updated>
+    <published>2026-12-25T10:20:51Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(workspace-files): route file and directory operations by explicit hostId
+
+Resolve the permitted roots once per Session lookup. Pass the host and path together in WorkspaceLocation for all six RPCs and check directory containment on the selected host.
+
+Keep host identity in preview addresses, file menus and downloads. Stream remote text by byte range and run search on the target host.&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.1</id>
     <title>[deepseek-harness] v0.4.0-alpha.1</title>
