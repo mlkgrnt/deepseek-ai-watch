@@ -5,9 +5,332 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-26T07:14:45Z</updated>
+  <updated>2026-12-26T16:14:50Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.3</id>
+    <title>[deepseek-harness] v0.4.0-alpha.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.3"/>
+    <updated>2026-12-26T16:14:50Z</updated>
+    <published>2026-12-26T16:14:50Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.4.0-alpha.3"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.4.0-alpha.3"&gt;English&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="user-content-cn-v0.4.0-alpha.3"&gt;体验优化&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;改善长会话界面在输入、加载、切换侧栏时的流畅度。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;问题修复&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;修复上下文压缩摘要请求未沿用当前会话推理档位导致提示缓存失效的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;其他变更&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;调整自定义消息来源 MessageSourceMap 合并声明来源为 &lt;code&gt;@deepseek-ai/dsh-llm/types&lt;/code&gt;，请按升级指南迁移。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="user-content-en-v0.4.0-alpha.3"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improve responsiveness in long conversations when typing, loading, or switching the sidebar. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fix compaction summary requests not using the current session's reasoning effort, which broke prompt caching. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Chores&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Update custom MessageSourceMap augmentation to target &lt;code&gt;@deepseek-ai/dsh-llm/types&lt;/code&gt;; see the upgrade guide for migration. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.2...dsh-v0.4.0-alpha.3"&gt;&lt;tt&gt;dsh-v0.4.0-alpha.2...dsh-v0.4.0-alpha.3&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.3</id>
+    <title>[deepseek-harness] v0.4.0-alpha.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.3"/>
+    <updated>2026-12-26T16:14:50Z</updated>
+    <published>2026-12-26T16:14:50Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11249"&gt;#11249&lt;/a&gt; from deepseek-harness/perf/focus-restyle-scope&lt;/p&gt;
+
+&lt;p&gt;[NO-PRODUCT-CHANGE] perf(web): limit style recalculation on input changes and sidebar interactions&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-rc.1</id>
+    <title>[deepseek-harness] v0.4.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"/>
+    <updated>2026-12-26T16:14:27Z</updated>
+    <published>2026-12-26T16:14:27Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11261"&gt;#11261&lt;/a&gt; from deepseek-harness/update_welcome_version&lt;/p&gt;
+
+&lt;p&gt;fix(ui-settings-models): remove hardcoded 0.2 version from welcome notice&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-rc.1</id>
+    <title>[deepseek-harness] v0.4.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"/>
+    <updated>2026-12-26T16:14:27Z</updated>
+    <published>2026-12-26T16:14:27Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11261"&gt;#11261&lt;/a&gt; from deepseek-harness/update_welcome_version&lt;/p&gt;
+
+&lt;p&gt;fix(ui-settings-models): remove hardcoded 0.2 version from welcome notice&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a27af8b2726eccfcbdbffc1c79b5100248bb81bc</id>
+    <title>[deepseek-harness] Merge pull request #11261 from deepseek-harness/update_welcome_version</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a27af8b2726eccfcbdbffc1c79b5100248bb81bc"/>
+    <updated>2026-12-26T15:42:48Z</updated>
+    <published>2026-12-26T15:42:48Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11261 from deepseek-harness/update_welcome_version
+
+fix(ui-settings-models): remove hardcoded 0.2 version from welcome notice&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c97e870d0d8abbbbcabadae0802aeecbeb7cd1b9</id>
+    <title>[deepseek-harness] Merge pull request #11262 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c97e870d0d8abbbbcabadae0802aeecbeb7cd1b9"/>
+    <updated>2026-12-26T15:13:50Z</updated>
+    <published>2026-12-26T15:13:50Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11262 from deepseek-harness/worktree-release-vendor-0.4.0-rc.1
+
+release(vendor): prepare cordis 4.3.0 family for DSH 0.4.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/eb17ffaf4cc9f1357d631af5628096bc682f9b90</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.3.0, cosmokit 1.11.0, element 0.4.0, fetch-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/eb17ffaf4cc9f1357d631af5628096bc682f9b90"/>
+    <updated>2026-12-26T15:08:03Z</updated>
+    <published>2026-12-26T15:08:03Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.3.0, cosmokit 1.11.0, element 0.4.0, fetch-file 1.1.0, group 1.3.0, hmr 1.3.0, http 1.7.0, im/adapter-lark 4.1.0, im/adapter-qq 4.1.0, im/adapter-telegram 4.1.0, im/core 5.1.0, im/element 4.1.0, im/markdown 4.1.0, include 1.3.0, loader 1.3.0, logger-console 1.3.0, schemastery 3.21.0, timer 1.4.0&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/47af3251ef6c42a0c463abb28ea1d610a36f1807</id>
+    <title>[deepseek-harness] fix(ui-settings-models): remove hardcoded 0.2 version from welcome no…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/47af3251ef6c42a0c463abb28ea1d610a36f1807"/>
+    <updated>2026-12-26T14:56:56Z</updated>
+    <published>2026-12-26T14:56:56Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ui-settings-models): remove hardcoded 0.2 version from welcome notice&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/136d90fd8a5fa2ab49b96d14b303e1371aed1274</id>
+    <title>[deepseek-harness] Merge pull request #11245 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/136d90fd8a5fa2ab49b96d14b303e1371aed1274"/>
+    <updated>2026-12-26T14:36:23Z</updated>
+    <published>2026-12-26T14:36:23Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11245 from deepseek-harness/worktree-release-dsh-0.4.0-rc.1
+
+release(dsh): 0.4.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5ce0587eaeba7e8ff055900275c18dd01a18c129</id>
+    <title>[deepseek-harness] Merge pull request #11244 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5ce0587eaeba7e8ff055900275c18dd01a18c129"/>
+    <updated>2026-12-26T14:25:22Z</updated>
+    <published>2026-12-26T14:25:22Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11244 from deepseek-harness/worktree-release-vendor-0.4.0-rc.1
+
+release(vendor): prepare cordis 4.2.2 family for DSH 0.4.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/aea4633933c8dbe57e6f1dec92d368e28f117ce4</id>
+    <title>[deepseek-harness] Merge pull request #11249 from deepseek-harness/perf/focus-restyle-scope</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/aea4633933c8dbe57e6f1dec92d368e28f117ce4"/>
+    <updated>2026-12-26T14:19:40Z</updated>
+    <published>2026-12-26T14:19:40Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11249 from deepseek-harness/perf/focus-restyle-scope
+
+[NO-PRODUCT-CHANGE] perf(web): limit style recalculation on input changes and sidebar interactions&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/30088e3158c014855df0eb15b54ecca2c76ea77e</id>
+    <title>[deepseek-harness] test(web): align sidebar snapshots and search motion checks with scop…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/30088e3158c014855df0eb15b54ecca2c76ea77e"/>
+    <updated>2026-12-26T14:01:08Z</updated>
+    <published>2026-12-26T14:01:08Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(web): align sidebar snapshots and search motion checks with scoped scrollbars&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/e6917f33d33c829139f670441b7aa5032e73cd37</id>
+    <title>[deepseek-harness] fix(web): keep style changes inside the owning plugin scopes</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/e6917f33d33c829139f670441b7aa5032e73cd37"/>
+    <updated>2026-12-26T13:44:43Z</updated>
+    <published>2026-12-26T13:44:43Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(web): keep style changes inside the owning plugin scopes
+
+Use composer-owned wrappers for attachments and model layout. Publish pointer state on the bound list scroller, where the workspace stylesheet can animate it without matching through a plugin root. Keep the dock width reset on pane shells owned by the sidebar.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/722071a00aa611f5c1010406407d816cda5990a0</id>
+    <title>[deepseek-harness] perf(ui-conversation): stop width and compact state at the controls t…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/722071a00aa611f5c1010406407d816cda5990a0"/>
+    <updated>2026-12-26T13:24:41Z</updated>
+    <published>2026-12-26T13:24:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-conversation): stop width and compact state at the controls that use them
+
+Reset the two inherited width caps at the editor, controls and dock, leaving the card and notice sized as before. Limit the compact display variables to the model slot.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6df123776bc47faaf69a15c34827ae22b7a2ec2d</id>
+    <title>[deepseek-harness] perf(ui-theme): limit pointer focus ring updates to the focused control</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6df123776bc47faaf69a15c34827ae22b7a2ec2d"/>
+    <updated>2026-12-26T13:24:41Z</updated>
+    <published>2026-12-26T13:24:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-theme): limit pointer focus ring updates to the focused control
+
+Keep the document modality for menus and sidebars, but mark the active control for pointer ring suppression. This avoids invalidating the transcript when input modality changes. Check the first key against the regular restyle limits and record only the remaining list and button work.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/67a7e6cb2465e8ff69938e39befaf178e76fb18e</id>
+    <title>[deepseek-harness] perf(ui-sidebar): fade the scrollbar on the list instead of the entir…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/67a7e6cb2465e8ff69938e39befaf178e76fb18e"/>
+    <updated>2026-12-26T13:24:41Z</updated>
+    <published>2026-12-26T13:24:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(ui-sidebar): fade the scrollbar on the list instead of the entire sidebar
+
+Set the two animated colours on the only visible scrollport and restore the elevated colours at the list body. Keep the gutter, hover state, delay and reduced-motion treatment.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/392d584e8667a80d4642fa49918fb2a70c02571d</id>
+    <title>[deepseek-harness] perf(web): keep window width changes out of dock contents and turn marks</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/392d584e8667a80d4642fa49918fb2a70c02571d"/>
+    <updated>2026-12-26T13:24:41Z</updated>
+    <published>2026-12-26T13:24:41Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(web): keep window width changes out of dock contents and turn marks
+
+The docked grid item consumes the slide distance and the navigation slot consumes the column width. Stop the inherited lengths before they reach tab content or fixed-width turn marks.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/627d2b2bba01982e11b7f522a867fcdef6288796</id>
+    <title>[deepseek-harness] Merge pull request #11230 from deepseek-harness/feat/gate-no-cordis-c…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/627d2b2bba01982e11b7f522a867fcdef6288796"/>
+    <updated>2026-12-26T12:16:39Z</updated>
+    <published>2026-12-26T12:16:39Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11230 from deepseek-harness/feat/gate-no-cordis-context-in-types
+
+ci(client): gate Cordis Context isolation in shared types and Client imports&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/31472cfa30761029fc4bd26da0d8429c8e24721c</id>
+    <title>[deepseek-harness] Merge pull request #11236 from deepseek-harness/test/restyle-count-bench</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/31472cfa30761029fc4bd26da0d8429c8e24721c"/>
+    <updated>2026-12-26T12:10:24Z</updated>
+    <published>2026-12-26T12:10:24Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11236 from deepseek-harness/test/restyle-count-bench
+
+test(bench): fail when an operation restyles or evaluates what it is not meant to&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/989fcb212477363de1f50a584e2c8566b69e3b58</id>
+    <title>[deepseek-harness] refactor(infra): exempt only typert and invocation at the protocol entry</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/989fcb212477363de1f50a584e2c8566b69e3b58"/>
+    <updated>2026-12-26T11:59:17Z</updated>
+    <published>2026-12-26T11:59:17Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(infra): exempt only typert and invocation at the protocol entry&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a4a2912505d17bbd457262f2f84def8d4f102d11</id>
+    <title>[deepseek-harness] feat(infra): check Client imports for Host Cordis Context declarations</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a4a2912505d17bbd457262f2f84def8d4f102d11"/>
+    <updated>2026-12-26T11:53:18Z</updated>
+    <published>2026-12-26T11:53:18Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(infra): check Client imports for Host Cordis Context declarations
+
+Trace source references from Client projects and tests, including module augmentations. Record existing Typert references and members independently. Parse shared types without the catalog text prefilter.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3e06c0809fb455a79956eadb513017dccd1a3298</id>
+    <title>[deepseek-harness] test(bench): check component stylesheets per transcript operation</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3e06c0809fb455a79956eadb513017dccd1a3298"/>
+    <updated>2026-12-26T11:49:19Z</updated>
+    <published>2026-12-26T11:49:19Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(bench): check component stylesheets per transcript operation
+
+Use the stylesheet identity from Chromium instead of copying individual selectors. Keep exact selectors for recorded violations and exercise the sibling search in the message actions stylesheet when the draft grows.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4117f855ef92a59d05af90c3a0f851c0dab4968d</id>
+    <title>[deepseek-harness] release(dsh): 0.4.0-rc.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4117f855ef92a59d05af90c3a0f851c0dab4968d"/>
+    <updated>2026-12-26T11:27:18Z</updated>
+    <published>2026-12-26T11:27:18Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.4.0-rc.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d096ff854627b392f4dd28d25e3ddd357b270f9d</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.2.2, cosmokit 1.10.2, element 0.3.3, fetch-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d096ff854627b392f4dd28d25e3ddd357b270f9d"/>
+    <updated>2026-12-26T11:26:04Z</updated>
+    <published>2026-12-26T11:26:04Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.2.2, cosmokit 1.10.2, element 0.3.3, fetch-file 1.0.6, group 1.2.2, hmr 1.2.2, http 1.6.3, im/adapter-lark 4.0.3, im/adapter-qq 4.0.3, im/adapter-telegram 4.0.3, im/core 5.0.3, im/element 4.0.3, im/markdown 4.0.3, include 1.2.2, loader 1.2.2, logger-console 1.2.2, schemastery 3.20.2, timer 1.3.2&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.2</id>
     <title>[deepseek-harness] v0.4.0-alpha.2</title>
