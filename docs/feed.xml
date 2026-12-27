@@ -5895,6 +5895,41 @@ selected substitute with the requested family&amp;#39;s binding; the helper keep
 that file and still excludes host font directories.&lt;/pre&gt;</content>
   </entry>
   <entry>
+    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3f5cb21f502d5bba1869da55d38958ecab32499e</id>
+    <title>[dsh-node-addon-require-builtin] release: 0.1.10</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3f5cb21f502d5bba1869da55d38958ecab32499e"/>
+    <updated>2026-11-19T15:43:14Z</updated>
+    <published>2026-11-19T15:43:14Z</published>
+    <author><name>imccyu</name></author>
+    <category term="dsh-node-addon-require-builtin"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: 0.1.10&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824</id>
+    <title>[dsh-node-addon-require-builtin] Merge pull request #33 from deepseek-harness/feat/electron-44.11.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824"/>
+    <updated>2026-11-19T15:42:05Z</updated>
+    <published>2026-11-19T15:42:05Z</published>
+    <author><name>imccyu</name></author>
+    <category term="dsh-node-addon-require-builtin"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #33 from deepseek-harness/feat/electron-44.11.5
+
+Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db</id>
+    <title>[dsh-node-addon-require-builtin] Support Electron 44.11.5 runtime fingerprint</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db"/>
+    <updated>2026-11-19T15:24:38Z</updated>
+    <published>2026-11-19T15:24:38Z</published>
+    <author><name>imccyu</name></author>
+    <category term="dsh-node-addon-require-builtin"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
+  </entry>
+  <entry>
     <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba</id>
     <title>[DeepEP] Pack channel tail signals by runtime rank count (fix v2.5 hybrid disp…</title>
     <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP/commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba"/>
