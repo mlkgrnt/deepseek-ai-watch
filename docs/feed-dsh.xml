@@ -5,9 +5,171 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-29T10:31:34Z</updated>
+  <updated>2026-12-29T12:29:57Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.1-alpha.1</id>
+    <title>[deepseek-harness] dsh-v0.4.1-alpha.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1"/>
+    <updated>2026-12-29T12:29:57Z</updated>
+    <published>2026-12-29T12:29:57Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="11181740" data-permission-text="Title is private" data-url="https://github.com/deepseek-ai/deepseek-harness/discussions/11485" data-hovercard-type="discussion" data-hovercard-url="/deepseek-ai/deepseek-harness/discussions/11485/hovercard" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11485"&gt;#11485&lt;/a&gt; from deepseek-harness/worktree-release-vend…&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.4.1-alpha.1</id>
+    <title>[deepseek-harness] dsh-v0.4.1-alpha.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1"/>
+    <updated>2026-12-29T12:29:57Z</updated>
+    <published>2026-12-29T12:29:57Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11485"&gt;#11485&lt;/a&gt; from deepseek-harness/worktree-release-vend…&lt;/p&gt;
+
+&lt;p&gt;…or-0.4.1-alpha.1&lt;/p&gt;
+
+&lt;p&gt;release(vendor): prepare cordis 4.3.1-alpha.1 family for DSH 0.4.1-alpha.1&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c66d0951286d8351e85186dc50d660ae2703ba4c</id>
+    <title>[deepseek-harness] Merge pull request #11485 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c66d0951286d8351e85186dc50d660ae2703ba4c"/>
+    <updated>2026-12-29T12:29:57Z</updated>
+    <published>2026-12-29T12:29:57Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11485 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.1
+
+release(vendor): prepare cordis 4.3.1-alpha.1 family for DSH 0.4.1-alpha.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5f2bcabfb9f54d05b0a71e24f5224513d88711e9</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.3.1-alpha.1, cosmokit 1.11.1-alpha.1, eleme…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5f2bcabfb9f54d05b0a71e24f5224513d88711e9"/>
+    <updated>2026-12-29T12:20:26Z</updated>
+    <published>2026-12-29T12:20:26Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.3.1-alpha.1, cosmokit 1.11.1-alpha.1, element 0.4.1-alpha.1, fetch-file 1.1.1-alpha.1, group 1.3.1-alpha.1, hmr 1.3.1-alpha.1, http 1.7.1-alpha.1, im/adapter-lark 4.1.1-alpha.1, im/adapter-qq 4.1.1-alpha.1, im/adapter-telegram 4.1.1-alpha.1, im/core 5.1.1-alpha.1, im/element 4.1.1-alpha.1, im/markdown 4.1.1-alpha.1, include 1.3.1-alpha.1, loader 1.3.1-alpha.1, logger-console 1.3.1-alpha.1, schemastery 3.21.1-alpha.1, timer 1.4.1-alpha.1&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/fee17c3130c0174dad8a71bab81e71806ae055b0</id>
+    <title>[deepseek-harness] Merge pull request #11419 from deepseek-harness/feat/reveal-chat-on-use</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/fee17c3130c0174dad8a71bab81e71806ae055b0"/>
+    <updated>2026-12-29T12:15:02Z</updated>
+    <published>2026-12-29T12:15:02Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11419 from deepseek-harness/feat/reveal-chat-on-use
+
+feat(preset): show only Agent Mode by default and enable Chat on first use&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/224d9acca88c56a8cb3fc0e834b9607cbf4ba4a5</id>
+    <title>[deepseek-harness] Merge pull request #11478 from deepseek-harness/ci/cache-playwright-l…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/224d9acca88c56a8cb3fc0e834b9607cbf4ba4a5"/>
+    <updated>2026-12-29T12:08:58Z</updated>
+    <published>2026-12-29T12:08:58Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11478 from deepseek-harness/ci/cache-playwright-linux-browsers
+
+ci: cache Playwright browsers for Linux web snapshots [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2b75d93ea1f476858a71df1e206124e3acf31cef</id>
+    <title>[deepseek-harness] fix(ci): keep Playwright metadata failures off the browser test path</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2b75d93ea1f476858a71df1e206124e3acf31cef"/>
+    <updated>2026-12-29T11:26:43Z</updated>
+    <published>2026-12-29T11:26:43Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): keep Playwright metadata failures off the browser test path&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/daecbf9ce1acad6ef81876083d71cdc7efdb38df</id>
+    <title>[deepseek-harness] ci: share the Playwright browser archive across Linux web snapshots</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/daecbf9ce1acad6ef81876083d71cdc7efdb38df"/>
+    <updated>2026-12-29T11:08:53Z</updated>
+    <published>2026-12-29T11:08:53Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: share the Playwright browser archive across Linux web snapshots&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d27782dd940e8615f524c2603c6987ad105a9f19</id>
+    <title>[deepseek-harness] fix(preset): offer Chat when an imported conversation opens</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d27782dd940e8615f524c2603c6987ad105a9f19"/>
+    <updated>2026-12-29T11:02:20Z</updated>
+    <published>2026-12-29T11:02:20Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(preset): offer Chat when an imported conversation opens&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ada84458d7c46616652681d891f24cd44ae77bd6</id>
+    <title>[deepseek-harness] feat(ui-sidebar-documentpreview): 下线侧栏独立的纯文本预览 (#11467)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ada84458d7c46616652681d891f24cd44ae77bd6"/>
+    <updated>2026-12-29T10:44:52Z</updated>
+    <published>2026-12-29T10:44:52Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(ui-sidebar-documentpreview): 下线侧栏独立的纯文本预览 (#11467)
+
+普通文本和源码共用代码查看器，保留按行分页和专用格式预览。查看器缺失或加载失败时显示错误提示。补充自定义客户端的升级说明。
+
+Refs #1323&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bcb9024128933fb88c1d17c1600c29a26792a016</id>
+    <title>[deepseek-harness] Merge pull request #11119 from deepseek-harness/feat/cua-preset-tools</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bcb9024128933fb88c1d17c1600c29a26792a016"/>
+    <updated>2026-12-29T10:42:03Z</updated>
+    <published>2026-12-29T10:42:03Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11119 from deepseek-harness/feat/cua-preset-tools
+
+feat(cua): 支持按 Agent 预设单独开关电脑操作&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/45600e817b65e09a26a44700bc9152a3a0a8fceb</id>
+    <title>[deepseek-harness] Merge pull request #10902 from deepseek-harness/thysrael/explicit-hos…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/45600e817b65e09a26a44700bc9152a3a0a8fceb"/>
+    <updated>2026-12-29T10:39:43Z</updated>
+    <published>2026-12-29T10:39:43Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10902 from deepseek-harness/thysrael/explicit-hostid-office
+
+feat(office): route remote Office preview, chunked reads, and timeouts by explicit hostId&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/0cbeb5d8de2a52c3d25472d48a663ec8a04f0805</id>
+    <title>[deepseek-harness] Merge pull request #11435 from deepseek-harness/feat/sdk-landlock-run</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/0cbeb5d8de2a52c3d25472d48a663ec8a04f0805"/>
+    <updated>2026-12-29T10:35:52Z</updated>
+    <published>2026-12-29T10:35:52Z</published>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11435 from deepseek-harness/feat/sdk-landlock-run
+
+fix(python): 将 landlock-run 随 Linux SDK runtime wheel 一起发布&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/feb0b027014cd3d3c504d49cf7a127e13a7af076</id>
     <title>[deepseek-harness] Merge pull request #11471 from deepseek-harness/worktree-sync-release…</title>
@@ -94,6 +256,19 @@ ci: defer coverage, web snapshots and Windows diagnostics on draft PRs [no-produ
     <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate
 
 fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/911457390f56e88f761345d19d43ef6d52fd37c8</id>
+    <title>[deepseek-harness] feat(office): route Office previews and chunked reads by hostId</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/911457390f56e88f761345d19d43ef6d52fd37c8"/>
+    <updated>2026-12-29T09:49:20Z</updated>
+    <published>2026-12-29T09:49:20Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(office): route Office previews and chunked reads by hostId
+
+Align WorkspaceFiles.readFileBytes, officeKit.render, and officePreview.open with workspaceFileScope and WorkspaceLocation. Detect mid-read remote file changes in WorkspaceFiles with workspace-file/changed, drop redundant client stat rechecks, keep conversion caches and native views isolated per execution host, bound remote reads and native opens, cancel lease readiness before frame-channel attachment, and release late documents and channels on cancellation.&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9b7982c1889afb9a921be8fc089b6dda64ca0182</id>
@@ -5780,76 +5955,5 @@ engine links a frame-forwarding implementation that reports it unavailable.
 
 Linux staging now rejects ELF files that still need libstdc++.so.6 or
 libgcc_s.so.1 and drops the unused oosplash launcher.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/7061f003702ae032891154acfecb7c1799d5f747</id>
-    <title>[dsh-libreoffice-kit] ci(native): read Linux build packages from the AlmaLinux CDN</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/7061f003702ae032891154acfecb7c1799d5f747"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(native): read Linux build packages from the AlmaLinux CDN
-
-The linux-x64-glibc container job held dnf silently for 18 minutes until
-cancellation while the same step finished in 34 seconds on arm64. Every
-package the job installs comes from AlmaLinux BaseOS, AppStream or
-PowerTools, so read them from repo.almalinux.org without EPEL&amp;#39;s Fedora
-metalink mirrors, retry a stalled install up to three times, and bound the
-step at 20 minutes.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b</id>
-    <title>[dsh-libreoffice-kit] fix(native): apply configured font substitutions on Linux</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): apply configured font substitutions on Linux
-
-On Unix VCL asks Fontconfig&amp;#39;s pre-match substitution before its own
-substitution table, and the Linux helper&amp;#39;s empty fonts.conf let Fontconfig
-choose any loaded face for a missing family. The adapter now writes one
-alias per missing family into the profile&amp;#39;s fonts.conf, accepting the
-selected substitute with the requested family&amp;#39;s binding; the helper keeps
-that file and still excludes host font directories.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3f5cb21f502d5bba1869da55d38958ecab32499e</id>
-    <title>[dsh-node-addon-require-builtin] release: 0.1.10</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3f5cb21f502d5bba1869da55d38958ecab32499e"/>
-    <updated>2026-11-19T15:43:14Z</updated>
-    <published>2026-11-19T15:43:14Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: 0.1.10&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824</id>
-    <title>[dsh-node-addon-require-builtin] Merge pull request #33 from deepseek-harness/feat/electron-44.11.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824"/>
-    <updated>2026-11-19T15:42:05Z</updated>
-    <published>2026-11-19T15:42:05Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #33 from deepseek-harness/feat/electron-44.11.5
-
-Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db</id>
-    <title>[dsh-node-addon-require-builtin] Support Electron 44.11.5 runtime fingerprint</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db"/>
-    <updated>2026-11-19T15:24:38Z</updated>
-    <published>2026-11-19T15:24:38Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
   </entry>
 </feed>
