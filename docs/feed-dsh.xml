@@ -5,9 +5,59 @@
   <subtitle>github.com/deepseek-ai 下 deepseek-harness 与 dsh-* 仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed-dsh.xml"/>
-  <updated>2026-12-29T10:16:45Z</updated>
+  <updated>2026-12-29T10:31:34Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/feb0b027014cd3d3c504d49cf7a127e13a7af076</id>
+    <title>[deepseek-harness] Merge pull request #11471 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/feb0b027014cd3d3c504d49cf7a127e13a7af076"/>
+    <updated>2026-12-29T10:31:34Z</updated>
+    <published>2026-12-29T10:31:34Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11471 from deepseek-harness/worktree-sync-release-dsh-0.4.0-0.4.0-rc.2-to-master-202612291019
+
+chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f3e0618504927f3cfbb03913d940b084a657926d</id>
+    <title>[deepseek-harness] Merge pull request #11456 from deepseek-harness/ci/windows-coverage-r…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f3e0618504927f3cfbb03913d940b084a657926d"/>
+    <updated>2026-12-29T10:25:51Z</updated>
+    <published>2026-12-29T10:25:51Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11456 from deepseek-harness/ci/windows-coverage-runner-cost
+
+ci: use 8-vCPU Blacksmith runners for Windows coverage shards&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7f1ebb4d148f5f175d059fe6dfbfef5cf94e9042</id>
+    <title>[deepseek-harness] Merge pull request #11449 from deepseek-harness/ci/defer-heavy-draft-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7f1ebb4d148f5f175d059fe6dfbfef5cf94e9042"/>
+    <updated>2026-12-29T10:23:31Z</updated>
+    <published>2026-12-29T10:23:31Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11449 from deepseek-harness/ci/defer-heavy-draft-checks
+
+ci: defer coverage, web snapshots and Windows diagnostics on draft PRs [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/60af1902c09e432659c802e3e079cfbae694c2d9</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/60af1902c09e432659c802e3e079cfbae694c2d9"/>
+    <updated>2026-12-29T10:19:19Z</updated>
+    <published>2026-12-29T10:19:19Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-rc.2</id>
     <title>[deepseek-harness] dsh-v0.4.0-rc.2: Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate</title>
@@ -31,6 +81,250 @@
     <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11439"&gt;#11439&lt;/a&gt; from deepseek-harness/fix/turn-tail-fork-gate&lt;/p&gt;
 
 &lt;p&gt;fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/29eacede0b60be1d4943f53ab40854d55a207ffd</id>
+    <title>[deepseek-harness] Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/29eacede0b60be1d4943f53ab40854d55a207ffd"/>
+    <updated>2026-12-29T10:16:45Z</updated>
+    <published>2026-12-29T10:16:45Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate
+
+fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9b7982c1889afb9a921be8fc089b6dda64ca0182</id>
+    <title>[deepseek-harness] [NO-PRODUCT-CHANGE] perf(rpc): 浏览器直接复用二进制响应中的 Blob (#11338)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9b7982c1889afb9a921be8fc089b6dda64ca0182"/>
+    <updated>2026-12-29T09:45:28Z</updated>
+    <published>2026-12-29T09:45:28Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;[NO-PRODUCT-CHANGE] perf(rpc): 浏览器直接复用二进制响应中的 Blob (#11338)
+
+* perf(rpc): retain binary response blobs in browser clients
+
+Validate Blob fields in generated browser decoders while keeping Host results and request types unchanged. Let downloads reuse multipart attachments and defer byte reads to the parsers that need them.
+
+* fix(office): report malformed preview pixels as a typed remote error
+
+* test(document-preview): split nested renderer conditions in Blob fixtures
+
+* docs(rpc): describe browser binary results as Blob in remaining docs
+
+Cover document preview content and its asynchronous read in the upgrade guide, limit the client cross-domain exception to Blob, and correct the Typert codec description.
+
+* refactor(document-preview): name the PDF startup inputs and the decoded file type
+
+Wait for the file bytes and the Worker handshake under one name before racing the failure signal, and cover the order in which the read finishes first. Declare DocumentFileBytes with RemoteDecoded, which resolves to the same type.
+
+* refactor(office): validate page previews only where they arrive
+
+The connection checks the dimensions and byte length before it reads the Blob, so the surface and the page cache no longer repeat the checks. Each invalid reply in its test now breaks a single condition.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6e0918fa19977863ceef5e5250e952fcf6fa36db</id>
+    <title>[deepseek-harness] fix(ui-chat): enable turn-tail branch action on durably closed turns …</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6e0918fa19977863ceef5e5250e952fcf6fa36db"/>
+    <updated>2026-12-29T09:17:18Z</updated>
+    <published>2026-12-29T09:17:18Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/162be11516aff0286e3a59779da69a2012f12d22</id>
+    <title>[deepseek-harness] docs(ui-chat): align branchUnavailable JSDoc with crash-interrupted t…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/162be11516aff0286e3a59779da69a2012f12d22"/>
+    <updated>2026-12-29T09:17:18Z</updated>
+    <published>2026-12-29T09:17:18Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(ui-chat): align branchUnavailable JSDoc with crash-interrupted turn gating&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f51aa1df791bef2ff91cf5aa99603df6d6af68ab</id>
+    <title>[deepseek-harness] Merge pull request #11266 from deepseek-harness/refactor/workspace-fi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f51aa1df791bef2ff91cf5aa99603df6d6af68ab"/>
+    <updated>2026-12-29T09:07:43Z</updated>
+    <published>2026-12-29T09:07:43Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11266 from deepseek-harness/refactor/workspace-file-modes
+
+refactor(fs)!: require an explicit creation mode for text and byte writes [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/982f668764666d4394120c69f14ad8410d69d593</id>
+    <title>[deepseek-harness] refactor(fs): list all 512 creation modes as octal literals</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/982f668764666d4394120c69f14ad8410d69d593"/>
+    <updated>2026-12-29T08:09:59Z</updated>
+    <published>2026-12-29T08:09:59Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(fs): list all 512 creation modes as octal literals&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bc67de9c4929c0f10aa2136f635843b962b03435</id>
+    <title>[deepseek-harness] fix(desktop): 隔离后台网页输入与主窗口焦点 (#10875)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bc67de9c4929c0f10aa2136f635843b962b03435"/>
+    <updated>2026-12-29T08:01:24Z</updated>
+    <published>2026-12-29T08:01:24Z</published>
+    <author><name>07akioni</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(desktop): 隔离后台网页输入与主窗口焦点 (#10875)
+
+* fix(desktop): 隔离后台网页输入与主窗口焦点
+
+* fix(desktop): 在首次启动修补后的 macOS Electron 前重新签名
+
+* fix(desktop): 在 arm64 guest 主帧为空时跳过聚焦
+
+* fix(desktop): 用补丁程序和生成的指令共同标识开发缓存
+
+* test(desktop): 移除未接入的输入探针和退出辅助代码并按调用方拆分依赖
+
+* docs(desktop): 说明 Linux 跳过焦点补丁和 macOS 临时签名时机
+
+* test(desktop): 在 macOS 窗口还原并取得焦点后验证顶层激活
+
+* fix(desktop): 将 CDP 输入法预编辑发送到目标网页的焦点控件
+
+* refactor(desktop): 移除焦点补丁中未使用的可执行文件路径
+
+* fix(desktop): 按目标架构应用焦点补丁并核对 Windows 的 Electron 版本探测
+
+* test(desktop): 在 Vitest 运行帧就绪用例并保留打包会话所需的 Playwright
+
+* fix(desktop): 保留子帧输入目标并按顶层视图焦点结束模拟
+
+* fix(desktop): 为链接的 Electron 分发目录创建独立开发副本
+
+* test(desktop): 等待预编辑文本与选区更新并检查主帧合成事件
+
+* fix(desktop): keep Windows focus patches compatible with electron-builder resource edits
+
+* fix(desktop): restore guest focus on detach even when emulation is off
+
+* fix(desktop): 在 Linux x64 开发和打包环境应用 Electron 焦点补丁
+
+* test(desktop): 在独立 Wayland 会话中验证后台输入与主动切窗
+
+在无界面的 Mutter 中单独检查顶层 Page.bringToFront 的结果。用虚拟键盘发送 Alt+Esc 切换测试窗口，保留后台网页输入、子帧预编辑与调试器断开后的焦点检查。
+
+* fix(desktop): 按 Electron 实际架构选择焦点补丁，签名成功后再缓存开发应用包&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b58735c4fba6c829beecc31a74485ab26847ea04</id>
+    <title>[deepseek-harness] Merge pull request #11453 from deepseek-harness/test/workbench-signat…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b58735c4fba6c829beecc31a74485ab26847ea04"/>
+    <updated>2026-12-29T06:59:45Z</updated>
+    <published>2026-12-29T06:59:45Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11453 from deepseek-harness/test/workbench-signature-fallbacks
+
+test(review): cover signature highlighting and comparison limits in Review Workbench [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8e7dae497bd6c84f3d68dfa07b0b16685f1e32b4</id>
+    <title>[deepseek-harness] test(review): check the first edit above both signature limits</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8e7dae497bd6c84f3d68dfa07b0b16685f1e32b4"/>
+    <updated>2026-12-29T06:42:18Z</updated>
+    <published>2026-12-29T06:42:18Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(review): check the first edit above both signature limits&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/db908e3e7ff77f4cdbecb4cb92419cba587517f8</id>
+    <title>[deepseek-harness] fix(message-quotes): make selection action pill unselectable (#11452)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/db908e3e7ff77f4cdbecb4cb92419cba587517f8"/>
+    <updated>2026-12-29T06:39:17Z</updated>
+    <published>2026-12-29T06:39:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(message-quotes): make selection action pill unselectable (#11452)&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7dfd409077e2837cf20583a28c0c91526764570b</id>
+    <title>[deepseek-harness] ci: run full checks on readiness without rebuilding on draft conversion</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7dfd409077e2837cf20583a28c0c91526764570b"/>
+    <updated>2026-12-29T06:38:17Z</updated>
+    <published>2026-12-29T06:38:17Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: run full checks on readiness without rebuilding on draft conversion&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/84c8d899062cdf5acbbcf9f4dde8f7e80067137d</id>
+    <title>[deepseek-harness] ci: use 8-vCPU Blacksmith runners for Windows coverage shards</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/84c8d899062cdf5acbbcf9f4dde8f7e80067137d"/>
+    <updated>2026-12-29T06:36:34Z</updated>
+    <published>2026-12-29T06:36:34Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: use 8-vCPU Blacksmith runners for Windows coverage shards&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4140708e92e3abeefc76f0e9c006058b0d020abf</id>
+    <title>[deepseek-harness] Merge pull request #10456 from deepseek-harness/worktree/pre1-05-shell</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4140708e92e3abeefc76f0e9c006058b0d020abf"/>
+    <updated>2026-12-29T06:34:50Z</updated>
+    <published>2026-12-29T06:34:50Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10456 from deepseek-harness/worktree/pre1-05-shell
+
+refactor(shell): share the one-shot command lifecycle for Bash and PowerShell [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/eacbec9fbcbaaaa69181aa9904d60beadcbeccf8</id>
+    <title>[deepseek-harness] fix(ci): keep draft verdicts accurate on partial retries</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/eacbec9fbcbaaaa69181aa9904d60beadcbeccf8"/>
+    <updated>2026-12-29T06:24:31Z</updated>
+    <published>2026-12-29T06:24:31Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): keep draft verdicts accurate on partial retries&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/cf28a969b1edb05e834ccc1c5e7ededb9324f94a</id>
+    <title>[deepseek-harness] test(review): cover signature highlighting and comparison limits in R…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/cf28a969b1edb05e834ccc1c5e7ededb9324f94a"/>
+    <updated>2026-12-29T06:24:30Z</updated>
+    <published>2026-12-29T06:24:30Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(review): cover signature highlighting and comparison limits in Review Workbench&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8fdd87fa5dede8348300150de486fe4fc444293c</id>
+    <title>[deepseek-harness] ci: defer coverage, web snapshots and Windows diagnostics on draft PRs</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8fdd87fa5dede8348300150de486fe4fc444293c"/>
+    <updated>2026-12-29T06:08:53Z</updated>
+    <published>2026-12-29T06:08:53Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: defer coverage, web snapshots and Windows diagnostics on draft PRs&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-alpha.3</id>

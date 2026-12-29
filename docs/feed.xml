@@ -5,9 +5,59 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-29T10:16:45Z</updated>
+  <updated>2026-12-29T10:31:34Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/feb0b027014cd3d3c504d49cf7a127e13a7af076</id>
+    <title>[deepseek-harness] Merge pull request #11471 from deepseek-harness/worktree-sync-release…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/feb0b027014cd3d3c504d49cf7a127e13a7af076"/>
+    <updated>2026-12-29T10:31:34Z</updated>
+    <published>2026-12-29T10:31:34Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11471 from deepseek-harness/worktree-sync-release-dsh-0.4.0-0.4.0-rc.2-to-master-202612291019
+
+chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f3e0618504927f3cfbb03913d940b084a657926d</id>
+    <title>[deepseek-harness] Merge pull request #11456 from deepseek-harness/ci/windows-coverage-r…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f3e0618504927f3cfbb03913d940b084a657926d"/>
+    <updated>2026-12-29T10:25:51Z</updated>
+    <published>2026-12-29T10:25:51Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11456 from deepseek-harness/ci/windows-coverage-runner-cost
+
+ci: use 8-vCPU Blacksmith runners for Windows coverage shards&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7f1ebb4d148f5f175d059fe6dfbfef5cf94e9042</id>
+    <title>[deepseek-harness] Merge pull request #11449 from deepseek-harness/ci/defer-heavy-draft-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7f1ebb4d148f5f175d059fe6dfbfef5cf94e9042"/>
+    <updated>2026-12-29T10:23:31Z</updated>
+    <published>2026-12-29T10:23:31Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11449 from deepseek-harness/ci/defer-heavy-draft-checks
+
+ci: defer coverage, web snapshots and Windows diagnostics on draft PRs [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/60af1902c09e432659c802e3e079cfbae694c2d9</id>
+    <title>[deepseek-harness] chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/60af1902c09e432659c802e3e079cfbae694c2d9"/>
+    <updated>2026-12-29T10:19:19Z</updated>
+    <published>2026-12-29T10:19:19Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(release): sync release/dsh-0.4.0 0.4.0-rc.2 to master&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.0-rc.2</id>
     <title>[deepseek-harness] dsh-v0.4.0-rc.2: Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate</title>
@@ -31,6 +81,250 @@
     <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11439"&gt;#11439&lt;/a&gt; from deepseek-harness/fix/turn-tail-fork-gate&lt;/p&gt;
 
 &lt;p&gt;fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/29eacede0b60be1d4943f53ab40854d55a207ffd</id>
+    <title>[deepseek-harness] Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/29eacede0b60be1d4943f53ab40854d55a207ffd"/>
+    <updated>2026-12-29T10:16:45Z</updated>
+    <published>2026-12-29T10:16:45Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11439 from deepseek-harness/fix/turn-tail-fork-gate
+
+fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9b7982c1889afb9a921be8fc089b6dda64ca0182</id>
+    <title>[deepseek-harness] [NO-PRODUCT-CHANGE] perf(rpc): 浏览器直接复用二进制响应中的 Blob (#11338)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9b7982c1889afb9a921be8fc089b6dda64ca0182"/>
+    <updated>2026-12-29T09:45:28Z</updated>
+    <published>2026-12-29T09:45:28Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;[NO-PRODUCT-CHANGE] perf(rpc): 浏览器直接复用二进制响应中的 Blob (#11338)
+
+* perf(rpc): retain binary response blobs in browser clients
+
+Validate Blob fields in generated browser decoders while keeping Host results and request types unchanged. Let downloads reuse multipart attachments and defer byte reads to the parsers that need them.
+
+* fix(office): report malformed preview pixels as a typed remote error
+
+* test(document-preview): split nested renderer conditions in Blob fixtures
+
+* docs(rpc): describe browser binary results as Blob in remaining docs
+
+Cover document preview content and its asynchronous read in the upgrade guide, limit the client cross-domain exception to Blob, and correct the Typert codec description.
+
+* refactor(document-preview): name the PDF startup inputs and the decoded file type
+
+Wait for the file bytes and the Worker handshake under one name before racing the failure signal, and cover the order in which the read finishes first. Declare DocumentFileBytes with RemoteDecoded, which resolves to the same type.
+
+* refactor(office): validate page previews only where they arrive
+
+The connection checks the dimensions and byte length before it reads the Blob, so the surface and the page cache no longer repeat the checks. Each invalid reply in its test now breaks a single condition.&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/6e0918fa19977863ceef5e5250e952fcf6fa36db</id>
+    <title>[deepseek-harness] fix(ui-chat): enable turn-tail branch action on durably closed turns …</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/6e0918fa19977863ceef5e5250e952fcf6fa36db"/>
+    <updated>2026-12-29T09:17:18Z</updated>
+    <published>2026-12-29T09:17:18Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ui-chat): enable turn-tail branch action on durably closed turns with trailing work&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/162be11516aff0286e3a59779da69a2012f12d22</id>
+    <title>[deepseek-harness] docs(ui-chat): align branchUnavailable JSDoc with crash-interrupted t…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/162be11516aff0286e3a59779da69a2012f12d22"/>
+    <updated>2026-12-29T09:17:18Z</updated>
+    <published>2026-12-29T09:17:18Z</published>
+    <author><name>liukx0205</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(ui-chat): align branchUnavailable JSDoc with crash-interrupted turn gating&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f51aa1df791bef2ff91cf5aa99603df6d6af68ab</id>
+    <title>[deepseek-harness] Merge pull request #11266 from deepseek-harness/refactor/workspace-fi…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f51aa1df791bef2ff91cf5aa99603df6d6af68ab"/>
+    <updated>2026-12-29T09:07:43Z</updated>
+    <published>2026-12-29T09:07:43Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11266 from deepseek-harness/refactor/workspace-file-modes
+
+refactor(fs)!: require an explicit creation mode for text and byte writes [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/982f668764666d4394120c69f14ad8410d69d593</id>
+    <title>[deepseek-harness] refactor(fs): list all 512 creation modes as octal literals</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/982f668764666d4394120c69f14ad8410d69d593"/>
+    <updated>2026-12-29T08:09:59Z</updated>
+    <published>2026-12-29T08:09:59Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(fs): list all 512 creation modes as octal literals&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bc67de9c4929c0f10aa2136f635843b962b03435</id>
+    <title>[deepseek-harness] fix(desktop): 隔离后台网页输入与主窗口焦点 (#10875)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bc67de9c4929c0f10aa2136f635843b962b03435"/>
+    <updated>2026-12-29T08:01:24Z</updated>
+    <published>2026-12-29T08:01:24Z</published>
+    <author><name>07akioni</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(desktop): 隔离后台网页输入与主窗口焦点 (#10875)
+
+* fix(desktop): 隔离后台网页输入与主窗口焦点
+
+* fix(desktop): 在首次启动修补后的 macOS Electron 前重新签名
+
+* fix(desktop): 在 arm64 guest 主帧为空时跳过聚焦
+
+* fix(desktop): 用补丁程序和生成的指令共同标识开发缓存
+
+* test(desktop): 移除未接入的输入探针和退出辅助代码并按调用方拆分依赖
+
+* docs(desktop): 说明 Linux 跳过焦点补丁和 macOS 临时签名时机
+
+* test(desktop): 在 macOS 窗口还原并取得焦点后验证顶层激活
+
+* fix(desktop): 将 CDP 输入法预编辑发送到目标网页的焦点控件
+
+* refactor(desktop): 移除焦点补丁中未使用的可执行文件路径
+
+* fix(desktop): 按目标架构应用焦点补丁并核对 Windows 的 Electron 版本探测
+
+* test(desktop): 在 Vitest 运行帧就绪用例并保留打包会话所需的 Playwright
+
+* fix(desktop): 保留子帧输入目标并按顶层视图焦点结束模拟
+
+* fix(desktop): 为链接的 Electron 分发目录创建独立开发副本
+
+* test(desktop): 等待预编辑文本与选区更新并检查主帧合成事件
+
+* fix(desktop): keep Windows focus patches compatible with electron-builder resource edits
+
+* fix(desktop): restore guest focus on detach even when emulation is off
+
+* fix(desktop): 在 Linux x64 开发和打包环境应用 Electron 焦点补丁
+
+* test(desktop): 在独立 Wayland 会话中验证后台输入与主动切窗
+
+在无界面的 Mutter 中单独检查顶层 Page.bringToFront 的结果。用虚拟键盘发送 Alt+Esc 切换测试窗口，保留后台网页输入、子帧预编辑与调试器断开后的焦点检查。
+
+* fix(desktop): 按 Electron 实际架构选择焦点补丁，签名成功后再缓存开发应用包&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b58735c4fba6c829beecc31a74485ab26847ea04</id>
+    <title>[deepseek-harness] Merge pull request #11453 from deepseek-harness/test/workbench-signat…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b58735c4fba6c829beecc31a74485ab26847ea04"/>
+    <updated>2026-12-29T06:59:45Z</updated>
+    <published>2026-12-29T06:59:45Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11453 from deepseek-harness/test/workbench-signature-fallbacks
+
+test(review): cover signature highlighting and comparison limits in Review Workbench [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8e7dae497bd6c84f3d68dfa07b0b16685f1e32b4</id>
+    <title>[deepseek-harness] test(review): check the first edit above both signature limits</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8e7dae497bd6c84f3d68dfa07b0b16685f1e32b4"/>
+    <updated>2026-12-29T06:42:18Z</updated>
+    <published>2026-12-29T06:42:18Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(review): check the first edit above both signature limits&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/db908e3e7ff77f4cdbecb4cb92419cba587517f8</id>
+    <title>[deepseek-harness] fix(message-quotes): make selection action pill unselectable (#11452)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/db908e3e7ff77f4cdbecb4cb92419cba587517f8"/>
+    <updated>2026-12-29T06:39:17Z</updated>
+    <published>2026-12-29T06:39:17Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(message-quotes): make selection action pill unselectable (#11452)&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7dfd409077e2837cf20583a28c0c91526764570b</id>
+    <title>[deepseek-harness] ci: run full checks on readiness without rebuilding on draft conversion</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7dfd409077e2837cf20583a28c0c91526764570b"/>
+    <updated>2026-12-29T06:38:17Z</updated>
+    <published>2026-12-29T06:38:17Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: run full checks on readiness without rebuilding on draft conversion&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/84c8d899062cdf5acbbcf9f4dde8f7e80067137d</id>
+    <title>[deepseek-harness] ci: use 8-vCPU Blacksmith runners for Windows coverage shards</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/84c8d899062cdf5acbbcf9f4dde8f7e80067137d"/>
+    <updated>2026-12-29T06:36:34Z</updated>
+    <published>2026-12-29T06:36:34Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: use 8-vCPU Blacksmith runners for Windows coverage shards&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/4140708e92e3abeefc76f0e9c006058b0d020abf</id>
+    <title>[deepseek-harness] Merge pull request #10456 from deepseek-harness/worktree/pre1-05-shell</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/4140708e92e3abeefc76f0e9c006058b0d020abf"/>
+    <updated>2026-12-29T06:34:50Z</updated>
+    <published>2026-12-29T06:34:50Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10456 from deepseek-harness/worktree/pre1-05-shell
+
+refactor(shell): share the one-shot command lifecycle for Bash and PowerShell [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/eacbec9fbcbaaaa69181aa9904d60beadcbeccf8</id>
+    <title>[deepseek-harness] fix(ci): keep draft verdicts accurate on partial retries</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/eacbec9fbcbaaaa69181aa9904d60beadcbeccf8"/>
+    <updated>2026-12-29T06:24:31Z</updated>
+    <published>2026-12-29T06:24:31Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): keep draft verdicts accurate on partial retries&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/cf28a969b1edb05e834ccc1c5e7ededb9324f94a</id>
+    <title>[deepseek-harness] test(review): cover signature highlighting and comparison limits in R…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/cf28a969b1edb05e834ccc1c5e7ededb9324f94a"/>
+    <updated>2026-12-29T06:24:30Z</updated>
+    <published>2026-12-29T06:24:30Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(review): cover signature highlighting and comparison limits in Review Workbench&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/8fdd87fa5dede8348300150de486fe4fc444293c</id>
+    <title>[deepseek-harness] ci: defer coverage, web snapshots and Windows diagnostics on draft PRs</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/8fdd87fa5dede8348300150de486fe4fc444293c"/>
+    <updated>2026-12-29T06:08:53Z</updated>
+    <published>2026-12-29T06:08:53Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: defer coverage, web snapshots and Windows diagnostics on draft PRs&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepJIT:commit:tag:github.com,2008:Grit::Commit/d5b50f5e517bd06b9f09e0ec0da4a7197fe563b6</id>
@@ -5707,304 +6001,5 @@ bare stylesheet import that does not resolve from the package.&lt;/pre&gt;</cont
     <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #98 from deepseek-harness/release/0.2.5-rc1
 
 release: prepare LibreOffice Kit 0.2.5-rc1&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/42c3c9f669d0f1e925edea6314551d0eed111323</id>
-    <title>[dsh-libreoffice-kit] release: prepare LibreOffice Kit 0.2.5-rc1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/42c3c9f669d0f1e925edea6314551d0eed111323"/>
-    <updated>2026-11-27T07:35:37Z</updated>
-    <published>2026-11-27T07:35:37Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: prepare LibreOffice Kit 0.2.5-rc1&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/fdf525165857e8af17d558b6ad858dbcd4e4b491</id>
-    <title>[dsh-libreoffice-kit] Merge pull request #97 from deepseek-harness/fix/frame-forwarding-no-…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/fdf525165857e8af17d558b6ad858dbcd4e4b491"/>
-    <updated>2026-11-26T09:50:40Z</updated>
-    <published>2026-11-26T09:50:40Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #97 from deepseek-harness/fix/frame-forwarding-no-senders
-
-fix(frame-forwarding): macOS 改用 no-senders 通知检测对端，修复 Mach 引用和权利泄漏&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/1665a8fa31b1e64614d98c73b611ba8aefbf6d26</id>
-    <title>[dsh-libreoffice-kit] fix(frame-forwarding): watch Mach peers through no-senders notices on…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/1665a8fa31b1e64614d98c73b611ba8aefbf6d26"/>
-    <updated>2026-11-26T09:42:01Z</updated>
-    <published>2026-11-26T09:42:01Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): watch Mach peers through no-senders notices on our own ports
-
-transport.cc takes the DSH #8440 change. A dead-name notice carries one more reference to the dead name, which its receiver owns, so a connection that stopped reading with such a notice still queued, as one does after a goodbye, left that reference in the process; a forged notice could also leave a send-once right behind. Each side now hands its peer the single send right to its own receive port and watches that port for MACH_NOTIFY_NO_SENDERS, whose notice carries no port reference; a peer that vanished before the request is found when a receive times out. receive_mach refuses a reply right before any other check and accepts a no-senders notice only from the kernel on a watched connection port. The SDK receipt records the new transport.cc hash.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/8ba60cef9c1e80daf8422ddc97cdd4245a10d62e</id>
-    <title>[dsh-libreoffice-kit] Merge pull request #96 from deepseek-harness/release/0.2.4</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/8ba60cef9c1e80daf8422ddc97cdd4245a10d62e"/>
-    <updated>2026-11-26T08:45:55Z</updated>
-    <published>2026-11-26T08:45:55Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #96 from deepseek-harness/release/0.2.4
-
-release: 准备 LibreOffice Kit 0.2.4（frame-forwarding 协议 v2、Linux x64 / ARM64 原生引擎）&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/77a1c5470bc323be8783877b25190342bc095a1f</id>
-    <title>[dsh-libreoffice-kit] fix(frame-forwarding): release the reference a dead-name notice carries</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/77a1c5470bc323be8783877b25190342bc095a1f"/>
-    <updated>2026-11-26T08:16:04Z</updated>
-    <published>2026-11-26T08:16:04Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): release the reference a dead-name notice carries
-
-transport.cc takes the DSH #8440 fix. A dead-name notice carries one more reference to the dead name, which its receiver owns, but receive_mach only destroyed the message, and destroying it does not release the name the notice carries in a plain field. Every peer that died therefore left a dead name behind for the rest of the process. The receiver now checks the notice&amp;#39;s size, releases that reference, and ignores a notice for a port the connection has already replaced instead of ending the connection. The SDK receipt records the new transport.cc hash.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/5531f6bd1d339e4f0a663c7a5439138ff9f7f9b2</id>
-    <title>[dsh-libreoffice-kit] fix(frame-forwarding): destroy Mach messages that carry unexpected po…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/5531f6bd1d339e4f0a663c7a5439138ff9f7f9b2"/>
-    <updated>2026-11-26T07:13:48Z</updated>
-    <published>2026-11-26T07:13:48Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(frame-forwarding): destroy Mach messages that carry unexpected port rights
-
-Sync transport.cc byte-for-byte with DSH #8440 at f5077b68976. Reject messages carrying an unexpected descriptor or header reply right so mach_msg_destroy releases the rights, and update the SDK source receipt SHA-256.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/71d9a8c0ba092497064273b105e43d2b40349f94</id>
-    <title>[dsh-libreoffice-kit] ci(native): smoke test the staged Linux engines before upload</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/71d9a8c0ba092497064273b105e43d2b40349f94"/>
-    <updated>2026-11-26T07:12:33Z</updated>
-    <published>2026-11-26T07:12:33Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(native): smoke test the staged Linux engines before upload
-
-Exercise a real DOCX conversion with a private profile and an explicit font in both manylinux build containers. A crash, a timeout, or a missing, short or non-PDF output stops the build before it can archive the payload.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/626b3ffc95c3bfeb44c5d8df701d8138a0bc0094</id>
-    <title>[dsh-libreoffice-kit] fix(entry): remove the obsolete file-based native input path</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/626b3ffc95c3bfeb44c5d8df701d8138a0bc0094"/>
-    <updated>2026-11-26T07:10:43Z</updated>
-    <published>2026-11-26T07:10:43Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(entry): remove the obsolete file-based native input path
-
-All native engine pins require the document stdin protocol. Keep version rejection and Linux preview restrictions while removing the unreachable 0.1.x fallback.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/15479451beacbb19d1af19eaaa31a2b655e756ce</id>
-    <title>[dsh-libreoffice-kit] fix(native): flush static Linux ARM64 bridge code without dlsym</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/15479451beacbb19d1af19eaaa31a2b655e756ce"/>
-    <updated>2026-11-26T06:20:15Z</updated>
-    <published>2026-11-26T06:20:15Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): flush static Linux ARM64 bridge code without dlsym
-
-The static helper does not expose libgcc symbols to RTLD_DEFAULT. Select the compiler builtin in the AArch64 UNO bridge so conversion and rendering do not jump through a null cache-flush function. Keep the dynamic Linux and Android/macOS paths unchanged.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/927310fc5ebe6c1ee3e7278025426529cda73a5e</id>
-    <title>[dsh-libreoffice-kit] docs: describe both Linux glibc engines in the 0.2.4 family</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/927310fc5ebe6c1ee3e7278025426529cda73a5e"/>
-    <updated>2026-11-26T04:05:47Z</updated>
-    <published>2026-11-26T04:05:47Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs: describe both Linux glibc engines in the 0.2.4 family&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/06768d1952237c2f68427b81538913586eb5a3f3</id>
-    <title>[dsh-libreoffice-kit] release: declare the Linux glibc engines for 0.2.4</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/06768d1952237c2f68427b81538913586eb5a3f3"/>
-    <updated>2026-11-26T04:04:37Z</updated>
-    <published>2026-11-26T04:04:37Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: declare the Linux glibc engines for 0.2.4&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/c70ab48bdbe095b038142fb6b686b77c7561f4d9</id>
-    <title>[dsh-libreoffice-kit] feat(packaging): declare linux-x64-glibc and install WASM only on req…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/c70ab48bdbe095b038142fb6b686b77c7561f4d9"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(packaging): declare linux-x64-glibc and install WASM only on request
-
-- The adapter depends on @deepseek-ai/libreoffice-kit-linux-x64-glibc,
-  which npm and pnpm select by os, cpu and libc.
-- WASM is no longer an adapter dependency, so a normal installation
-  downloads at most one engine. Without a usable native engine the adapter
-  names the exact WASM package to install; the WASM manifest no longer
-  restricts os, so an explicit installation needs no --force.
-- Linux engines convert and render only: discoverRuntime().nativePreview
-  is false and openDocument() rejects them; release tooling uses the same
-  rule for preview evidence.
-- Hosted builds compile Linux targets in a pinned manylinux_2_28
-  container. Candidates import SDK prebuilds only for SDK platforms, and
-  Linux x64 qualification records separate native and WASM receipts.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/b0b35a3648ab3d8e2d717e943a1d3d49d9c81e01</id>
-    <title>[dsh-libreoffice-kit] fix(native): build and stage the static Linux engine</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/b0b35a3648ab3d8e2d717e943a1d3d49d9c81e01"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): build and stage the static Linux engine
-
-The linux-x64-glibc recipe had never completed. Core patches 0093-0101 fix
-the static GCC build: lpsolve&amp;#39;s static script expands the bundled COLAMD,
-PDFium compiles with the main toolchain instead of whatever Clang the host
-provides, the Graphite header stays behind HAVE_FEATURE_SKIA, svidl&amp;#39;s weak
-type definitions repeat extern, fontconfig and libxml2 link statically with
-their thread and module libraries, the GCC C++ runtime links statically,
-and VCL and the Sfx application initialize on the calling thread as on
-macOS and Windows. Where the SDK has no shared-texture transport, the
-engine links a frame-forwarding implementation that reports it unavailable.
-
-Linux staging now rejects ELF files that still need libstdc++.so.6 or
-libgcc_s.so.1 and drops the unused oosplash launcher.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/7061f003702ae032891154acfecb7c1799d5f747</id>
-    <title>[dsh-libreoffice-kit] ci(native): read Linux build packages from the AlmaLinux CDN</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/7061f003702ae032891154acfecb7c1799d5f747"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(native): read Linux build packages from the AlmaLinux CDN
-
-The linux-x64-glibc container job held dnf silently for 18 minutes until
-cancellation while the same step finished in 34 seconds on arm64. Every
-package the job installs comes from AlmaLinux BaseOS, AppStream or
-PowerTools, so read them from repo.almalinux.org without EPEL&amp;#39;s Fedora
-metalink mirrors, retry a stalled install up to three times, and bound the
-step at 20 minutes.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b</id>
-    <title>[dsh-libreoffice-kit] fix(native): apply configured font substitutions on Linux</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/6cc97ad56bfa3122f55b974eba4ef2e9e7cf2b9b"/>
-    <updated>2026-11-26T04:02:17Z</updated>
-    <published>2026-11-26T04:02:17Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(native): apply configured font substitutions on Linux
-
-On Unix VCL asks Fontconfig&amp;#39;s pre-match substitution before its own
-substitution table, and the Linux helper&amp;#39;s empty fonts.conf let Fontconfig
-choose any loaded face for a missing family. The adapter now writes one
-alias per missing family into the profile&amp;#39;s fonts.conf, accepting the
-selected substitute with the requested family&amp;#39;s binding; the helper keeps
-that file and still excludes host font directories.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3f5cb21f502d5bba1869da55d38958ecab32499e</id>
-    <title>[dsh-node-addon-require-builtin] release: 0.1.10</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3f5cb21f502d5bba1869da55d38958ecab32499e"/>
-    <updated>2026-11-19T15:43:14Z</updated>
-    <published>2026-11-19T15:43:14Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: 0.1.10&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824</id>
-    <title>[dsh-node-addon-require-builtin] Merge pull request #33 from deepseek-harness/feat/electron-44.11.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/509ef1f1640590bcdf8b1a4993f0a493a7e2a824"/>
-    <updated>2026-11-19T15:42:05Z</updated>
-    <published>2026-11-19T15:42:05Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #33 from deepseek-harness/feat/electron-44.11.5
-
-Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-node-addon-require-builtin:commit:tag:github.com,2008:Grit::Commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db</id>
-    <title>[dsh-node-addon-require-builtin] Support Electron 44.11.5 runtime fingerprint</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-node-addon-require-builtin/commit/3b095622483e5b3e4c9983a30fb59a74cf29e1db"/>
-    <updated>2026-11-19T15:24:38Z</updated>
-    <published>2026-11-19T15:24:38Z</published>
-    <author><name>imccyu</name></author>
-    <category term="dsh-node-addon-require-builtin"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Support Electron 44.11.5 runtime fingerprint&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:DeepEP:commit:tag:github.com,2008:Grit::Commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba</id>
-    <title>[DeepEP] Pack channel tail signals by runtime rank count (fix v2.5 hybrid disp…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepEP/commit/f04a24252c92d6ba25fc7a1a34a97a8fd93ae2ba"/>
-    <updated>2026-10-26T03:41:49Z</updated>
-    <published>2026-10-26T03:41:49Z</published>
-    <category term="DeepEP"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Pack channel tail signals by runtime rank count (fix v2.5 hybrid dispatch regression)
-
-The v2.5 refactor (#763) replaced the hand-laid tail-signal buffers with
-static 2D arrays:
-
-    int64_t scaleout_channel_signaled_tail[kNumMaxChannels][kNumMaxRanks];
-    int     channel_scaleup_tail          [kNumMaxChannels][kNumMaxRanks];
-
-Indexing them as [channel][rank] uses the compile-time inner dimension
-(kNumMaxRanks = 1024) as the row stride, so consecutive channels&amp;#39; tail
-signals are kNumMaxRanks apart -- 8 KiB for the int64 scaleout tail. With a
-small runtime rank count (e.g. EP16 -&amp;gt; num_scaleout_ranks = 2) the counters
-end up spread 8 KiB apart.
-
-That stride reaches the wire unchanged (red_add_rel computes ptr - lsa_base,
-ncclGin carries it as a window offset, and GDAKI places it into the raddr of
-the ATOMIC_FA WQE), and the responder NIC&amp;#39;s sustained atomic rate collapses
-as the per-counter stride grows. The forward warp&amp;#39;s tail-wait (fwdwait)
-balloons ~2.5x and hybrid inter-node dispatch time roughly doubles. It is a
-NIC atomic-rate / address problem, not a bandwidth problem; raising num_sms
-does not help.
-
-Pack both tail arrays densely by the runtime rank count, matching the
-pre-#763 (v2.1.0) layout and the indexing idiom already used by
-get_scaleout_rank_count_ptr. Measured on B300 + NCCL 2.32.3, EP16 hybrid,
-num_sms=32, TC162 (token 1024-&amp;gt;16384):
-
-  dispatch time 408/718/1080/2068/3872 us -&amp;gt; 187/299/464/777/1426 us
-                (~2.2x - 2.7x faster, back on par with v2.1.0)
-  combine  time improves ~1.07x - 1.53x
-
-The max flat index (kNumMaxChannels * num_scaleout_ranks) stays within the
-kNumMaxChannels * kNumMaxRanks backing storage since num_scaleout_ranks and
-num_scaleup_ranks are both &amp;lt;= kNumMaxRanks.&lt;/pre&gt;</content>
   </entry>
 </feed>
