@@ -5,9 +5,241 @@
   <subtitle>github.com/deepseek-ai 全部 44 个仓库的提交、发布与 tag</subtitle>
   <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai"/>
   <link rel="self" type="application/atom+xml" href="https://mlkgrnt.github.io/deepseek-ai-watch/feed.xml"/>
-  <updated>2026-12-31T08:36:52Z</updated>
+  <updated>2027-01-01T09:59:37Z</updated>
   <author><name>deepseek-ai watch</name></author>
   <generator uri="https://github.com/mlkgrnt/deepseek-ai-watch">deepseek-ai-watch</generator>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.4.1-alpha.2</id>
+    <title>[deepseek-harness] v0.4.1-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"/>
+    <updated>2027-01-01T09:59:37Z</updated>
+    <published>2027-01-01T09:59:37Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="release"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11653"&gt;#11653&lt;/a&gt; from deepseek-harness/worktree-release-vend…&lt;/p&gt;
+
+&lt;p&gt;…or-0.4.1-alpha.2&lt;/p&gt;
+
+&lt;p&gt;release(vendor): prepare cordis 4.3.1-alpha.3 family for DSH 0.4.1-alpha.2&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.4.1-alpha.2</id>
+    <title>[deepseek-harness] v0.4.1-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"/>
+    <updated>2027-01-01T09:59:37Z</updated>
+    <published>2027-01-01T09:59:37Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="tag"/>
+    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/11653"&gt;#11653&lt;/a&gt; from deepseek-harness/worktree-release-vend…&lt;/p&gt;
+
+&lt;p&gt;…or-0.4.1-alpha.2&lt;/p&gt;
+
+&lt;p&gt;release(vendor): prepare cordis 4.3.1-alpha.3 family for DSH 0.4.1-alpha.2&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/361c7c02f1cdfd9afb63042cbbdf7f909d127754</id>
+    <title>[deepseek-harness] Merge pull request #11653 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/361c7c02f1cdfd9afb63042cbbdf7f909d127754"/>
+    <updated>2027-01-01T09:17:34Z</updated>
+    <published>2027-01-01T09:17:34Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11653 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.2
+
+release(vendor): prepare cordis 4.3.1-alpha.3 family for DSH 0.4.1-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b289297da2df460e6e1b45792f5d8c181eb67083</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.3.1-alpha.3, cosmokit 1.11.1-alpha.3, eleme…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b289297da2df460e6e1b45792f5d8c181eb67083"/>
+    <updated>2027-01-01T09:14:52Z</updated>
+    <published>2027-01-01T09:14:52Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.3.1-alpha.3, cosmokit 1.11.1-alpha.3, element 0.4.1-alpha.3, fetch-file 1.1.1-alpha.3, group 1.3.1-alpha.3, hmr 1.3.1-alpha.3, http 1.7.1-alpha.3, im/adapter-lark 4.1.1-alpha.3, im/adapter-qq 4.1.1-alpha.3, im/adapter-telegram 4.1.1-alpha.3, im/core 5.1.1-alpha.3, im/element 4.1.1-alpha.3, im/markdown 4.1.1-alpha.3, include 1.3.1-alpha.3, loader 1.3.1-alpha.3, logger-console 1.3.1-alpha.3, schemastery 3.21.1-alpha.3, timer 1.4.1-alpha.3&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/b0af707544198ee7bad16453f6399c3ecc46aa38</id>
+    <title>[deepseek-harness] Merge pull request #11642 from deepseek-harness/refactor/cordis-fiber</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/b0af707544198ee7bad16453f6399c3ecc46aa38"/>
+    <updated>2027-01-01T09:11:32Z</updated>
+    <published>2027-01-01T09:11:32Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11642 from deepseek-harness/refactor/cordis-fiber
+
+chore(cordis): sync Fiber dependency tracking and setInject with cordiverse/cordis#467&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/f3ac1ba15d61e9cd9a724a33a7bcea4fdd6bfb64</id>
+    <title>[deepseek-harness] fix(cordis): check staged bindings before startup and in-place updates</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/f3ac1ba15d61e9cd9a724a33a7bcea4fdd6bfb64"/>
+    <updated>2027-01-01T08:59:29Z</updated>
+    <published>2027-01-01T08:59:29Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cordis): check staged bindings before startup and in-place updates&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ca741a8c8895de3062e1e553e30ed40792f61b8d</id>
+    <title>[deepseek-harness] chore(cordis): sync Fiber dependency tracking and setInject with cord…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ca741a8c8895de3062e1e553e30ed40792f61b8d"/>
+    <updated>2027-01-01T08:59:29Z</updated>
+    <published>2027-01-01T08:59:29Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(cordis): sync Fiber dependency tracking and setInject with cordiverse/cordis#467&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/2e33fb9870632ff95b06a88d16d1fbbe08999027</id>
+    <title>[deepseek-harness] docs(cordis): clarify upstream sources for the Fiber sync</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/2e33fb9870632ff95b06a88d16d1fbbe08999027"/>
+    <updated>2027-01-01T08:59:29Z</updated>
+    <published>2027-01-01T08:59:29Z</published>
+    <author><name>shigma</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(cordis): clarify upstream sources for the Fiber sync&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/1ab81a665f146a1a0cf5152e31d460cbacbb3f40</id>
+    <title>[deepseek-harness] Merge pull request #11651 from deepseek-harness/fix/web-e2e-snapshot-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/1ab81a665f146a1a0cf5152e31d460cbacbb3f40"/>
+    <updated>2027-01-01T08:59:26Z</updated>
+    <published>2027-01-01T08:59:26Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11651 from deepseek-harness/fix/web-e2e-snapshot-clock-year
+
+test(web): pin fixture clocks for fixed-day web snapshots&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/546fab7ccad01db248155d7006ab7c94e0922046</id>
+    <title>[deepseek-harness] test(web): pin fixture clocks for fixed-day web snapshots</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/546fab7ccad01db248155d7006ab7c94e0922046"/>
+    <updated>2027-01-01T07:12:29Z</updated>
+    <published>2027-01-01T07:12:29Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(web): pin fixture clocks for fixed-day web snapshots&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/be0843a3f4682646c75474f869617b1ba6100d31</id>
+    <title>[deepseek-harness] Merge pull request #11639 from deepseek-harness/worktree-release-dsh-…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/be0843a3f4682646c75474f869617b1ba6100d31"/>
+    <updated>2026-12-31T10:32:29Z</updated>
+    <published>2026-12-31T10:32:29Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11639 from deepseek-harness/worktree-release-dsh-0.4.1-alpha.2
+
+release(dsh): 0.4.1-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/23aeff74400f6f4b8c1939fc8cb26df57c036c2e</id>
+    <title>[deepseek-harness] release(dsh): 0.4.1-alpha.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/23aeff74400f6f4b8c1939fc8cb26df57c036c2e"/>
+    <updated>2026-12-31T10:02:54Z</updated>
+    <published>2026-12-31T10:02:54Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.4.1-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/9eb6684069b50c1995533903459e53b80ebd9888</id>
+    <title>[deepseek-harness] Merge pull request #11636 from deepseek-harness/worktree-release-vend…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/9eb6684069b50c1995533903459e53b80ebd9888"/>
+    <updated>2026-12-31T09:58:38Z</updated>
+    <published>2026-12-31T09:58:38Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11636 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.2
+
+release(vendor): prepare cordis 4.3.1-alpha.2 family for DSH 0.4.1-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c05077b03a008ac7924f266682a5bbfe6da07062</id>
+    <title>[deepseek-harness] release(vendor): cordis 4.3.1-alpha.2, cosmokit 1.11.1-alpha.2, eleme…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c05077b03a008ac7924f266682a5bbfe6da07062"/>
+    <updated>2026-12-31T09:56:43Z</updated>
+    <published>2026-12-31T09:56:43Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.3.1-alpha.2, cosmokit 1.11.1-alpha.2, element 0.4.1-alpha.2, fetch-file 1.1.1-alpha.2, group 1.3.1-alpha.2, hmr 1.3.1-alpha.2, http 1.7.1-alpha.2, im/adapter-lark 4.1.1-alpha.2, im/adapter-qq 4.1.1-alpha.2, im/adapter-telegram 4.1.1-alpha.2, im/core 5.1.1-alpha.2, im/element 4.1.1-alpha.2, im/markdown 4.1.1-alpha.2, include 1.3.1-alpha.2, loader 1.3.1-alpha.2, logger-console 1.3.1-alpha.2, schemastery 3.21.1-alpha.2, timer 1.4.1-alpha.2&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ee48974b9412b3823ec9ae62a2241d3dbfe6f26e</id>
+    <title>[deepseek-harness] Merge pull request #11638 from deepseek-harness/fix/cua-windows-ctx-use</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ee48974b9412b3823ec9ae62a2241d3dbfe6f26e"/>
+    <updated>2026-12-31T09:56:28Z</updated>
+    <published>2026-12-31T09:56:28Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11638 from deepseek-harness/fix/cua-windows-ctx-use
+
+fix(cua-windows): replace deprecated ctx.plugin() with ctx.use()&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/a20b69bc9fca08c0efb9bd8bb2f53e19b9d614ec</id>
+    <title>[deepseek-harness] fix(cua-windows): replace deprecated ctx.plugin() with ctx.use()</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/a20b69bc9fca08c0efb9bd8bb2f53e19b9d614ec"/>
+    <updated>2026-12-31T09:48:34Z</updated>
+    <published>2026-12-31T09:48:34Z</published>
+    <author><name>imccyu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(cua-windows): replace deprecated ctx.plugin() with ctx.use()&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/32d83572e16b23718ae09345ae699073f7525bcc</id>
+    <title>[deepseek-harness] Merge pull request #11343 from deepseek-harness/fix/windows-cua-activate</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/32d83572e16b23718ae09345ae699073f7525bcc"/>
+    <updated>2026-12-31T09:07:50Z</updated>
+    <published>2026-12-31T09:07:50Z</published>
+    <author><name>CreatixChu</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11343 from deepseek-harness/fix/windows-cua-activate
+
+fix(cua-windows): 还原并确认目标窗口已在前台，改善跨虚拟桌面激活&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/7ca54167fc6f4c720cfe231c8c40bec666277c4b</id>
+    <title>[deepseek-harness] Merge pull request #11635 from deepseek-harness/ci/internal-canary</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/7ca54167fc6f4c720cfe231c8c40bec666277c4b"/>
+    <updated>2026-12-31T09:01:34Z</updated>
+    <published>2026-12-31T09:01:34Z</published>
+    <author><name>tianyicui</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11635 from deepseek-harness/ci/internal-canary
+
+ci: add non-blocking internal container Linux canary workflow [no-product-change]&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/442936e1884b0915d2d68ea3cd3b4202f095d90e</id>
+    <title>[deepseek-harness] ci: add non-blocking internal container Linux canary workflow</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/442936e1884b0915d2d68ea3cd3b4202f095d90e"/>
+    <updated>2026-12-31T08:43:45Z</updated>
+    <published>2026-12-31T08:43:45Z</published>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci: add non-blocking internal container Linux canary workflow&lt;/pre&gt;</content>
+  </entry>
   <entry>
     <id>urn:deepseek-ai-watch:3FS:commit:tag:github.com,2008:Grit::Commit/660f87dc04147f917dbcef58a751c99190271ff4</id>
     <title>[3FS] fix(common): fix DownwardBytes move-assignment leak and null memcpy U…</title>
@@ -24,6 +256,89 @@ Call reset() before overwriting data_ in DownwardBytes::operator=(DownwardBytes 
 Guard zero-length append() in both DownwardBytes and DownwardBytes&amp;lt;UserBufferAllocator&amp;gt; to avoid null-pointer std::memcpy and null-pointer offset UB (e.g. when serializing empty std::string_view via serde::Out), skip Allocator::allocate(0) and zero-length std::memcpy in copy construction/assignment, and guard Allocator::deallocate(data_, capacity_) with if (data_) in reserve().
 
 Signed-off-by: Yulin Hong &amp;lt;2126419009@qq.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5c272bfa052c5db164bc0886a9c7dffe72121a05</id>
+    <title>[deepseek-harness] Merge pull request #11457 from deepseek-harness/feat/sidebar-code-edit</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5c272bfa052c5db164bc0886a9c7dffe72121a05"/>
+    <updated>2026-12-31T07:11:07Z</updated>
+    <published>2026-12-31T07:11:07Z</published>
+    <author><name>yudshj</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #11457 from deepseek-harness/feat/sidebar-code-edit
+
+feat(web): 侧栏 UTF-8 代码文件支持原地编辑&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/3efea1b5ceffec409a75f79bc2290aee2be53dad</id>
+    <title>[deepseek-harness] fix(client): show job descriptions in the stop-and-archive dialog and…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/3efea1b5ceffec409a75f79bc2290aee2be53dad"/>
+    <updated>2026-12-31T06:58:28Z</updated>
+    <published>2026-12-31T06:58:28Z</published>
+    <author><name>turtle2099</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(client): show job descriptions in the stop-and-archive dialog and keep its actions in view (#10767)
+
+* fix(client): keep the stop-and-archive dialog&amp;#39;s actions in view
+
+The dialog lists a background job by its whole command. A long command
+made the card taller than the window, which put Cancel and Stop and
+archive outside it.
+
+The card now stays inside the modal layer and its content scrolls above
+the actions. The pending and failure lines stay at the foot of the
+scrolled content.
+
+Fixes #10762
+
+Co-authored-by: Xingchen Liu &amp;lt;4177403+lxc902@users.noreply.github.com&amp;gt;
+Co-authored-by: Tuyixiang &amp;lt;34904872+Tuyixiang@users.noreply.github.com&amp;gt;
+
+* test(web): require the dialog&amp;#39;s last line to clear its pinned lines
+
+`assertDialogActionsStayInView` compared the scrolled last line with the
+actions only, so a line hidden behind the opaque failure line passed.
+The last line must sit inside the card, above every pinned line and the
+actions.
+
+Refs #10762
+
+Co-authored-by: Xingchen Liu &amp;lt;4177403+lxc902@users.noreply.github.com&amp;gt;
+Co-authored-by: Tuyixiang &amp;lt;34904872+Tuyixiang@users.noreply.github.com&amp;gt;
+
+* fix(jobs): list a job by its description in the stop-and-archive dialog
+
+The dialog that asks before archiving a Session with running work listed
+each background job by its label, which is the whole command for a Bash
+or PowerShell job. The job family of the archive admission reports a
+job&amp;#39;s description, and its label when the job has none, as the Session
+panel does.
+
+Refs #10762
+
+Co-authored-by: Xingchen Liu &amp;lt;4177403+lxc902@users.noreply.github.com&amp;gt;
+Co-authored-by: Tuyixiang &amp;lt;34904872+Tuyixiang@users.noreply.github.com&amp;gt;
+
+---------
+
+Co-authored-by: Turtle &amp;lt;turtle1999@deepseek.com&amp;gt;
+Co-authored-by: Xingchen Liu &amp;lt;4177403+lxc902@users.noreply.github.com&amp;gt;
+Co-authored-by: Tuyixiang &amp;lt;34904872+Tuyixiang@users.noreply.github.com&amp;gt;&lt;/pre&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/107f742e8dea205924839f7ee9061141e06d4bf5</id>
+    <title>[deepseek-harness] Merge pull request #10903 from deepseek-harness/thysrael/explicit-hos…</title>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/107f742e8dea205924839f7ee9061141e06d4bf5"/>
+    <updated>2026-12-31T06:55:25Z</updated>
+    <published>2026-12-31T06:55:25Z</published>
+    <author><name>heiyan-2020</name></author>
+    <category term="deepseek-harness"/>
+    <category term="commit"/>
+    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #10903 from deepseek-harness/thysrael/explicit-hostid-remote-media-images
+
+[no-product-changes] feat(media): proxy remote chat and Markdown images via explicit hostId&lt;/pre&gt;</content>
   </entry>
   <entry>
     <id>urn:deepseek-ai-watch:DeepJIT:commit:tag:github.com,2008:Grit::Commit/da3996ba528cfb51d435229ba020d3d74aac65e9</id>
@@ -5193,454 +5508,5 @@ Co-authored-by: LegGasai &amp;lt;jyc132780208@sina.com&amp;gt;&lt;/pre&gt;</cont
     <category term="deepseek-harness"/>
     <category term="commit"/>
     <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(llm-pi-ai): upgrade the adapter and OAR runtime to pi-ai 1.8.0&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/5b3f545a85489a55a2c78bb495ce0ae2fc1e7f9b</id>
-    <title>[deepseek-harness] Merge pull request #9874 from deepseek-harness/fix/macos-ax-hover-rec…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/5b3f545a85489a55a2c78bb495ce0ae2fc1e7f9b"/>
-    <updated>2026-12-04T10:07:36Z</updated>
-    <published>2026-12-04T10:07:36Z</published>
-    <author><name>CreatixChu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9874 from deepseek-harness/fix/macos-ax-hover-recovery
-
-fix(cua-macos): recover Safari accessibility hover lookups&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/c38c634630482af4bf8f354f8edbda70bff3f70f</id>
-    <title>[deepseek-harness] Merge pull request #9873 from deepseek-harness/feat/nightly-publish-e…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/c38c634630482af4bf8f354f8edbda70bff3f70f"/>
-    <updated>2026-12-04T09:43:15Z</updated>
-    <published>2026-12-04T09:43:15Z</published>
-    <author><name>winewill</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9873 from deepseek-harness/feat/nightly-publish-environment
-
-feat(desktop): automate production nightly-only publication&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/303e0f590b9cf51a4718c4c46566d7437d5da6c3</id>
-    <title>[deepseek-harness] Merge pull request #9869 from deepseek-harness/feat/desktop-develop-d…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/303e0f590b9cf51a4718c4c46566d7437d5da6c3"/>
-    <updated>2026-12-04T09:40:09Z</updated>
-    <published>2026-12-04T09:40:09Z</published>
-    <author><name>winewill</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9869 from deepseek-harness/feat/desktop-develop-default
-
-feat(desktop): default develop packages to the development feed&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/98cea9223f942d0dac14e19a7151da860207d169</id>
-    <title>[FlashMLA] Fix the Ascend sparse prefill when topk_length is 0 (#258)</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/FlashMLA/commit/98cea9223f942d0dac14e19a7151da860207d169"/>
-    <updated>2026-12-02T08:27:57Z</updated>
-    <published>2026-12-02T08:27:57Z</published>
-    <author><name>interestingLSY</name></author>
-    <category term="FlashMLA"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Fix the Ascend sparse prefill when topk_length is 0 (#258)&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/68f0edbe7f273b2465303b014a5b763b0d3643df</id>
-    <title>[DeepInfer] fix: disable NPU task queue during initialization</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/68f0edbe7f273b2465303b014a5b763b0d3643df"/>
-    <updated>2026-12-02T03:25:51Z</updated>
-    <published>2026-12-02T03:25:51Z</published>
-    <author><name>hkeee21</name></author>
-    <category term="DeepInfer"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix: disable NPU task queue during initialization&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:DeepInfer:commit:tag:github.com,2008:Grit::Commit/700814822b63fd04b73146b7deb346380cd90351</id>
-    <title>[DeepInfer] update: inference runtime, dependencies and docs</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351"/>
-    <updated>2026-12-01T11:09:44Z</updated>
-    <published>2026-12-01T11:09:44Z</published>
-    <author><name>hkeee21</name></author>
-    <category term="DeepInfer"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;update: inference runtime, dependencies and docs
-
-Update NVIDIA and Ascend inference paths and public dependencies.
-Refresh benchmarks, decode PPL baselines and deployment documentation,
-including off-peak revenue figures.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:release:tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5</id>
-    <title>[dsh-libreoffice-kit] LibreOffice Kit 0.2.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.5"/>
-    <updated>2026-12-01T06:44:50Z</updated>
-    <published>2026-12-01T06:44:50Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="release"/>
-    <content type="html">&lt;p&gt;LibreOffice Kit 0.2.5 Node API. The engines remain the published 0.2.4 packages.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:tag:tag:github.com,2008:Repository/1397177100/libreoffice-kit-v0.2.5</id>
-    <title>[dsh-libreoffice-kit] LibreOffice Kit 0.2.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.5"/>
-    <updated>2026-12-01T06:44:50Z</updated>
-    <published>2026-12-01T06:44:50Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="tag"/>
-    <content type="html">&lt;p&gt;Merge pull request #102 from deepseek-harness/release/0.2.5&lt;/p&gt;
-
-&lt;p&gt;release: 准备 LibreOffice Kit 0.2.5（沿用已发布的 0.2.4 引擎，不重编）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/103dba4b8ac104f1fed096b6adc534057419f56a</id>
-    <title>[dsh-libreoffice-kit] Merge pull request #102 from deepseek-harness/release/0.2.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/103dba4b8ac104f1fed096b6adc534057419f56a"/>
-    <updated>2026-12-01T05:06:16Z</updated>
-    <published>2026-12-01T05:06:16Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #102 from deepseek-harness/release/0.2.5
-
-release: 准备 LibreOffice Kit 0.2.5（沿用已发布的 0.2.4 引擎，不重编）&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/4ad615d8354282d27d359ef36caa53985ecd2d90</id>
-    <title>[dsh-libreoffice-kit] release: prepare LibreOffice Kit 0.2.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/4ad615d8354282d27d359ef36caa53985ecd2d90"/>
-    <updated>2026-12-01T02:38:31Z</updated>
-    <published>2026-12-01T02:38:31Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release: prepare LibreOffice Kit 0.2.5
-
-The Node API becomes 0.2.5 and keeps the published 0.2.4 engines: no engine
-source changed since the 0.2.4 tag, so rebuilding them would only restamp the
-manifests. ENGINE_VERSION reports the API version while ENGINE_VERSIONS pins
-the retained platforms, and retained-engines.json records each published
-archive by registry URL, integrity, size and installation identity.
-
-`release:pack` therefore attaches the Node API alone and records the engines as
-existing npm dependencies, so publication stages one new package and existing
-installations keep the engine bytes they already downloaded.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/65ff28a832beb4be9294c4df3091eb01f5ff10d6</id>
-    <title>[dsh-libreoffice-kit] Merge pull request #101 from deepseek-harness/fix/windows-render-dead…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/65ff28a832beb4be9294c4df3091eb01f5ff10d6"/>
-    <updated>2026-12-01T02:25:22Z</updated>
-    <published>2026-12-01T02:25:22Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #101 from deepseek-harness/fix/windows-render-deadlock
-
-fix(entry): Windows 渲染 helper 先退出、后送达错误响应时仍排空管道，修复永久死锁&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:dsh-libreoffice-kit:commit:tag:github.com,2008:Grit::Commit/e0840980715b68f90a0b0e3c64be8fc715ceb20f</id>
-    <title>[dsh-libreoffice-kit] fix(entry): drain Windows render helpers that exit before their error…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/dsh-libreoffice-kit/commit/e0840980715b68f90a0b0e3c64be8fc715ceb20f"/>
-    <updated>2026-11-30T14:14:06Z</updated>
-    <published>2026-11-30T14:14:06Z</published>
-    <author><name>yudshj</name></author>
-    <category term="dsh-libreoffice-kit"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(entry): drain Windows render helpers that exit before their error response
-
-On Windows the render helper can exit before the 5 ms PeekNamedPipe poll reads
-its {&amp;quot;ok&amp;quot;:false} line. The exit-time resume() then lands on an already flowing
-stream; the renderer rejects, readline.close() pauses stdout, and the next poll
-pushes EOF into a paused stream that never emits &amp;#39;end&amp;#39;. finished(), the helper
-&amp;#39;close&amp;#39; and the renderer&amp;#39;s final `await closed` then never settle: the
-ConversionError is lost, the converter stays busy, and timeoutMs cannot fire.
-
-- windowsPipes(): call read(0) after push(null), as Node&amp;#39;s own pipe sockets do
-  at EOF, so a reader that paused with an empty buffer still ends.
-- renderImagesWithNative(): resume stdout after closing readline, so output that
-  follows a rejected response is discarded and the helper drains on every
-  platform.&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:release:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.3</id>
-    <title>[deepseek-harness] v0.2.3-alpha.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"/>
-    <updated>2026-11-28T13:16:16Z</updated>
-    <published>2026-11-28T13:16:16Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="release"/>
-    <content type="html">&lt;p&gt;&lt;a href="#cn-v0.2.3-alpha.3"&gt;中文&lt;/a&gt; | &lt;a href="#en-v0.2.3-alpha.3"&gt;English&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="user-content-cn-v0.2.3-alpha.3"&gt;新增功能&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;添加语音输入 DeepSeek 云端识别能力。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std-microblock/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std-microblock"&gt;@std-microblock&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;插件管理页新增「连接器」标签，可管理官方连接器、添加和测试自定义 MCP 服务器；官方连接器也可从推荐卡片安装。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ZiyaZhang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ZiyaZhang"&gt;@ZiyaZhang&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;体验优化&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;对话和轨迹按来源显示系统指令更新，轨迹还可查看当时生效的提示词和工具增删。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;完善子智能体的对话输入支持度，支持切换模型和选择图片附件，发送与停止入口与主会话保持一致。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;工作区文件树可展开指向工作区外的目录链接并浏览其中的文件，写入权限不变。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;启用工作树支持后，以链接的 Git 工作树为根目录的会话可以在工作区写入模式下暂存并提交更改。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;集中审阅 GitHub PR 和 GitLab 合并请求，支持暂存、还原本地文件和查看其他工作树的改动。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;统一交付、模型重试与工具行的显示和查看入口，可从重试记录直接打开对应请求的轨迹。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;优化会话视图 PTC 的交互形式。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;实验性时间线可显示更完整的报告摘要，点开卡片即可查看子报告；暂停或继续时会提示是否在等待确认。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;可开启待办提醒：任务清单仍有未完成项且连续多条助手消息未更新清单时，提醒智能体核对进度；默认关闭。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;可从会话标题的「更多」菜单直接复制当前会话 ID。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/tianyicui/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/tianyicui"&gt;@tianyicui&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;macOS 桌面应用全屏时侧栏使用不透明背景，窗口模式保留毛玻璃效果。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;可在对话中用 &lt;code&gt;@&lt;/code&gt; 查找并引用已安装的插件，让智能体获知插件的版本、安装位置和启用状态。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;手动刷新插件列表时，刷新按钮会显示已检查更新的插件数量和总数。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;通用设置按用途分组；模型设置支持拖动排序，并可直接更换或清除 API 密钥。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;问题修复&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;修复步骤开始前非预期异常可能导致待处理消息丢失的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/liukx0205/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/liukx0205"&gt;@liukx0205&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复智能体思考下一步时工作步骤未显示已完成操作的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复智能体正常等待子智能体、后台任务或用户回答时误触发重复工具调用提醒的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复工具请求低于当前沙箱权限时被拒绝的问题：调用沿用当前权限，请求更高权限仍需审批。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复会话持续输出时，统计和上下文用量面板偏离的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复查看子智能体会话时侧栏丢失选中状态的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复部分 Linux 环境中 CLI 输出版本号后偶发卡住导致 SDK 启动预检超时的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复远程 MCP 的流式 HTTP 会话失效后工具持续不可用的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复系统时间读数未标记为系统提醒的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;发送消息、搜索工作区文件等操作失败时返回包含具体原因的错误信息 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复插件更新因构建脚本被拦截而无法继续的问题，可在更新对话框中批准相关脚本并重试。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复从源码启动 Web 时扫码登录停在登录页的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EricMoin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EricMoin"&gt;@EricMoin&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复通过 npm 安装 DSH 时重复安装 Zod 的问题，减少安装占用的磁盘空间。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复插件页失败提示中按钮文字溢出和错误重复的问题，并避免插件开关在操作后短暂回到可点击的旧状态。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复从会话标题打开菜单时，侧栏行误显示操作按钮并截断标题的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/lsdsjy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/lsdsjy"&gt;@lsdsjy&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/winewill/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/winewill"&gt;@winewill&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复手动排序时本页新建的分支会话落到列表底部的问题，分支会话会排在来源会话上方。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复对话中的气泡和连续预览图片间距，以及宽表格左侧空白和滚动条错位问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复实验性统计视图加载较早轮次时阅读位置跳动的问题，统计偏好会在浏览器内保留。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复 pi-ai 将无效工具参数误判为不可重试错误的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复仅使用 DeepSeek 账号重新登录时，新会话的默认模型和推理强度被重置的问题。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;修复 LiveShare 分享者在桌面端无法登录的问题；分享断线后，只要链接仍有效，就能用原链接重连。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;其他变更&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;文件编辑模式切换为 &lt;code&gt;apply_patch&lt;/code&gt; 工具。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sjw1231/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sjw1231"&gt;@sjw1231&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Web 和桌面客户端升级至 React 19，开发者需适配相关依赖及类型变化。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Web 插件支持按包启用实验性 JavaScript 与样式隔离，开发者需更新依赖旧插槽 DOM 层级的选择器，并适配全局 Hook 的变化。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整依赖 ui-slots/ui-primitives/ui-dockkit 为插件包，并支持包内分片加载，开发者需关注适配指南。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Computer Use 可区分已安装和运行中的应用、请求启动新实例并按需读取界面变化；完善跨会话授权和权限提示。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/huoyaoyuan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/huoyaoyuan"&gt;@huoyaoyuan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整同名插件的加载规则：按 Bundle 配置声明的依赖路径加载，不再因插件引入同名包导致启动失败。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 pi-ai 模型提供商配置，部署方可追加模型路由而不覆盖用户的配置，模型设置会同时列出两者。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 SDK 默认组合，提供宿主检查工具 &lt;code&gt;cordis_inspect&lt;/code&gt;，并支持连接已配置或由插件注册的 MCP 服务器；&lt;code&gt;sdk-minimal&lt;/code&gt; 不变。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sjw1231/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sjw1231"&gt;@sjw1231&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 OpenTelemetry 上报配置，支持按批发送。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整插件开发指引：用户等待或持续关注耗时操作时，界面需显示进度条。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整文件系统 API，新增 &lt;code&gt;writeBytes&lt;/code&gt;，支持在本地、沙箱及 SSH 环境中原样写入字节。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 Office 工具命名为 &lt;code&gt;document_*&lt;/code&gt;，PDF 渲染可指定后端并优先使用可用的 Poppler；Linux 平台使用原生二进制替换 WASM。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整工作区改动记录的默认 Git 命令超时为 3 秒，减少工具调用等待；超时后会跳过本轮改动卡片。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 MCP 服务器配置，支持按独立插件条目增删和启停服务器。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整自动化任务接口，插件可向现有任务提交观测数据，与已保存的任务指令一起投递。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Chinesezjc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Chinesezjc"&gt;@Chinesezjc&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整原生 DeepSeek 推理请求元数据，通过 HTTP 请求头标记子智能体及其直接父会话。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;添加实验性执行环境接口，插件可逐次选择本地或 SSH 环境执行函数并回调，执行使用环境自身权限。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整工具扩展接口，原工具执行器改为可组合的 Native/PTC 注册表，自定义插件和配置需按新接口迁移。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整 PTC 工具说明，明确直接 inspect 工具结果会显示该次调用返回的文本。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整可选的 SQLite 会话存储，支持 SQL 事件查询、调用统计和闲置会话归档。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整源码启动诊断：主进程接近堆上限时保存堆快照，发生致命错误时保存诊断报告。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;调整桌面更新渠道默认配置。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/winewill/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/winewill"&gt;@winewill&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;添加侧栏对话插件（实验性），需使用命令行安装，可用 &lt;code&gt;/side&lt;/code&gt; 从当前对话分支并在右侧栏续聊。 &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/liukx0205/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/liukx0205"&gt;@liukx0205&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="user-content-en-v0.2.3-alpha.3"&gt;New Features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Voice input now supports DeepSeek cloud transcription. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The experimental Read aloud plugin uses DeepSeek text-to-speech to read completed assistant replies aloud. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;An experimental Desktop plugin adds native previews for Office documents. Preview documents in the sidebar or a floating window, zoom in or out, select content, or present slides in full screen. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;An experimental instant messaging plugin lets you give an agent tasks and receive replies in group chats and direct messages. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std-microblock/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std-microblock"&gt;@std-microblock&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The new Connectors tab on the Plugins page lets you manage official connectors and add and test custom MCP servers. You can also install official connectors from recommendation cards. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ZiyaZhang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ZiyaZhang"&gt;@ZiyaZhang&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Chat and Trajectory show system instruction updates by source. Trajectory also shows the prompt in effect and which tools were added or removed. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Subagent chats now let you switch models and attach images, with the same send and stop controls as the main chat. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;You can now expand directory links that point outside the workspace and browse their contents in the file tree. Write permissions are unchanged. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;With worktree support enabled, sessions rooted in a linked Git worktree can stage and commit changes in workspace-write mode. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Review GitHub pull requests and GitLab merge requests in one place, stage or restore local files, and inspect changes in other worktrees. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Delivery and model-retry rows now share the display and Inspect actions of tool rows. Retry records can open the corresponding request directly in Trajectory. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;PTC calls are easier to browse in session views. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The experimental Timeline shows more of each report summary and lets you open child reports directly. Pause and resume controls show when a request is awaiting confirmation. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Opt in to reminders that prompt the agent to review unfinished tasks after a configurable number of assistant messages without a list update. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Copy the current session ID from the session header’s More menu. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/tianyicui/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/tianyicui"&gt;@tianyicui&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The macOS desktop sidebar uses an opaque background in fullscreen while retaining frosted glass in windowed mode. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Use &lt;code&gt;@&lt;/code&gt; in chat to find and reference installed plugins, so the agent can see their versions, install locations, and whether they’re enabled. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;During a manual plugin refresh, the Refresh button shows how many plugins have been checked for updates out of the total. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;General settings are grouped by purpose. In model settings, drag to reorder models or use dedicated controls to replace or clear API keys. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bug Fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fix pending messages being lost after unexpected errors before a step starts. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/liukx0205/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/liukx0205"&gt;@liukx0205&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Keep completed work visible in the step summary while the agent thinks about what to do next. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix false repeated-call reminders while the agent waits for a subagent, a background job, or a user response. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Tool calls that request fewer sandbox permissions now use their current permissions instead of being rejected. Requests for broader access still require approval. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix statistics and context usage panels drifting out of place while a response streams. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix the sidebar losing its selection when viewing a subagent session. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix an intermittent SDK startup check timeout on some Linux systems caused by the CLI hanging after printing its version. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/koalazf99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/koalazf99"&gt;@koalazf99&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix remote MCP tools remaining unavailable after their Streamable HTTP session expires. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix missing system-reminder markers on injected time readings. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Error messages now explain why operations such as sending a message or searching workspace files failed. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;If blocked build scripts prevent a plugin update, you can approve those scripts and retry from the update dialog. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix QR sign-in getting stuck on the login page when Web is launched from source. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EricMoin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EricMoin"&gt;@EricMoin&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix duplicate Zod installations when installing DSH with npm, reducing disk usage. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix overflowing retry buttons and repeated loading errors on the Plugins page, and prevent switches briefly returning to their old clickable state after an operation. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix sidebar row actions appearing and truncating the title when a menu is opened from the session header. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/lsdsjy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/lsdsjy"&gt;@lsdsjy&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/winewill/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/winewill"&gt;@winewill&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix forks created in this browser appearing at the bottom of manually ordered lists. New forks are placed above their source session. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/std4453/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/std4453"&gt;@std4453&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix spacing around chat bubbles and between rows of preview images, as well as empty space and misaligned scrollbars beside wide tables. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Yifffan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Yifffan"&gt;@Yifffan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix scroll-position jumps when loading earlier turns in the experimental Statistics view. Display preferences are remembered in the browser. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix pi-ai incorrectly treating invalid tool arguments as a non-retryable error. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix the default model and reasoning effort for new sessions being reset when signing back in with only a DeepSeek account. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Fix LiveShare owner sign-in on Desktop. If a share disconnects, you can reconnect it without creating a new link, as long as the original link is still valid. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Chores&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;File editing mode now uses &lt;code&gt;apply_patch&lt;/code&gt;. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sjw1231/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sjw1231"&gt;@sjw1231&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The Web and Desktop clients now use React 19. Update affected dependencies and types for compatibility. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Web plugins can enable experimental JavaScript and style isolation per package. Update selectors that depend on the old slot DOM hierarchy and adjust code that uses the changed global hooks. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ui-slots&lt;/code&gt;, &lt;code&gt;ui-primitives&lt;/code&gt;, and &lt;code&gt;ui-dockkit&lt;/code&gt; are now plugins, and the Web client supports loading chunks within a package. See the migration guide for details. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Computer Use can list installed and running apps separately, request new instances, and report UI changes on demand. Cross-session authorization and permission prompts have also been improved. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/huoyaoyuan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/huoyaoyuan"&gt;@huoyaoyuan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Plugins now load from the dependency paths declared by their bundles, preventing startup failures when another plugin brings in a package with the same name. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Deployments can add pi-ai model routes without replacing user configuration. Both appear in model settings. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/LegGasai/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/LegGasai"&gt;@LegGasai&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The default SDK profile includes &lt;code&gt;cordis_inspect&lt;/code&gt; for host inspection and connects to MCP servers configured directly or registered by plugins. &lt;code&gt;sdk-minimal&lt;/code&gt; is unchanged. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sjw1231/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sjw1231"&gt;@sjw1231&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/imccyu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/imccyu"&gt;@imccyu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;OpenTelemetry reporting now supports configurable batch delivery. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mektpoy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mektpoy"&gt;@mektpoy&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Update the plugin development guidance to require progress bars for long operations that users wait for or monitor. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;writeBytes&lt;/code&gt; to the filesystem API to write bytes unchanged locally, in a sandbox, or over SSH. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/shigma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/shigma"&gt;@shigma&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Office tools are now named &lt;code&gt;document_*&lt;/code&gt;. PDF rendering supports backend selection and prefers Poppler when available; Linux builds use native LibreOffice binaries instead of WASM. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yudshj/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yudshj"&gt;@yudshj&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Workspace change recording now times out each Git command after 3 seconds by default, reducing delays to tool calls. Timed-out recording skips that turn’s change cards. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CreatixChu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CreatixChu"&gt;@CreatixChu&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;MCP servers can be added, removed, and toggled as individual plugin entries. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/grllll/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/grllll"&gt;@grllll&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Plugins can submit observations to existing automation tasks, where the data is delivered alongside the saved task instruction. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Chinesezjc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Chinesezjc"&gt;@Chinesezjc&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Native DeepSeek inference requests identify subagents and their immediate parent sessions in HTTP headers. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Dudu-0223/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Dudu-0223"&gt;@Dudu-0223&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Experimental execution-environment APIs let plugins select a local or SSH environment for each function call and callback. Execution uses the environment’s permissions. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tuyixiang/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tuyixiang"&gt;@Tuyixiang&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Tool extensibility now uses composable Native and PTC registries instead of tool executors. Custom plugins and configurations need to migrate to the new APIs. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle1999/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle1999"&gt;@turtle1999&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Clarify PTC instructions: inspecting a tool result directly displays the text returned by that tool call. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/kermanx/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/kermanx"&gt;@kermanx&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;The optional SQLite session store supports SQL event queries, call statistics, and archiving idle sessions. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Magolor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Magolor"&gt;@Magolor&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;When launched from source, the main process saves a heap snapshot as it nears its heap limit and a diagnostic report on fatal errors. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/turtle2099/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/turtle2099"&gt;@turtle2099&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Adjust the desktop app’s default update-channel settings. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/winewill/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/winewill"&gt;@winewill&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Install the experimental Sidechat plugin from the command line, then use &lt;code&gt;/side&lt;/code&gt; to fork the current conversation and continue the fork in the right sidebar. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/liukx0205/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/liukx0205"&gt;@liukx0205&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Full Changelog: &lt;a class="commit-link" href="https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.2.3-alpha.2...dsh-v0.2.3-alpha.3"&gt;&lt;tt&gt;dsh-v0.2.3-alpha.2...dsh-v0.2.3-alpha.3&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:tag:tag:github.com,2008:Repository/1333065091/dsh-v0.2.3-alpha.3</id>
-    <title>[deepseek-harness] v0.2.3-alpha.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"/>
-    <updated>2026-11-28T13:16:16Z</updated>
-    <published>2026-11-28T13:16:16Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="tag"/>
-    <content type="html">&lt;p&gt;Merge pull request &lt;a class="issue-link js-issue-link" href="https://github.com/deepseek-ai/deepseek-harness/discussions/9462"&gt;#9462&lt;/a&gt; from deepseek-harness/worktree-release-dsh-0…&lt;/p&gt;
-
-&lt;p&gt;….2.3-alpha.3&lt;/p&gt;
-
-&lt;p&gt;release(dsh): 0.2.3-alpha.3&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/841f76d3c51966375ebed9b25512ebce4ac02079</id>
-    <title>[deepseek-harness] Merge pull request #9462 from deepseek-harness/worktree-release-dsh-0…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/841f76d3c51966375ebed9b25512ebce4ac02079"/>
-    <updated>2026-11-28T11:40:37Z</updated>
-    <published>2026-11-28T11:40:37Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9462 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.3
-
-release(dsh): 0.2.3-alpha.3&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/bb64ccbbf1961926ea452b0f63447514b8cfa474</id>
-    <title>[deepseek-harness] release(dsh): 0.2.3-alpha.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/bb64ccbbf1961926ea452b0f63447514b8cfa474"/>
-    <updated>2026-11-28T11:21:12Z</updated>
-    <published>2026-11-28T11:21:12Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(dsh): 0.2.3-alpha.3&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:FlashMLA:commit:tag:github.com,2008:Grit::Commit/bfba1fdfafc28fd9eb9b8e91319033976339940c</id>
-    <title>[FlashMLA] Use float arithmetic when calculating `sm_scale_div_log2`</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/FlashMLA/commit/bfba1fdfafc28fd9eb9b8e91319033976339940c"/>
-    <updated>2026-11-28T11:13:18Z</updated>
-    <published>2026-11-28T11:13:18Z</published>
-    <author><name>interestingLSY</name></author>
-    <category term="FlashMLA"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Use float arithmetic when calculating `sm_scale_div_log2`&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/30fd3b4fae3b716cf19edf35b1dd9f36509dee34</id>
-    <title>[deepseek-harness] Merge pull request #9460 from deepseek-harness/worktree-release-vendo…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/30fd3b4fae3b716cf19edf35b1dd9f36509dee34"/>
-    <updated>2026-11-28T11:00:29Z</updated>
-    <published>2026-11-28T11:00:29Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9460 from deepseek-harness/worktree-release-vendor-0.2.3-alpha.3
-
-release(vendor): prepare cordis 4.2.0-alpha.2 family for DSH 0.2.3-alpha.3&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/d26338f662261c5b9db181fc390f92f5a62eae6b</id>
-    <title>[deepseek-harness] release(vendor): cordis 4.2.0-alpha.2, cosmokit 1.10.0-alpha.2, eleme…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/d26338f662261c5b9db181fc390f92f5a62eae6b"/>
-    <updated>2026-11-28T10:54:19Z</updated>
-    <published>2026-11-28T10:54:19Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;release(vendor): cordis 4.2.0-alpha.2, cosmokit 1.10.0-alpha.2, element 0.3.1-alpha.2, fetch-file 1.0.4-alpha.2, group 1.2.0-alpha.2, hmr 1.2.0-alpha.2, http 1.6.1-alpha.2, im/adapter-lark 4.0.1-alpha.2, im/adapter-qq 4.0.1-alpha.2, im/core 5.0.1-alpha.2, im/element 4.0.1-alpha.2, im/markdown 4.0.1-alpha.2, include 1.2.0-alpha.2, loader 1.2.0-alpha.2, logger-console 1.2.0-alpha.2, schemastery 3.20.0-alpha.2, timer 1.3.0-alpha.2&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/dd5516e9b6cf540b1c047676b11fcb16689279bb</id>
-    <title>[deepseek-harness] Merge pull request #9459 from deepseek-harness/fix/vendor-bump-centra…</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/dd5516e9b6cf540b1c047676b11fcb16689279bb"/>
-    <updated>2026-11-28T10:36:45Z</updated>
-    <published>2026-11-28T10:36:45Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #9459 from deepseek-harness/fix/vendor-bump-central-tag
-
-fix(release): read vendor versions at the last Cordis release tag&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/ce1f41c8e1af30b8ff6a1a296bfac4f51a71eed9</id>
-    <title>[deepseek-harness] test(release): brace the manifest helper in the vendor baseline spec</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/ce1f41c8e1af30b8ff6a1a296bfac4f51a71eed9"/>
-    <updated>2026-11-28T10:29:01Z</updated>
-    <published>2026-11-28T10:29:01Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(release): brace the manifest helper in the vendor baseline spec&lt;/pre&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:deepseek-ai-watch:deepseek-harness:commit:tag:github.com,2008:Grit::Commit/94d186500a1638d74e83bd07357e92c38621f7dd</id>
-    <title>[deepseek-harness] fix(release): read vendor versions at the last Cordis release tag</title>
-    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/deepseek-harness/commit/94d186500a1638d74e83bd07357e92c38621f7dd"/>
-    <updated>2026-11-28T10:14:55Z</updated>
-    <published>2026-11-28T10:14:55Z</published>
-    <author><name>imccyu</name></author>
-    <category term="deepseek-harness"/>
-    <category term="commit"/>
-    <content type="html">&lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(release): read vendor versions at the last Cordis release tag
-
-A vendor release is tagged once, with the Cordis tag. bump.ts took each
-member&amp;#39;s baseline from that member&amp;#39;s own newest tag, so every member but
-Cordis advanced its patch on each prerelease (cosmokit 1.10.0-alpha.1 -&amp;gt;
-1.10.1-alpha.2, then 1.10.2-alpha.3). Each member&amp;#39;s last released version
-is now its manifest version at the commit of the newest vendor-cordis-v*
-tag; a member absent there keeps the rule for an unreleased package.&lt;/pre&gt;</content>
   </entry>
 </feed>
